@@ -1,0 +1,682 @@
+"use strict";
+
+const byId = (id) => document.getElementById(id);
+const category = {
+  claro: "Claro", ambiguo: "Ambíguo", dados_faltantes: "Dados faltantes", conflito: "Conflito", real: "Checagem publicada"
+};
+const agents = {
+  regras: "Regras simbólicas", bayes: "Rede bayesiana",
+  llm: "Parecer do LLM", neuro: "Inferência neuro-simbólica"
+};
+const state = {catalog: [], sample: [], selected: null, filter: "sample", request: 0, previews: {}, results: new Map(), inflight: new Map(), api: false, batch: null, drawing: false, seed: null, showAnswers: false, answers: null, loadingAnswers: false, base: "sintetica", collecting: false};
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+async function getJSON(url, options) {
+  const response = await fetch(url, options);
+  const body = await response.json();
+  if (!response.ok) throw new Error(typeof body.detail === "string" ? body.detail : "Falha na requisição.");
+  return body;
+}
+
+function renderCases() {
+  const term = byId("search").value.trim().toLocaleLowerCase("pt-BR");
+  const catalog = state.filter === "sample"
+    ? state.sample.map((id) => state.catalog.find((item) => item.id === id))
+    : state.catalog;
+  const visible = catalog.filter((item) => [item.id, item.publication, category[item.category]]
+    .some((value) => value.toLocaleLowerCase("pt-BR").includes(term)));
+  byId("case-list").replaceChildren(...visible.map((item) => {
+    const button = element("button");
+    button.type = "button";
+    button.dataset.id = item.id;
+    button.setAttribute("aria-current", item.id === state.selected ? "true" : "false");
+    const label = element("small");
+    label.append(element("strong", item.id), document.createTextNode(category[item.category]));
+    button.append(label, element("p", item.publication));
+    button.addEventListener("click", () => openCase(item.id));
+    return button;
+  }));
+  if (!visible.length) byId("case-list").append(element("p", "Nenhum caso encontrado.", "details"));
+}
+
+function renderAgent(name, opinion, analyzed) {
+  const panel = element("details", null, "agent");
+  panel.open = name === "bayes" || (analyzed && Boolean(opinion));
+  const title = element("summary", agents[name] + " ");
+  const status = opinion?.status === "ok"
+    ? (name === "regras" ? "Filtro documental" : opinion.verdict)
+    : (opinion?.status || "Aguardando API");
+  title.append(element("small", "· " + status));
+  const details = element("div", null, "details");
+  details.append(element("p", opinion?.rationale || "Disponível após analisar o caso com a API."));
+  const data = opinion?.details || {};
+  for (const [label, probability] of Object.entries(data.posterior || {})) {
+    const row = element("div", null, "bar-row");
+    const bar = element("progress");
+    bar.max = 1;
+    bar.value = probability;
+    bar.setAttribute("aria-label", label);
+    row.append(element("span", label), bar, element("span", probability.toLocaleString("pt-BR", {
+      style: "percent", maximumFractionDigits: 1
+    })));
+    details.append(row);
+  }
+  if (data.admissible) details.append(element("p", "Admissíveis: " + (data.admissible.join(", ") || "nenhum")));
+  for (const warning of data.warnings || []) {
+    details.append(element("p", warning.document + " · " + warning.message));
+  }
+  if (data.trace?.length) {
+    const list = element("ul", null, "trace");
+    for (const step of data.trace) list.append(element("li", step.documento + " · " + step.regra));
+    details.append(list);
+  }
+  for (const quote of data.citations || []) {
+    if (quote.quote.length > 500) {
+      const source = element("details");
+      source.append(element("summary", quote.document + " · Ler documento citado"), element("p", quote.quote));
+      details.append(source);
+    } else {
+      details.append(element("p", quote.document + " · “" + quote.quote + "”"));
+    }
+  }
+  for (const missing of data.missing || []) details.append(element("p", "Lacuna: " + missing));
+  panel.append(title, details);
+  return panel;
+}
+
+const temporalKinds = {
+  publicacao: "Publicação da fonte", atualizacao: "Atualização da fonte",
+  publicacao_mencionada: "Publicação citada no texto", atualizacao_mencionada: "Atualização citada no texto",
+  periodo_dados: "Período no trecho", periodo_anotado: "Período anotado",
+  inicio_vigencia: "Início de vigência", fim_vigencia: "Fim de vigência",
+  vigencia: "Vigência mencionada", referencia_temporal: "Referência temporal",
+  ano_referencia_legal: "Ano em referência legal"
+};
+const temporalOrigins = {
+  texto_fonte: "Texto da fonte", metadados_html: "Metadados da página",
+  titulo_referencia: "Título da referência", url_fonte: "URL da fonte",
+  alegacao: "Texto da alegação", anotacao: "Anotação manual"
+};
+
+function temporalValue(reference) {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(reference.value)) return reference.value.split("-").reverse().join("/");
+  if (/^\d{4}-\d{2}$/.test(reference.value)) return reference.value.slice(5) + "/" + reference.value.slice(0, 4);
+  return reference.value;
+}
+
+function temporalTable(references) {
+  const container = element("details", null, "temporal-details");
+  container.open = true;
+  container.append(element("summary", "Datas e períodos identificados · " + references.length));
+  const scroll = element("div", null, "temporal-scroll");
+  scroll.tabIndex = 0;
+  scroll.setAttribute("aria-label", "Referências temporais e seus trechos de origem");
+  const table = element("table", null, "temporal-table");
+  const header = element("tr");
+  for (const text of ["Informação", "Data ou período", "Origem e trecho"]) {
+    const cell = element("th", text);
+    cell.scope = "col";
+    header.append(cell);
+  }
+  const head = element("thead");
+  head.append(header);
+  const body = element("tbody");
+  for (const reference of references) {
+    const row = element("tr");
+    const info = element("td", temporalKinds[reference.kind] || reference.kind);
+    const value = element("td");
+    value.append(element("strong", temporalValue(reference)));
+    if (reference.status !== "explicito") {
+      value.append(element("small", reference.status === "ambiguo" ? "Ambíguo" : "Indício", "temporal-status"));
+    }
+    const provenance = element("td", temporalOrigins[reference.origin] || reference.origin);
+    const evidence = element("details");
+    evidence.append(element("summary", "Ver trecho"), element("p", reference.quote));
+    provenance.append(evidence);
+    row.append(info, value, provenance);
+    body.append(row);
+  }
+  table.append(head, body);
+  scroll.append(table);
+  container.append(scroll);
+  return container;
+}
+
+const agentRoles = {regras: "Filtra fontes", bayes: "Estima probabilidades", llm: "Interpreta o texto", neuro: "Compara fatos"};
+
+function renderJury(data) {
+  const final = data.resultado?.veredito;
+  let voters = 0, aligned = 0;
+  byId("jury").replaceChildren(...Object.keys(agents).map((name) => {
+    const opinion = data.agentes[name];
+    const ok = opinion?.status === "ok";
+    const vote = !ok ? (opinion?.status || "Aguardando API")
+      : name === "regras" ? opinion.details.admissible.length + " admissível(is)" : opinion.verdict;
+    if (ok && name !== "regras") {
+      voters++;
+      if (vote === final) aligned++;
+    }
+    const item = element("li", null, "vote");
+    item.dataset.aligned = String(Boolean(final) && vote === final);
+    item.append(element("small", agentRoles[name]), element("strong", agents[name]), badge(vote));
+    return item;
+  }));
+  byId("jury-agreement").textContent = final
+    ? aligned + " de " + voters + " votos com o coordenador"
+    : "Prévia local";
+}
+
+function renderCase(data) {
+  const {caso, resultado, gabarito} = data;
+  const admitted = data.agentes.regras?.details.admissible || [];
+  const claimTemporal = byId("claim-temporal");
+  claimTemporal.hidden = caso.category !== "real" && !(caso.temporal || []).length;
+  claimTemporal.replaceChildren(element("h3", "Referências temporais da alegação"));
+  if ((caso.temporal || []).length) {
+    claimTemporal.append(temporalTable(caso.temporal));
+  } else {
+    claimTemporal.append(element("p", "A alegação não informa uma data ou período explícito. Os documentos abaixo podem fornecer contexto."));
+  }
+  const steps = [
+    ["01 · Interpretar", data.agentes.llm?.status === "ok" ? data.agentes.llm.verdict : "Parecer de linguagem"],
+    ["02 · Filtrar", admitted.length ? admitted.join(", ") + " admissível(is)" : "Nenhum documento admissível"],
+    ["03 · Comparar", data.agentes.neuro?.status === "ok" ? data.agentes.neuro.verdict : "Entidade, métrica, período e unidade"],
+    ["04 · Decidir", resultado?.veredito || "Aguardando análise"]
+  ];
+  byId("decision-flow").replaceChildren(...steps.map(([title, body]) => {
+    const step = element("li");
+    step.append(element("strong", title), element("small", body));
+    return step;
+  }));
+  byId("case-label").textContent = caso.id + " / " + category[caso.category].toUpperCase() + " / " + caso.period;
+  byId("claim").textContent = caso.publication;
+  const contextLabels = {falante: "Quem disse", interlocutor: "Para quem", evento: "Onde",
+    tema: "Tema", resumo_da_publicacao: "Resumo", checagem_publicada_por: "Checagem de"};
+  const context = Object.entries(caso.context || {}).filter(([key]) => key in contextLabels);
+  if (resultado?.alegacao && resultado.alegacao !== caso.publication) {
+    contextLabels.proposicao = "Proposição analisada";
+    context.push(["proposicao", resultado.alegacao]);
+  }
+  byId("claim-context").hidden = !context.length;
+  byId("claim-context").replaceChildren(...context.map(([key, value]) => {
+    const row = element("div");
+    row.dataset.key = key;
+    row.append(element("dt", contextLabels[key]), element("dd", value));
+    return row;
+  }));
+  byId("api-status").textContent = data.modelos.join(", ") ||
+    (data.api_configurada ? "API configurada" : "API sem credencial");
+  byId("verdict-value").textContent = resultado?.veredito || "Aguardando análise";
+  byId("verdict-value").closest(".verdict").dataset.verdict = resultado?.veredito || "";
+  byId("verdict-reason").textContent = resultado?.justificativa ||
+    "Prévia local com regras e probabilidades. O veredito requer análise com API.";
+  const disagreements = Object.entries(resultado?.divergencia || {});
+  byId("disagreements").textContent = disagreements.length
+    ? "Divergência · " + disagreements.map(([name, verdict]) => agents[name] + ": " + verdict).join("  /  ")
+    : "";
+  byId("decision-warnings").replaceChildren(...(resultado?.avisos || []).map((warning) => element("li", warning)));
+  renderJury(data);
+  byId("agents").replaceChildren(...Object.keys(agents).map((name) => renderAgent(name, data.agentes[name], Boolean(resultado))));
+  byId("document-count").textContent = String(caso.documents.length).padStart(2, "0");
+  byId("documents").replaceChildren(...caso.documents.map((doc) => {
+    const block = element("article", null, "document");
+    const decisive = (resultado?.evidencias || []).filter((item) => item.document === doc.id);
+    const body = element("details");
+    body.append(element("summary", "Ler texto coletado"), element("p", doc.text));
+    block.append(element("small", [doc.id, doc.kind === "primaria" ? "Primária" : "Secundária",
+      doc.period === "não informado" ? "Sem período único anotado" : "Período anotado " + doc.period,
+      doc.version === "nao_verificada" ? "Versão documental não verificada" : doc.version].join(" · ")) ,
+      element("strong", doc.origin));
+    if (doc.url) {
+      block.append(sourceLink(doc.url, "Abrir fonte"), body);
+    } else {
+      block.append(element("p", doc.text));
+    }
+    if ((doc.temporal || []).length) block.append(temporalTable(doc.temporal));
+    else if (doc.url) block.append(element("p", "Datas e períodos não identificados no texto coletado.", "cell-note"));
+    for (const item of decisive) {
+      const label = item.verdict === "evidência insuficiente" ? "Documento considerado" : "Evidência da decisão";
+      block.append(element("p", item.quote.length > 500
+        ? label + " · disponível em Ler texto coletado"
+        : label + " · “" + item.quote + "”", "source-label"));
+    }
+    return block;
+  }));
+  if (!caso.documents.length) byId("documents").append(element("p", "Este caso foi cadastrado sem documentos. Consulte o parecer para ver como a publicação foi classificada.", "details"));
+  byId("gold").replaceChildren(element("strong", gabarito.source_label || gabarito.verdict), element("p", gabarito.rationale),
+    ...[gabarito.missing].filter(Boolean).map((value) => element("p", "Lacuna: " + value)));
+  if (gabarito.source_url) byId("gold").append(sourceLink(gabarito.source_url, "Abrir checagem publicada"));
+  if (gabarito.source_label && gabarito.verdict === null) {
+    byId("gold").append(element("p", "Este rótulo não tem equivalência direta nos vereditos do sistema e fica fora do cálculo de acerto."));
+  }
+  byId("collect-sources").hidden = caso.category !== "real";
+  byId("collect-sources").disabled = state.collecting;
+  byId("source-reports").replaceChildren(...(data.fontes || []).map((source) => {
+    const row = element("div", null, "source-report");
+    row.append(sourceLink(source.url, source.document + " · " + source.titulo),
+      element("small", source.status === "ok"
+        ? "Texto coletado" + (source.truncated ? " · trecho limitado a 20 mil caracteres" : "")
+        : source.error || source.status, "cell-note"));
+    if (source.refresh_error) {
+      row.append(element("small", "Atualização falhou. Exibindo a coleta anterior. " + source.refresh_error, "cell-note"));
+    }
+    if (source.status !== "ok" && (source.temporal || []).length) {
+      row.append(temporalTable(source.temporal));
+    }
+    return row;
+  }));
+  byId("gold").className = "details";
+  byId("run").disabled = !data.api_configurada || state.collecting;
+  const unavailable = Object.entries(data.agentes).filter(([, opinion]) => opinion.status !== "ok");
+  const partial = unavailable.length
+    ? "Análise parcial. Indisponível: " + unavailable.map(([name]) => agents[name]).join(", ") + "."
+    : "";
+  byId("feedback").textContent = [partial, resultado?.proxima_acao,
+    data.api_configurada ? "" : "Adicione OPENAI_API_KEY ao .env e recarregue o painel."
+  ].filter(Boolean).join(" ");
+}
+
+async function loadCase(id, live = false) {
+  const request = ++state.request;
+  const switching = state.selected !== id;
+  state.selected = id;
+  byId("collect-sources").disabled = true;
+  for (const item of byId("case-list").querySelectorAll("button")) {
+    item.setAttribute("aria-current", item.dataset.id === id ? "true" : "false");
+  }
+  if (switching) byId("gold").closest("details").open = false;
+  byId("workspace-main").setAttribute("aria-busy", "true");
+  byId("run").disabled = true;
+  byId("feedback").textContent = live ? "Consultando os agentes. A API pode levar alguns segundos…" : "Carregando dossiê…";
+  const url = "/api/casos/" + encodeURIComponent(id);
+  try {
+    const data = live ? await analyze(id) : state.results.get(id) || await getJSON(url);
+    state.api = data.api_configurada;
+    if (request === state.request) renderCase(data);
+  } catch (error) {
+    if (request === state.request) {
+      byId("feedback").textContent = error.message;
+      byId("run").disabled = !live;
+      byId("collect-sources").disabled = false;
+    }
+  } finally {
+    if (request === state.request) byId("workspace-main").setAttribute("aria-busy", "false");
+  }
+}
+
+document.querySelectorAll("[data-filter]").forEach((button) => {
+  button.addEventListener("click", () => {
+    state.filter = button.dataset.filter;
+    document.querySelectorAll("[data-filter]").forEach((item) =>
+      item.setAttribute("aria-pressed", item.dataset.filter === state.filter ? "true" : "false"));
+    renderCases();
+    renderMatrix();
+  });
+});
+byId("search").addEventListener("input", renderCases);
+byId("run").addEventListener("click", () => loadCase(state.selected, true));
+
+const variants = {
+  completo: "Completo", sem_regras: "Sem regras", sem_bayes: "Sem Bayes",
+  sem_llm: "Sem parecer LLM", sem_neuro: "Sem neuro-simbólico"
+};
+
+function setView(view) {
+  for (const key of ["matrix", "detail", "ablation"]) byId(key).hidden = key !== view;
+  document.querySelectorAll("[data-view]").forEach((button) =>
+    button.setAttribute("aria-pressed", button.dataset.view === view ? "true" : "false"));
+  if (view === "detail" && !state.selected && state.sample.length) {
+    loadCase(state.sample.includes("C009") ? "C009" : state.sample[0]);
+  }
+  if (view === "ablation") renderAblation();
+}
+
+function openCase(id) {
+  loadCase(id);
+  setView("detail");
+}
+
+function analyze(id) {
+  if (state.inflight.has(id)) return state.inflight.get(id);
+  const request = getJSON("/api/casos/" + encodeURIComponent(id) + "/analisar", {
+    method: "POST", headers: {"X-Checagem-Local": "1"}
+  }).then((data) => {
+    state.results.set(id, data);
+    return data;
+  }).finally(() => {
+    state.inflight.delete(id);
+    renderMatrix();
+    renderAblation();
+  });
+  state.inflight.set(id, request);
+  renderMatrix();
+  return request;
+}
+
+function badge(label) {
+  const styles = {"sustentada": "support", "contradita": "contradiction",
+    "evidência insuficiente": "abstain", "indisponível": "contradiction",
+    "Aguardando API": "wait", "Não executado": "wait", "Em análise…": "wait"};
+  return element("span", label, "badge " + (styles[label] || ""));
+}
+
+function renderMatrix() {
+  const term = byId("matrix-search").value.trim().toLocaleLowerCase("pt-BR");
+  const items = state.filter === "sample"
+    ? state.sample.map((id) => state.catalog.find((item) => item.id === id))
+    : state.catalog;
+  const rows = items.filter((item) => [item.id, item.publication, category[item.category]]
+    .some((value) => value.toLocaleLowerCase("pt-BR").includes(term)));
+  byId("matrix-rows").replaceChildren(...rows.map((item) => {
+    const row = element("tr");
+    const heading = element("th");
+    heading.scope = "row";
+    const link = element("button", null, "case-link");
+    link.type = "button";
+    link.append(element("strong", item.id), document.createTextNode(category[item.category]),
+      element("small", item.publication));
+    link.addEventListener("click", () => openCase(item.id));
+    heading.append(link);
+    row.append(heading);
+    const run = state.results.get(item.id);
+    const preview = run?.agentes || state.previews[item.id];
+    for (const name of Object.keys(agents)) {
+      const cell = element("td");
+      const opinion = preview?.[name];
+      if (opinion?.status === "ok" && name === "regras") {
+        const count = opinion.details.admissible.length;
+        cell.append(badge(count ? count + " admissível(is)" : "Sem admissíveis"));
+      } else {
+        cell.append(badge(opinion?.status === "ok" ? opinion.verdict :
+          opinion?.status || (preview ? "Aguardando API" : "Não executado")));
+        if (name === "bayes" && opinion?.details.observacoes) {
+          const observations = Object.keys(opinion.details.observacoes);
+          const probability = opinion.details.posterior[opinion.verdict];
+          cell.append(element("small", observations.length ? probability.toLocaleString("pt-BR", {
+            style: "percent", maximumFractionDigits: 1
+          }) : "Sem sinais observados", "cell-note"));
+        }
+      }
+      row.append(cell);
+    }
+    const coordinator = element("td");
+    coordinator.append(badge(state.inflight.has(item.id) ? "Em análise…" :
+      run?.resultado.veredito || (preview ? "Aguardando API" : "Não executado")));
+    if (run && Object.keys(run.resultado.divergencia).length) {
+      coordinator.append(element("small", "↳ Divergência", "cell-note"));
+    }
+    if (run && Object.values(run.agentes).some((agent) => agent.status !== "ok")) {
+      coordinator.append(element("small", "Análise parcial", "cell-note"));
+    }
+    row.append(coordinator);
+    if (state.showAnswers) {
+      const answer = element("td");
+      answer.append(badge(state.answers[item.id]));
+      row.append(answer);
+    }
+    return row;
+  }));
+  if (!rows.length && state.catalog.length) {
+    const row = element("tr");
+    const cell = element("td", "Nenhum caso corresponde à busca.");
+    cell.colSpan = state.showAnswers ? 7 : 6;
+    row.append(cell);
+    byId("matrix-rows").append(row);
+  }
+  const scope = state.filter === "sample" ? state.sample : state.catalog.map((item) => item.id);
+  byId("run-sample").textContent = "Analisar " + scope.length + " casos com API";
+  byId("run-sample").disabled = !state.api || Boolean(state.batch) || state.drawing || !scope.length;
+  byId("resample").disabled = Boolean(state.batch) || state.drawing || state.loadingAnswers || !state.catalog.length;
+  byId("dataset").disabled = Boolean(state.batch) || state.drawing || state.inflight.size > 0 || state.collecting || state.loadingAnswers;
+  byId("answer-heading").hidden = !state.showAnswers;
+  const toggle = byId("toggle-answers");
+  toggle.disabled = state.loadingAnswers || state.drawing || !state.catalog.length;
+  toggle.setAttribute("aria-pressed", String(state.showAnswers));
+  toggle.querySelector("span").textContent = state.showAnswers ? "Ocultar gabarito" : "Mostrar gabarito";
+  byId("sample-seed").textContent = state.seed === null ? "" : "Semente da amostra " + state.seed;
+  byId("stop-batch").hidden = !state.batch;
+  byId("stop-batch").disabled = Boolean(state.batch?.stop);
+  if (!state.batch && scope.length) {
+    const count = scope.filter((id) => state.results.has(id)).length;
+    byId("matrix-status").textContent = count + " / " + scope.length +
+      " com análise registrada" + (state.api ? "" : " · API sem credencial");
+  }
+}
+
+function renderAblation() {
+  const content = byId("ablation-content");
+  const runs = [...state.results.values()].filter((run) => (run.base || "sintetica") === state.base);
+  const complete = runs.filter((run) => Object.values(run.agentes).every((agent) => agent.status === "ok"));
+  content.replaceChildren(element("p", complete.length + " caso(s) com quatro agentes disponíveis. " +
+    (runs.length - complete.length) + " análise(s) parcial(is) fora da comparação.", "footnote"));
+  if (!complete.length) {
+    const action = element("button", "Abrir matriz de casos", "primary");
+    action.type = "button";
+    action.addEventListener("click", () => setView("matrix"));
+    content.append(element("p", "Analise um caso ou a amostra pela API para preencher esta visão."), action);
+    return;
+  }
+  const metrics = element("div", null, "ablation-metrics");
+  const comparable = complete.filter((run) => run.gabarito.verdict !== null);
+  metrics.append(element("h3", state.base === "real" ? "Concordância com os rótulos comparáveis da publicação" : "Acertos em relação ao gabarito"));
+  if (state.base === "real") metrics.append(element("p",
+    (complete.length - comparable.length) + " caso(s) com rótulo Impreciso fora do cálculo. Os rótulos originais são referências editoriais.", "footnote"));
+  for (const [key, name] of Object.entries(variants)) {
+    const correct = comparable.filter((run) => run.ablacoes[key].veredito === run.gabarito.verdict).length;
+    const bar = element("progress");
+    bar.max = Math.max(1, comparable.length);
+    bar.value = correct;
+    bar.setAttribute("aria-label", name + " · acertos");
+    const line = element("div", null, "bar-row");
+    line.append(element("strong", name), bar, element("span", correct + " / " + comparable.length));
+    metrics.append(line);
+  }
+  const scroll = element("div", null, "table-scroll");
+  scroll.tabIndex = 0;
+  scroll.setAttribute("aria-label", "Tabela de resultados por ablação");
+  const table = element("table");
+  const head = element("thead");
+  const header = element("tr");
+  for (const label of ["Caso", ...Object.values(variants)]) {
+    const cell = element("th", label);
+    cell.scope = "col";
+    header.append(cell);
+  }
+  head.append(header);
+  const body = element("tbody");
+  for (const run of complete) {
+    const row = element("tr");
+    const heading = element("th");
+    heading.scope = "row";
+    const link = element("button", run.caso.id + " · " + category[run.caso.category], "case-link");
+    link.type = "button";
+    link.addEventListener("click", () => openCase(run.caso.id));
+    heading.append(link);
+    row.append(heading);
+    for (const key of Object.keys(variants)) {
+      const result = run.ablacoes[key];
+      const cell = element("td");
+      cell.append(badge(result.veredito));
+      if (result.veredito !== run.ablacoes.completo.veredito) {
+        cell.append(element("small", result.justificativa, "cell-note"));
+      }
+      row.append(cell);
+    }
+    body.append(row);
+  }
+  table.append(head, body);
+  scroll.append(table);
+  content.append(metrics, scroll);
+}
+
+document.querySelectorAll("[data-view]").forEach((button) =>
+  button.addEventListener("click", () => setView(button.dataset.view)));
+byId("matrix-search").addEventListener("input", renderMatrix);
+byId("stop-batch").addEventListener("click", () => {
+  state.batch.stop = true;
+  byId("stop-batch").disabled = true;
+  byId("matrix-status").textContent = "Parando após o caso em andamento…";
+});
+
+byId("run-sample").addEventListener("click", async () => {
+  const ids = state.filter === "sample" ? [...state.sample] : state.catalog.map((item) => item.id);
+  const batch = {stop: false};
+  state.batch = batch;
+  renderMatrix();
+  let done = 0;
+  let partial = 0;
+  let errorMessage = "";
+  try {
+    for (const id of ids) {
+      if (batch.stop) break;
+      const previous = state.results.get(id);
+      if (!previous || Object.values(previous.agentes).some((agent) => agent.status !== "ok")) {
+        byId("matrix-status").textContent = "Analisando " + id + " · " + (done + 1) + " / " + ids.length;
+        const data = await analyze(id);
+        if (Object.values(data.agentes).some((agent) => agent.status !== "ok")) partial++;
+      }
+      done++;
+    }
+  } catch (error) {
+    errorMessage = " · " + error.message;
+  } finally {
+    state.batch = null;
+    renderMatrix();
+    const status = done === ids.length ? "Lote concluído" : "Lote interrompido";
+    byId("matrix-status").textContent = status + " · " + done + " / " + ids.length +
+      " processados · " + partial + " parciais" + errorMessage;
+  }
+});
+
+byId("toggle-answers").addEventListener("click", async () => {
+  state.loadingAnswers = true;
+  renderMatrix();
+  let errorMessage = "";
+  try {
+    if (!state.answers) state.answers = await getJSON("/api/gabaritos?base=" + state.base);
+    state.showAnswers = !state.showAnswers;
+  } catch (error) {
+    errorMessage = error.message;
+  } finally {
+    state.loadingAnswers = false;
+    renderMatrix();
+    if (errorMessage) byId("matrix-status").textContent = errorMessage;
+  }
+});
+
+byId("resample").addEventListener("click", async () => {
+  state.drawing = true;
+  renderMatrix();
+  let errorMessage = "";
+  try {
+    const data = await getJSON("/api/casos?sortear=true&base=" + state.base, {cache: "no-store"});
+    state.sample = data.amostra;
+    Object.assign(state.previews, data.previas);
+    state.seed = data.semente;
+    state.api = data.api_configurada;
+    state.filter = "sample";
+    document.querySelectorAll("[data-filter]").forEach((item) =>
+      item.setAttribute("aria-pressed", item.dataset.filter === "sample" ? "true" : "false"));
+    renderCases();
+  } catch (error) {
+    errorMessage = error.message;
+  } finally {
+    state.drawing = false;
+    renderMatrix();
+    if (errorMessage) byId("matrix-status").textContent = errorMessage;
+  }
+});
+
+function sourceLink(url, text) {
+  const link = element("a", text);
+  if (/^https?:\/\//i.test(url)) link.href = url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+}
+
+async function loadCatalog(base) {
+  const previousBase = state.base;
+  state.drawing = true;
+  renderMatrix();
+  try {
+    const data = await getJSON("/api/casos?base=" + encodeURIComponent(base));
+    state.request++;
+    state.base = data.base;
+    state.catalog = data.casos;
+    state.sample = data.amostra;
+    state.previews = data.previas;
+    state.seed = data.semente;
+    state.api = data.api_configurada;
+    state.selected = null;
+    state.answers = null;
+    state.showAnswers = false;
+    state.filter = "sample";
+    byId("search").value = "";
+    byId("matrix-search").value = "";
+    document.querySelectorAll("[data-filter]").forEach((item) =>
+      item.setAttribute("aria-pressed", item.dataset.filter === "sample" ? "true" : "false"));
+    document.querySelectorAll('[data-count="sample"]').forEach((item) => item.textContent = data.amostra.length);
+    document.querySelectorAll('[data-count="all"]').forEach((item) => item.textContent = data.casos.length);
+    byId("base-label").textContent = base === "real" ? "Ranking dos Políticos · base real" : "Porto Neblina · base sintética";
+    byId("real-notice").hidden = base !== "real";
+    byId("sample-description").textContent = data.descricao_amostra;
+    byId("dataset").value = state.base;
+    renderCases();
+    renderAblation();
+    setView("matrix");
+  } catch (error) {
+    byId("dataset").value = previousBase;
+    byId("matrix-status").textContent = error.message;
+  } finally {
+    state.drawing = false;
+    renderMatrix();
+  }
+}
+
+function syncTheme() {
+  const dark = document.documentElement.dataset.theme === "dark";
+  byId("theme-toggle").textContent = dark ? "Tema claro" : "Tema escuro";
+  byId("theme-toggle").setAttribute("aria-pressed", String(dark));
+}
+byId("theme-toggle").addEventListener("click", () => {
+  const dark = document.documentElement.dataset.theme !== "dark";
+  if (dark) document.documentElement.dataset.theme = "dark";
+  else delete document.documentElement.dataset.theme;
+  try { localStorage.setItem("tema", dark ? "dark" : "light"); } catch {}
+  syncTheme();
+});
+syncTheme();
+
+byId("dataset").addEventListener("change", () => loadCatalog(byId("dataset").value));
+byId("collect-sources").addEventListener("click", async () => {
+  const id = state.selected;
+  state.collecting = true;
+  byId("collect-sources").disabled = true;
+  byId("run").disabled = true;
+  renderMatrix();
+  byId("feedback").textContent = "Coletando os textos das fontes citadas…";
+  try {
+    const data = await getJSON("/api/casos/" + encodeURIComponent(id) + "/fontes", {
+      method: "POST", headers: {"X-Checagem-Local": "1"}
+    });
+    state.results.delete(id);
+    state.previews[id] = data.agentes;
+    if (state.selected === id) renderCase(data);
+  } catch (error) {
+    byId("feedback").textContent = error.message;
+  } finally {
+    state.collecting = false;
+    byId("collect-sources").disabled = false;
+    byId("run").disabled = !state.api;
+    renderMatrix();
+    renderAblation();
+  }
+});
+loadCatalog(new URLSearchParams(location.search).get("base") === "real" ? "real" : "sintetica");

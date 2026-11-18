@@ -1,0 +1,1098 @@
+{
+  "R001": {
+    "verdict": "contradita",
+    "rationale": "A obra é rodoviária: a nova pista da Serra das Araras, na Via Dutra (BR-116). O investimento é de R$ 1,2 bilhão a R$ 1,5 bilhão e cabe à concessionária CCR RioSP (grupo Motiva), conforme contrato de concessão licitado em 2021. Se o áudio confirmar “1,2 bilhão”, o veredito passa a IMPRECISO: o valor fica correto, mas a obra é rodovia e é paga pela concessionária.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R002": {
+    "verdict": null,
+    "rationale": "O investimento total em infraestrutura de 2025 (R$ 280 bilhões) é recorde na série EY/Abdib, iniciada em 2010, mas 84% veio do setor privado (R$ 234,9 bilhões). O investimento público (R$ 45,1 bilhões) caiu 11,05% no ano.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R003": {
+    "verdict": null,
+    "rationale": "O TCU apontou 8.603 obras paralisadas em 2023, e o próprio governo, ao sancionar o Pacto pela Retomada em 2023, falou em mais de 11 mil obras inacabadas. Na entrevista ao JN (15/10), Lula falou em “100 mil obras paralisadas”.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R004": {
+    "verdict": null,
+    "rationale": "A BR-319 foi construída e pavimentada nos anos 1970 e abandonada nos anos 1980. A Licença Prévia do trecho do meio foi emitida pelo Ibama em 2022. O governo lançou editais de pavimentação, mas a Justiça Federal no Amazonas suspendeu o edital em abril de 2026.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R005": {
+    "verdict": null,
+    "rationale": "O Contorno Viário da Grande Florianópolis é obra da concessionária Arteris Litoral Sul e foi inaugurado em 9 de agosto de 2024. Não está em execução.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R006": {
+    "verdict": null,
+    "rationale": "O túnel custa R$ 6,8 bilhões: R$ 2,5 bilhões da União, R$ 2,5 bilhões do Estado de São Paulo (empréstimo do Banco do Brasil, não do BNDES, com garantia da União) e R$ 1,7 bilhão da PPP. Em março de 2026, o TCU suspendeu os aportes federais até a apresentação de instrumento de governança.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R007": {
+    "verdict": "sustentada",
+    "rationale": "O Novo PAC prevê R$ 1,7 trilhão (R$ 1,3 trilhão até 2026). O balanço oficial registra R$ 944,8 bilhões executados até agosto de 2025 (cerca de 56% de R$ 1,7 trilhão), percentual acima do citado. Os valores incluem investimento privado e financiamentos.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R008": {
+    "verdict": "sustentada",
+    "rationale": "As obras da Transnordestina seguem em execução com recursos federais; o trecho cearense tem entrega prevista para dezembro de 2026.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R009": {
+    "verdict": "sustentada",
+    "rationale": "Os eixos Norte e Leste estão concluídos e os ramais complementares (como o do Apodi) estão em entrega. A ideia remonta ao período de D. Pedro II, nas décadas de 1840–1850.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R010": {
+    "verdict": "contradita",
+    "rationale": "O Projeto de Transferência de Água Sul-Norte da China, em operação desde 2014, tem rotas de mais de 1.400 km cada e cerca de 2.700 km somados, várias vezes a extensão da transposição brasileira.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R011": {
+    "verdict": "contradita",
+    "rationale": "Os eixos Norte e Leste somam 477 km; com os ramais do Agreste, Apodi e Salgado, o projeto chega a 699 km, menos da metade do valor citado. O MDR não registra 15 mil km de adutoras: a Adutora do Agreste, a principal, tem 145 km.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R012": {
+    "verdict": null,
+    "rationale": "O supercomputador do RN, em Macaíba, foi anunciado em agosto de 2026 e só deve operar no fim de 2027. Os computadores quânticos da Paraíba estão em montagem, com R$ 140 milhões do governo estadual e R$ 60 milhões do federal.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R013": {
+    "verdict": null,
+    "rationale": "A Ford encerrou a produção em Camaçari em 2021 por decisão da própria empresa, que fechou todas as fábricas no Brasil. Houve novas montadoras na Bahia (BYD) e anúncios de montadoras chinesas no Ceará; a fábrica de Pernambuco (Jeep) é de 2015, no governo Dilma.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R014": {
+    "verdict": null,
+    "rationale": "O governo anunciou em 2024 100 novos campi de institutos federais, 38 deles no Nordeste, com conclusão prevista para o fim de 2026. Trata-se de anúncio e obras em andamento, não de unidades entregues.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R015": {
+    "verdict": "sustentada",
+    "rationale": "As obras do campus do ITA em Fortaleza foram concluídas em 2026, com aulas previstas para 2027. O Ceará é o estado que mais aprova estudantes no vestibular do ITA.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R016": {
+    "verdict": "sustentada",
+    "rationale": "Os indicadores da PNAD/IBGE de 2002–2003 mostram o Nordeste com as maiores taxas de pobreza e de analfabetismo do país.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R017": {
+    "verdict": "contradita",
+    "rationale": "O PIB cresceu cerca de 4% em 2011, no governo Dilma, e 4,8% em 2021, no governo Bolsonaro, segundo o IBGE.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R018": {
+    "verdict": null,
+    "rationale": "A ordem de grandeza está correta: corrigido apenas pelo INPC desde abril de 2003, o mínimo estaria em torno de R$ 820 (cálculo do Ranking). Mas houve ganho real em 2019, no governo Bolsonaro, pela regra de valorização herdada. Mesmo veredito dado na Band para “não fizeram nenhum ano”.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R019": {
+    "verdict": null,
+    "rationale": "O resultado depende do recorte. Considerando toda a Presidência, o governo Bolsonaro gastou R$ 82,4 milhões em quatro anos, e o governo Lula cerca de R$ 45,2 milhões de 2023 a 2025, o que dá média anual maior para Bolsonaro. Mas levantamento com dados do TCU apontou R$ 55,5 milhões de Lula até abril de 2025, acima dos R$ 32,6 milhões corrigidos de Bolsonaro em um recorte do CPGF da Presidência. Não há base única que confirme os “quase 30%”.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R020": {
+    "verdict": "sustentada",
+    "rationale": "O decreto presidencial fixou o salário mínimo de 2026 em R$ 1.621.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R021": {
+    "verdict": "sustentada",
+    "rationale": "A PEC que acaba com a escala 6×1 foi aprovada pelo Congresso e promulgada em 16/10/2026.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R022": {
+    "verdict": "sustentada",
+    "rationale": "Em dezembro de 2024, 28,5 milhões de benefícios do INSS (cerca de 70% do total) tinham valor de até um salário mínimo. O número citado está abaixo do real.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R023": {
+    "verdict": "contradita",
+    "rationale": "O Desenrola 2.0 renegociou cerca de 1,4 milhão de dívidas (R$ 20 bilhões), segundo o balanço divulgado. Não há registro de 46 milhões de pessoas atendidas; o número supera até o total de inadimplentes atendidos pelo primeiro Desenrola (15 milhões).",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R024": {
+    "verdict": "contradita",
+    "rationale": "Os jogos on-line, como o “tigrinho”, só passaram a ser permitidos com a Lei 14.790/2023, sancionada por Lula. Antes disso, operavam sem autorização; o governo Bolsonaro não regulamentou nem autorizou esses jogos.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R025": {
+    "verdict": null,
+    "rationale": "O Desenrola Brasil foi criado por medida provisória em junho de 2023 e começou a operar em julho, cerca de seis meses após a posse.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R026": {
+    "verdict": null,
+    "rationale": "A MP foi editada, mas o cronograma oficial prevê o chamamento em novembro, propostas em dezembro e contratos em fevereiro de 2027.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R027": {
+    "verdict": null,
+    "rationale": "O Desenrola 3.0 foi criado por medida provisória (MPV 1393/2026), que tramita a partir da Câmara.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R028": {
+    "verdict": null,
+    "rationale": "A lei foi sancionada em 21/10/2026 e perdoa R$ 12,6 bilhões em dívidas de cerca de 3,6 milhões de MEIs. O número de beneficiários é um arredondamento aceitável, mas o valor está superestimado em mais de R$ 2 bilhões.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R029": {
+    "verdict": "sustentada",
+    "rationale": "O Ministério da Fazenda informou 15,06 milhões de pessoas beneficiadas e R$ 53 bilhões em dívidas renegociadas pelo Desenrola Brasil.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R030": {
+    "verdict": "sustentada",
+    "rationale": "O país tinha 17,16 milhões de MEIs em junho de 2026; o MEI foi criado no segundo mandato de Lula. Mesmo veredito dado na Band.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R031": {
+    "verdict": "sustentada",
+    "rationale": "A Lei Geral da Micro e Pequena Empresa (Lei Complementar 123) foi sancionada em dezembro de 2006, no primeiro governo Lula.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R032": {
+    "verdict": "sustentada",
+    "rationale": "Lula assinou em 25/09/2026 medida provisória que proíbe as apostas online, com efeito imediato.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R033": {
+    "verdict": "sustentada",
+    "rationale": "A mesma lei eleva o teto de faturamento do MEI de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil em 2028, e permite contratar até dois empregados.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R034": {
+    "verdict": "contradita",
+    "rationale": "O programa de escolas cívico-militares do governo Bolsonaro chegou a 215 escolas cadastradas no MEC; o governo Lula decidiu encerrá-lo em julho de 2023.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R035": {
+    "verdict": null,
+    "rationale": "Segundo o MEC, a taxa de abandono no ensino médio caiu 43%, de 6,4% em 2024 para 3,6% em 2025, após o Pé-de-Meia. O percentual citado não corresponde ao dado oficial.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R036": {
+    "verdict": null,
+    "rationale": "Bolsonaro defendeu e promoveu o uso da cloroquina contra a covid, sem eficácia comprovada, e o governo ampliou a produção pelo laboratório do Exército. Mas o remédio já existia e não há registro de que ele tenha lucrado com a venda.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R037": {
+    "verdict": "sustentada",
+    "rationale": "O FNDE registrou 5.642 obras da educação básica inacabadas ou paralisadas em janeiro de 2023, entre creches, escolas e quadras.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R038": {
+    "verdict": "sustentada",
+    "rationale": "Em dezembro de 2020, Bolsonaro disse sobre a vacina da Pfizer: “Se você virar um jacaré, é problema seu”.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R039": {
+    "verdict": "contradita",
+    "rationale": "No debate da Band (18/10), ao ser perguntado se pegaria “a motosserra emprestada do Milei”, Flávio respondeu: “O que eu vou fazer, Lula, é tesourada na corrupção do seu governo”.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R040": {
+    "verdict": "contradita",
+    "rationale": "Não há registro de consumo de carne de burro como efeito da pobreza. O caso se refere a uma iniciativa produtiva localizada na Patagônia, que o próprio produtor diz não ter relação com a crise; o governo argentino tratou o episódio como caso isolado.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R041": {
+    "verdict": null,
+    "rationale": "A pobreza atingiu 52,9% no 1º semestre de 2024, primeiro ano de Milei, caiu para 28,2% no 2º semestre de 2025 e voltou a 32,3% no 1º semestre de 2026, segundo o INDEC. Nenhum dos dados corresponde a 40%.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R042": {
+    "verdict": null,
+    "rationale": "Bolsonaro imitou uma pessoa com falta de ar em lives de março e maio de 2021, ao criticar o protocolo de Mandetta. A imitação não se referia à crise de oxigênio de Manaus (janeiro de 2021), como sugere a fala.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R043": {
+    "verdict": null,
+    "rationale": "Lula perdeu o dedo mínimo da mão esquerda em acidente na Metalúrgica Independência quando tinha 18 anos, em 1963, segundo biografias; algumas fontes citam 19 anos, em 1964. O turno de trabalho não foi confirmado.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R044": {
+    "verdict": null,
+    "rationale": "As viagens de ônibus e barco pelo país ficaram conhecidas como Caravanas da Cidadania e começaram em 1993, não em 1989. A Fundação Perseu Abramo, ligada ao PT, registra cerca de 30 mil quilômetros percorridos.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R045": {
+    "verdict": "sustentada",
+    "rationale": "A Universidade do Rio de Janeiro, atual UFRJ, criada em 1920, é considerada a primeira universidade do país, 420 anos após 1500.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R046": {
+    "verdict": "sustentada",
+    "rationale": "Na reunião ministerial de 22/04/2020, o então ministro Ricardo Salles sugeriu aproveitar a pandemia para “ir passando a boiada” e mudar regras ambientais.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R047": {
+    "verdict": "sustentada",
+    "rationale": "Em 2019, o governo Bolsonaro extinguiu os comitês do Fundo Amazônia, que ficou paralisado por quase três anos com cerca de R$ 3,2 bilhões parados. O STF determinou a reativação em novembro de 2022, e o fundo voltou a operar em 2023, no governo Lula.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R048": {
+    "verdict": null,
+    "rationale": "O valor é próximo do superávit em dólares: o MDIC projeta US$ 84,4 bilhões para 2026 (US$ 61,8 bilhões até setembro). Em reais, o saldo é cerca de cinco vezes maior. Em 2025, o superávit foi de US$ 68,3 bilhões.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R049": {
+    "verdict": null,
+    "rationale": "O Brasil saiu do Mapa da Fome da FAO em 2014, no governo Dilma, não em 2012. Os 33,1 milhões são estimativa da Rede Penssan (insegurança alimentar grave); pelo critério da FAO eram cerca de 15 milhões. Mesmo veredito dado na checagem do JN. A transcrição registra “33 mil”, provável erro de fala ou de transcrição.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R050": {
+    "verdict": "sustentada",
+    "rationale": "O Plano Safra 2026/27 tem R$ 525,1 bilhões para a agricultura empresarial e R$ 97,3 bilhões para a familiar, os maiores valores nominais da série.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R051": {
+    "verdict": "sustentada",
+    "rationale": "As exportações de 2025 somaram US$ 348,7 bilhões, recorde histórico. Em 2026, até setembro, cresceram 11,5% sobre o mesmo período de 2025.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R052": {
+    "verdict": "sustentada",
+    "rationale": "O ministro da Agricultura informou 660 novos mercados abertos até 30/07/2026, com meta de 700. O arredondamento é razoável.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R053": {
+    "verdict": "sustentada",
+    "rationale": "As linhas do Plano Safra são equalizadas pelo Tesouro, com taxas de 0,5% a 12,5% ao ano, abaixo da Selic.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R054": {
+    "verdict": null,
+    "rationale": "Flávio assinou, como advogado, recurso ao STJ contra a ida do PM a júri popular, mas o recurso foi negado. O policial é acusado, não condenado. Mesmo veredito dado na Band.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R055": {
+    "verdict": null,
+    "rationale": "Lula protocolou no TSE, em 20/10, autorização para quebra de seus sigilos e dos filhos, e sua campanha aceitou as condições de Flávio. Flávio não entregou autorização equivalente: a equipe jurídica de sua campanha protocolou petição com condições, entre elas a abertura do sigilo de Marcola, ex-chefe de gabinete da Presidência, e não a concordância de um ministro do STF. Não há registro da participação de Deltan Dallagnol. O núcleo da fala (Lula entregou, Flávio não) se sustenta; os detalhes sobre a ausência da campanha adversária, Dallagnol e a condição citada não.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R056": {
+    "verdict": null,
+    "rationale": "O pedido da empresa ligada a Richarlison, de setembro de 2021, não foi concluído; o da empresa de Willer Tomaz, amigo de Flávio, foi aprovado em julho de 2022, com procedimento especial aberto e concluído no mesmo dia. Mas não há registro de que Flávio tenha indicado o dirigente da SPU, e os R$ 10 milhões são valor informado pelo próprio jogador. A Justiça decidiu a favor da empresa de Tomaz.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R057": {
+    "verdict": null,
+    "rationale": "Flávio levou Francisco Maximiano, dono da Precisa, representante da Covaxin, a uma reunião virtual com o presidente do BNDES em 13 de outubro de 2020; Flávio diz que o tema foi financiamento de outra empresa de Maximiano, e a CPI da Covid vinculou a atuação da Precisa ao senador. Não há registro de encontro em barco nem em julho de 2020: o país atingiu 100 mil mortes em agosto, dois meses antes da reunião. A relação de Flávio com o fornecedor da Covaxin é documentada; a data e o local citados não.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R058": {
+    "verdict": "sustentada",
+    "rationale": "Em 2005, como deputado estadual, Flávio concedeu a Medalha Tiradentes a Adriano da Nóbrega, depois apontado como chefe de milícia. A mãe e a esposa de Adriano trabalharam em gabinetes de Flávio até 2019. A transcrição registra “irmã”; o registro é de mãe e esposa.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R059": {
+    "verdict": "sustentada",
+    "rationale": "Em 2009, a Alerj ampliou a licença de 120 para 180 dias por 45 a 1; o único voto contra foi de Flávio. Na Band, Lula havia dito “deputado federal” (Impreciso); desta vez a afirmação está correta.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R060": {
+    "verdict": "sustentada",
+    "rationale": "Flávio usou a expressão em publicações antigas nas redes sociais, que apagou em outubro de 2026.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R061": {
+    "verdict": "sustentada",
+    "rationale": "No bloco 2 deste debate, Flávio disse que Lula “dá com uma mão e tira com nove dedos”. Flávio pediu desculpas na tréplica. Fontes: transcrição do debate (bloco 2).",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R062": {
+    "verdict": "sustentada",
+    "rationale": "Flávio classificou a MP que proíbe as bets de “estelionato eleitoral” e defende manter as apostas esportivas regulamentadas. Ele promete, porém, acabar com os cassinos online.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R063": {
+    "verdict": "sustentada",
+    "rationale": "Daniel Vorcaro, dono do Banco Master, está preso preventivamente desde março de 2026, após a liquidação do banco pelo Banco Central em novembro de 2025. Mesmo veredito dado na Band para a afirmação de que Vorcaro foi preso. Fontes: fontes da checagem do debate da Band (prisão preventiva de Vorcaro, 04 / 03 / 2026).",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R064": {
+    "verdict": "contradita",
+    "rationale": "Na entrevista ao Jornal Nacional de 15/10/2026, Lula declarou ser favorável à redução da maioridade penal para 16 anos em casos de crimes hediondos. Historicamente, o PT se opôs à redução.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R065": {
+    "verdict": "contradita",
+    "rationale": "Em 2017, Lula disse que o jovem rouba celular “para vender, para ganhar um dinheirinho”. A menção à “cervejinha” veio de outro trecho da mesma entrevista, sobre torcidas de futebol, e foi unida à primeira em vídeo editado. Lula não defendeu que ladrões de celular não sejam presos; em 2022, o TSE suspendeu propaganda que associava Lula a ladrões.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R066": {
+    "verdict": null,
+    "rationale": "Pela Lei Antifacção (Lei 15.358/2026), a pena-base para líderes é de 20 a 40 anos e pode chegar a 80 com causas de aumento, mas o Código Penal limita o cumprimento efetivo a 40 anos. Mesmo veredito dado na Band. Fontes: Lei 15.358 / 2026 e Código Penal (art. 75), citados na checagem da Band.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R067": {
+    "verdict": null,
+    "rationale": "A concentração da Rua dos Protestantes foi desfeita em 2025, mas reportagens de 2026 registram a dispersão dos usuários em grupos menores por outras áreas do centro. O governo afirma que não há mais concentração massiva.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R068": {
+    "verdict": "sustentada",
+    "rationale": "O sargento Roger Dias, da PM de Minas, foi morto em janeiro de 2024 por um preso que não voltou da saída temporária. Lula vetou o trecho da lei que acabava com a saída para visita à família, e o Congresso derrubou o veto em maio de 2024. Mesmo veredito dado na Band.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R069": {
+    "verdict": "sustentada",
+    "rationale": "O governo Lula se opôs publicamente à classificação de PCC e CV como organizações terroristas pelos EUA e reiterou que rejeita essa classificação.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R070": {
+    "verdict": "sustentada",
+    "rationale": "O policial é acusado pela morte da menina, mas ainda não foi julgado. Flávio, como advogado, recorreu ao STJ contra o envio do caso ao júri popular, recurso que foi negado.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R071": {
+    "verdict": "sustentada",
+    "rationale": "A audiência de custódia foi regulamentada pela Resolução 213/2015 do CNJ, aprovada quando Ricardo Lewandowski presidia o STF e o CNJ, durante o governo Dilma. Lewandowski depois foi ministro da Justiça de Lula.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R072": {
+    "verdict": "sustentada",
+    "rationale": "A população em situação de rua inscrita no CadÚnico passou de 198,7 mil em dezembro de 2022 para 392,4 mil em junho de 2026, alta de 97,4%. Parte do aumento pode refletir a ampliação de cadastros.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R073": {
+    "verdict": "sustentada",
+    "rationale": "O Anuário Brasileiro de Segurança Pública registrou recorde de 1.571 feminicídios em 2025, o quarto recorde seguido. Mesmo veredito dado no JN e na Band.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R074": {
+    "verdict": "sustentada",
+    "rationale": "Segundo o Fórum Brasileiro de Segurança Pública, enquanto a violência em espaços públicos recua, a violência dentro dos lares segue crescendo; 62% dos feminicídios de 2025 ocorreram na casa da vítima.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R075": {
+    "verdict": "sustentada",
+    "rationale": "A Lei 14.064/2020 (Lei Sansão), sancionada por Bolsonaro em setembro de 2020, elevou a pena por maus-tratos a cães e gatos para dois a cinco anos de reclusão.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R076": {
+    "verdict": "sustentada",
+    "rationale": "Em 2016, o FBI passou a classificar a crueldade contra animais como crime grave em sua base nacional, justamente pela associação entre maus-tratos e violência contra pessoas.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R077": {
+    "verdict": "contradita",
+    "rationale": "A edição mais recente divulgada, o Pisa 2022, foi aplicada no último ano do governo Bolsonaro, e as notas ficaram praticamente iguais às de 2018 (379 em matemática, 410 em leitura e 403 em ciências). Os resultados da edição 2025 ainda não foram divulgados.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R078": {
+    "verdict": null,
+    "rationale": "O orçamento não foi zerado: em 2025, o governo remanejou R$ 685,9 milhões dos cerca de R$ 1,5 bilhão do programa Escola em Tempo Integral para o Pé-de-Meia, e a execução até julho foi de apenas 0,02% da dotação. O MEC afirmou que o programa seria custeado com recursos do Fundeb.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R079": {
+    "verdict": null,
+    "rationale": "Bolsonaro foi socorrido pelo SUS na Santa Casa de Juiz de Fora. O autor do ataque, Adélio Bispo, foi filiado ao PSOL de 2007 a 2014, mas agiu sozinho; não houve “integrantes”, no plural.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R080": {
+    "verdict": null,
+    "rationale": "Em fevereiro de 2026, o governo editou medida provisória que abriu linha de crédito do FGTS, operada pela Caixa, para hospitais filantrópicos (cerca de R$ 4 bilhões em 2026). A linha é voltada a investimento, não ao refinanciamento das dívidas do setor, estimadas em R$ 15 bilhões.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R081": {
+    "verdict": "sustentada",
+    "rationale": "A bancada do PT, liderada por Lula, votou contra o texto final da Constituinte em protesto, mas assinou a Constituição promulgada em 1988, segundo a própria Fundação Perseu Abramo, ligada ao partido.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R082": {
+    "verdict": "sustentada",
+    "rationale": "Auditoria do TCU apontou espera média de 719 dias para cirurgia de câncer de tireoide no SUS em 2025, contra 75 dias em 2024.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R083": {
+    "verdict": "sustentada",
+    "rationale": "Segundo o Conselho Federal de Medicina, a tabela SUS paga R$ 10 pela consulta médica, valor sem correção há anos.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R084": {
+    "verdict": "sustentada",
+    "rationale": "Estudo do Conass e do Conasems mostra que a participação da União no financiamento da saúde pública caiu de 52% em 2002 para 40% em 2023, enquanto municípios e estados ampliaram a fatia.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R085": {
+    "verdict": "sustentada",
+    "rationale": "A Tabela SUS Paulista, em vigor desde 2024, complementa os valores pagos a hospitais filantrópicos (cerca de R$ 6 bilhões em 2025). O estado registrou recorde de 1,3 milhão de cirurgias eletivas em 2025, e hospitais relatam redução de filas.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R086": {
+    "verdict": "sustentada",
+    "rationale": "A lei de renegociação do Fies, sancionada por Bolsonaro em junho de 2022, permitiu descontos de até 99% para devedores inscritos no CadÚnico; para os demais, a partir de 77%.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R087": {
+    "verdict": "sustentada",
+    "rationale": "Em janeiro de 2022, o piso do magistério foi reajustado em 33,24%, o maior desde a criação do piso. O índice decorre da fórmula prevista em lei, atrelada ao Fundeb.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R088": {
+    "verdict": "sustentada",
+    "rationale": "Levantamentos apontam mais de 2 milhões de crianças sem vaga em creche no país.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R089": {
+    "verdict": null,
+    "rationale": "O valor de R$ 600 foi pago no segundo semestre de 2022, mas era temporário, válido até dezembro daquele ano, e não estava no Orçamento de 2023. Foi mantido pela PEC de Transição. Mesmo veredito dado nas checagens do JN e da Band.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R090": {
+    "verdict": null,
+    "rationale": "A reduflação existe e é documentada. Mas as embalagens de 10 ovos já eram regra em 2022, no governo Bolsonaro, e não foram localizados registros que confirmem as medidas citadas para chocolate (120 g → 80 g) e papel higiênico (40 m → 20 m). As versões de 800 g de sabão em pó são produtos concentrados.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R091": {
+    "verdict": null,
+    "rationale": "O piso do Bolsa Família subiu R$ 91 por mês (cerca de R$ 3 por dia), primeira correção desde março de 2023, mesmo veredito dado na Band para o valor. Mas o reajuste foi anunciado 17 dias antes do primeiro turno, em setembro, e não há 17 dias.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R092": {
+    "verdict": "sustentada",
+    "rationale": "Segundo o Tesouro Nacional, a carga tributária bruta chegou a 32,4% do PIB em 2025 (dado preliminar), o maior patamar da série iniciada em 2010. Em 2024, havia sido de 32,22%.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R093": {
+    "verdict": "sustentada",
+    "rationale": "A Fazenda estimou a alíquota de referência em 27,97% após as mudanças feitas pela Câmara, acima da maior alíquota cobrada hoje no mundo (Hungria, 27%). A alíquota definitiva será calibrada durante a transição.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R094": {
+    "verdict": "sustentada",
+    "rationale": "A CBS passa a ser cobrada em 2027; em 2026 houve apenas a fase de teste. A transição completa vai até 2033.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R095": {
+    "verdict": "sustentada",
+    "rationale": "No ranking de juros reais de abril de 2026, o Brasil aparece em 2º lugar (9,33% ao ano), atrás apenas da Rússia.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R096": {
+    "verdict": "sustentada",
+    "rationale": "A Serasa registrou 81,7 milhões de inadimplentes em fevereiro de 2026, o maior nível da série.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R097": {
+    "verdict": null,
+    "rationale": "A queda ocorreu, mas foi menor: o DI para janeiro de 2028 recuou de 13,51% para 12,6%, e os contratos longos caíram cerca de 1,5 ponto. Mesmo veredito dado na Band. Fontes: Valor Econômico / B3, dados de DI citados na checagem da Band.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R098": {
+    "verdict": "sustentada",
+    "rationale": "A dívida bruta do governo geral chegou a R$ 11,1 trilhões (82,9% do PIB) em agosto de 2026. Mesmo veredito dado no JN.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R099": {
+    "verdict": "sustentada",
+    "rationale": "O Copom reduziu a Selic para 13,75% ao ano em setembro de 2026.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R100": {
+    "verdict": "sustentada",
+    "rationale": "O Focus de setembro de 2022 projetava Selic de 7,50% no fim de 2025. Mesmo veredito dado no JN.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R101": {
+    "verdict": "sustentada",
+    "rationale": "Os juros nominais do setor público somaram R$ 1,18 trilhão em 12 meses até agosto de 2026 (8,86% do PIB), acima do valor citado.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R102": {
+    "verdict": "sustentada",
+    "rationale": "A autonomia do Banco Central foi aprovada pelo Congresso e sancionada por Bolsonaro em fevereiro de 2021 (Lei Complementar 179).",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R103": {
+    "verdict": "contradita",
+    "rationale": "Segundo o governo federal, R$ 90 bilhões dos R$ 111 bilhões anunciados para o RS haviam sido executados até novembro de 2025 (cerca de 81%). O total inclui crédito, antecipações e alívio da dívida, não apenas repasses diretos. Não foi localizado levantamento que indique execução abaixo de 30%.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R104": {
+    "verdict": null,
+    "rationale": "Os governos kirchneristas somam cerca de 16 anos: Néstor e Cristina Kirchner (2003–2015) e Alberto Fernández (2019–2023). Entre eles houve o governo Macri (2015–2019). Mesmo critério aplicado a “20 anos de PT” (cálculo do Ranking). Fontes: cálculo do Ranking a partir dos mandatos presidenciais.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R105": {
+    "verdict": "sustentada",
+    "rationale": "A inflação da Argentina em 2023, ano em que Milei assumiu (dezembro), foi de 211,4%, segundo o INDEC.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R106": {
+    "verdict": "sustentada",
+    "rationale": "Em outubro de 2023, ainda no governo de Alberto Fernández, o Banco Central argentino elevou a taxa básica para 133% ao ano, acima do valor citado.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R107": {
+    "verdict": null,
+    "rationale": "O Trata Brasil, com dados do SNIS, aponta cerca de 32 milhões de brasileiros sem acesso a água tratada.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R108": {
+    "verdict": null,
+    "rationale": "A meta legal continua sendo 2033. Projeção do Trata Brasil (2024) indica que, no ritmo atual, a universalização só ocorreria em 2070, mas o estudo atribui o atraso ao avanço lento desde 2020, não a medidas do atual governo.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R109": {
+    "verdict": "sustentada",
+    "rationale": "Levantamento do TCU de 2019 (Acórdão 1.079/2019) identificou 14.403 obras paralisadas financiadas com recursos federais.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R110": {
+    "verdict": "sustentada",
+    "rationale": "O TCU registrou 8.603 obras paralisadas, 41% das 21.007 obras mapeadas, em levantamento divulgado em outubro de 2023.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R111": {
+    "verdict": "sustentada",
+    "rationale": "O TCU contabilizou 11.469 obras paralisadas (50,7% de 22.621), com dados de abril de 2025 divulgados em julho de 2025. O arredondamento é razoável. O relatório é de 2025, e não deste ano, e o total inclui obras iniciadas em governos anteriores.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R112": {
+    "verdict": "sustentada",
+    "rationale": "Em agosto de 2021, portaria do governo Bolsonaro determinou a isenção de motocicletas nas concessões de rodovias federais então em estruturação (Dutra, BR-381/262, Rodovias Integradas do Paraná, BR-040 e outras).",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R113": {
+    "verdict": "sustentada",
+    "rationale": "Balanço do Ministério das Comunicações de dezembro de 2022: 21,3 mil pontos, cerca de 3,2 mil cidades e mais de 11 milhões de pessoas atendidas. O Wi-Fi Brasil é a continuidade do programa GESAC, criado em 2002.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R114": {
+    "verdict": "sustentada",
+    "rationale": "O Marco Legal do Saneamento (Lei 14.026/2020) foi sancionado por Bolsonaro e fixa como meta 99% de acesso a água e 90% de coleta e tratamento de esgoto até 2033.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R115": {
+    "verdict": "sustentada",
+    "rationale": "Segundo o Trata Brasil, com dados do SNIS, mais de 90 milhões de brasileiros não têm coleta de esgoto.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R116": {
+    "verdict": "sustentada",
+    "rationale": "No Senado, o marco foi aprovado por 65 votos a 13, com os seis senadores do PT votando contra. O partido também tentou adiar a votação.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R117": {
+    "verdict": "contradita",
+    "rationale": "As taxas máximas do Plano Safra 2026/27 vão de 8% a 12,5% ao ano (nominais). Com inflação de 4,58% em 12 meses, o juro real fica entre cerca de 3% e 8%, muito abaixo de 20%. Nem a Selic nominal (14,5%) chega a esse patamar.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R118": {
+    "verdict": null,
+    "rationale": "Em agosto de 2022, no JN, Lula falou em um setor do agronegócio “fascista e direitista”. Ele se referiu a uma parte do setor, não ao agronegócio como um todo.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R119": {
+    "verdict": "sustentada",
+    "rationale": "O Centro-Oeste lidera a produção nacional de grãos, com mais de 40% da safra, segundo a Conab.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R120": {
+    "verdict": "sustentada",
+    "rationale": "Em comício em Florianópolis, em 19/09/2026, Lula disse sobre o agro: “Se dependesse de dinheiro do governo, eles deveriam não só votar, mas se ajoelhar para mim”.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R121": {
+    "verdict": "sustentada",
+    "rationale": "Flávio Bolsonaro foi deputado estadual no Rio de Janeiro por quatro mandatos (2003–2019) e é senador desde 2019.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R122": {
+    "verdict": "sustentada",
+    "rationale": "O Ministério da Agricultura bloqueou R$ 461,7 milhões do seguro rural em 2026, quase metade do orçamento. Em fevereiro de 2025, o Tesouro suspendeu novas contratações das linhas equalizadas do Plano Safra por falta de orçamento, incluindo o Pronaf.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R123": {
+    "verdict": null,
+    "rationale": "Os prazos foram adiados várias vezes desde os governos Lula e Dilma. Mas o Eixo Leste chegou a 100% de operação em 2017–2018, no governo Temer; o governo Bolsonaro concluiu o Eixo Norte e investiu cerca de 25% do total aplicado na obra, segundo o próprio MDR.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R124": {
+    "verdict": "sustentada",
+    "rationale": "Nas lives de março e maio de 2021, Bolsonaro imitou uma pessoa com falta de ar ao criticar a orientação do início da pandemia, atribuída a Mandetta, de procurar o hospital apenas com falta de ar.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R125": {
+    "verdict": "sustentada",
+    "rationale": "O Nordeste tem a maior taxa de mortes violentas intencionais do país em 2025 (31,6 por 100 mil, contra 19,1 na média nacional), e oito das dez cidades mais violentas ficam em estados governados pelo PT, segundo o Anuário Brasileiro de Segurança Pública.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R126": {
+    "verdict": "sustentada",
+    "rationale": "Investigações e reportagens registram a expansão do Comando Vermelho no Ceará e na Bahia nos últimos anos, com disputas territoriais e expulsão de moradores. A atribuição da expansão ao presidente é juízo político e não foi avaliada.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R127": {
+    "verdict": null,
+    "rationale": "A investigação do MP-RJ sobre seu antigo gabinete na Alerj tinha como objeto a “rachadinha”, não milícia. Mas o MP apontou o miliciano Adriano da Nóbrega como integrante do “núcleo executivo da organização criminosa” liderada pelo senador. O caso foi anulado pelo STJ em 2021.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R128": {
+    "verdict": null,
+    "rationale": "Somados os mandatos de Lula e Dilma (2003 a maio de 2016) e o atual (desde 2023), o PT governou cerca de 17 dos últimos 24 anos. Mesmo veredito dado na Band e na GloboNews. Fontes: cálculo do Ranking a partir dos mandatos presidenciais.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R129": {
+    "verdict": null,
+    "rationale": "O STJ manteve, em junho de 2025, decisão favorável à empresa do advogado Willer Tomaz, e as ações foram encerradas após desistência dos autores. Mas o terreno, em regime de ocupação da União, teve em seu histórico empresa ligada a Richarlison e sócios, que pedira a regularização à SPU em 2021.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R130": {
+    "verdict": null,
+    "rationale": "Reportagens relatam que Vorcaro buscou interlocutores ligados a Alexandre Padilha para captar até R$ 10 bilhões de fundos de pensão, e o Master entrou na lista do Ministério da Previdência em 2024. A propina de 10% é versão atribuída ao próprio Vorcaro, sem comprovação; não há registro de investimento efetivo dos fundos nem de ato de ofício atribuído a Padilha, que nega irregularidades.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R131": {
+    "verdict": null,
+    "rationale": "Lula foi condenado por corrupção e lavagem de dinheiro nos casos do triplex e do sítio, mas as condenações foram anuladas pelo STF em 2021, que considerou a Justiça Federal de Curitiba incompetente. Os imóveis de fato não estavam em nome de Lula.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R132": {
+    "verdict": null,
+    "rationale": "Na campanha, Lula prometeu derrubar os sigilos de 100 anos impostos por Bolsonaro. Seu governo classificou como reservados os registros de visitas ao Alvorada, mas no grau “reservado”, que vale por cinco anos, não por 100.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R133": {
+    "verdict": null,
+    "rationale": "A Lei 14.790/2023, do governo Lula, regulamentou as bets e autorizou os jogos on-line como o “tigrinho”; em setembro de 2026, o governo editou MP proibindo as apostas on-line. Lula não “criou” o jogo, que já operava no país sem regulamentação, e as apostas de quota fixa foram autorizadas em 2018.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R134": {
+    "verdict": "sustentada",
+    "rationale": "Lulinha vive desde 2013 em apartamento de mais de 500 m² em Moema registrado em nome de Jonas Suassuna, ex-sócio dele, que também foi um dos donos do sítio de Atibaia. O valor de “até R$ 15 milhões” não foi confirmado.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R135": {
+    "verdict": "sustentada",
+    "rationale": "O GSI negou acesso, via Lei de Acesso à Informação, aos registros de entrada e saída da lobista Roberta Luchsinger no Alvorada entre 2023 e 2026, alegando risco à segurança. A motivação atribuída por Flávio é especulação.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R136": {
+    "verdict": "sustentada",
+    "rationale": "Na campanha de 2022, Lula prometeu que o brasileiro voltaria a comer “picanha e tomar uma cervejinha”; em 2025 disse que não havia esquecido a promessa. A “abóbora” é figura de linguagem e não foi avaliada.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  },
+  "R137": {
+    "verdict": "sustentada",
+    "rationale": "Em fevereiro de 2025, Lula disse: “Se o produto está caro, você não compra”, ao pedir ação dos consumidores contra a alta de preços.",
+    "decisive": [],
+    "missing": null,
+    "source_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026"
+  }
+}

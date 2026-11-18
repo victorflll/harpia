@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <script>try{if(localStorage.getItem("tema")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+  <title>Harpia · Checagem multiagente</title>
+  <link rel="stylesheet" href="/static/style.css?v=6">
+  <script src="/static/panel.js?v=6" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-meta"><span>Laboratório multiagente</span><span><span class="environment" id="base-label">Porto Neblina · base sintética</span><button type="button" class="theme-toggle" id="theme-toggle">Tema escuro</button></span></div>
+    <div class="brand"><span class="mark" aria-hidden="true">✓</span>Harpia</div>
+    <p class="tagline">Olhos de gavião-real sobre o que se diz em público.</p>
+  </header>
+  <div class="base-selector">
+    <label for="dataset">Base de análise</label>
+    <select id="dataset">
+      <option value="sintetica">Sintética · 100 casos</option>
+      <option value="real">Real · 137 checagens</option>
+    </select>
+    <span id="sample-description"></span>
+  </div>
+  <nav class="views" aria-label="Visões do painel">
+    <button type="button" data-view="matrix" aria-pressed="true">01 <strong>Matriz de casos</strong></button>
+    <button type="button" data-view="detail" aria-pressed="false">02 <strong>Dossiê e decisão</strong></button>
+    <button type="button" data-view="ablation" aria-pressed="false">03 <strong>Ablação</strong></button>
+  </nav>
+  <main id="matrix" class="overview">
+    <div class="overview-head">
+      <div><div class="eyebrow">01 / COMPARAÇÃO ENTRE AGENTES</div><h2>Matriz de casos</h2>
+      <p>Cada linha é um caso. Abra o dossiê para ver as evidências por trás dos pareceres.</p></div>
+      <div class="batch-actions">
+        <button type="button" class="primary" id="run-sample" disabled>Analisar 10 casos com API</button>
+        <button type="button" class="secondary" id="stop-batch" hidden>Parar após este caso</button>
+      </div>
+    </div>
+    <p id="real-notice" class="dataset-notice" hidden>Referência do Ranking dos Políticos. As fontes citadas são coletadas ao analisar cada caso. Metadados desconhecidos geram ressalvas. O coordenador combina comparações numéricas e pareceres com referências documentais para decidir.</p>
+    <div class="matrix-tools">
+      <div class="filters" aria-label="Casos na matriz">
+        <button type="button" data-filter="sample" aria-pressed="true">Amostra <b data-count="sample">10</b></button>
+        <button type="button" data-filter="all" aria-pressed="false">Todos <b data-count="all">100</b></button>
+      </div>
+      <button type="button" id="resample" class="secondary">Sortear amostra</button>
+      <span id="sample-seed" class="cell-note"></span>
+      <input id="matrix-search" type="search" aria-label="Buscar na matriz" placeholder="Buscar caso ou categoria">
+      <button type="button" class="secondary answer-toggle" id="toggle-answers" aria-pressed="false" aria-controls="matrix-table">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z M15 12a3 3 0 1 0-6 0 3 3 0 1 0 6 0Z"/></svg>
+        <span>Mostrar gabarito</span>
+      </button>
+      <p id="matrix-status" role="status">Carregando a base…</p>
+    </div>
+    <div class="table-scroll" tabindex="0" aria-label="Tabela de casos e agentes">
+      <table id="matrix-table">
+        <thead><tr>
+          <th scope="col">Caso</th>
+          <th scope="col">Regras <small>Filtra fontes</small></th>
+          <th scope="col">Bayes <small>Estima probabilidades</small></th>
+          <th scope="col">LLM <small>Interpreta o texto</small></th>
+          <th scope="col">Neuro-simbólico <small>Compara fatos</small></th>
+          <th scope="col">Coordenador <small>Decisão final</small></th>
+          <th scope="col" id="answer-heading" hidden>Gabarito <small>Resposta esperada</small></th>
+        </tr></thead>
+        <tbody id="matrix-rows"></tbody>
+      </table>
+    </div>
+    <p class="footnote">A prévia da amostra executa regras e Bayes localmente. A análise em lote pode fazer até duas chamadas à API por caso e reaproveita resultados completos da sessão.</p>
+  </main>
+  <main id="ablation" class="overview" hidden>
+    <div class="overview-head"><div>
+      <div class="eyebrow">03 / EXPERIMENTO DE ABLAÇÃO</div><h2>O que muda ao retirar um agente?</h2>
+      <p>Compare cada veredito com o sistema completo. Os pareceres dos agentes mantidos são reaproveitados.</p>
+    </div></div>
+    <div id="ablation-content"></div>
+  </main>
+  <div class="workspace" id="detail" hidden>
+    <nav class="library" aria-label="Casos">
+      <div class="rail-top">
+        <div class="eyebrow">ACERVO</div>
+        <h1>Casos de checagem</h1>
+        <div class="filters" aria-label="Recorte da base">
+          <button type="button" data-filter="sample" aria-pressed="true">Amostra <b data-count="sample">10</b></button>
+          <button type="button" data-filter="all" aria-pressed="false">Todos <b data-count="all">100</b></button>
+        </div>
+        <input type="search" id="search" aria-label="Buscar na lista" placeholder="Buscar por ID ou publicação">
+      </div>
+      <div id="case-list" class="case-list"></div>
+    </nav>
+    <main id="workspace-main" aria-busy="true">
+      <div class="main-top"><span id="case-label" class="eyebrow">DOSSIÊ</span><span id="api-status" class="api-status"></span></div>
+      <div class="hero">
+        <div class="claim-block">
+          <span class="eyebrow">A alegação</span>
+          <h2 id="claim">Carregando o acervo…</h2>
+          <dl id="claim-context" class="claim-context" hidden></dl>
+          <div class="hero-actions">
+            <button type="button" id="run" disabled>Analisar com API <span aria-hidden="true">↗</span></button>
+            <button type="button" class="secondary" id="collect-sources" hidden>Coletar ou atualizar fontes citadas</button>
+          </div>
+          <p id="feedback" role="status"></p>
+        </div>
+        <section class="verdict" aria-labelledby="verdict-label">
+          <div class="eyebrow" id="verdict-label">Veredito do coordenador</div>
+          <div id="verdict-value">Aguardando análise</div>
+          <div class="meter" aria-hidden="true">
+            <span data-v="sustentada">Sustentada</span><span data-v="evidência insuficiente">Insuficiente</span><span data-v="contradita">Contradita</span>
+          </div>
+          <p id="verdict-reason">Selecione um caso para abrir o dossiê.</p>
+          <div id="disagreements"></div>
+          <ul id="decision-warnings" class="decision-warnings"></ul>
+        </section>
+      </div>
+      <section class="jury-section" aria-labelledby="jury-title">
+        <div class="section-heading"><h3 id="jury-title">Como cada agente votou</h3><span id="jury-agreement"></span></div>
+        <ol id="jury" class="jury"></ol>
+      </section>
+      <section id="claim-temporal" class="claim-temporal" hidden></section>
+      <ol class="decision-flow" id="decision-flow" aria-label="Como a decisão é formada"></ol>
+      <div class="analysis-grid">
+        <section aria-labelledby="agents-title">
+          <div class="section-heading"><h3 id="agents-title">Pareceres dos agentes</h3><span>04</span></div>
+          <div id="agents"></div>
+        </section>
+        <section aria-labelledby="evidence-title">
+          <div class="section-heading"><h3 id="evidence-title">Dossiê documental</h3><span id="document-count"></span></div>
+          <div id="source-reports"></div>
+          <div id="documents"></div>
+          <details class="gold"><summary>Consultar gabarito de referência</summary><div id="gold"></div></details>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
