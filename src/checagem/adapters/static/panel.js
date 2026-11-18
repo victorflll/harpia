@@ -10,6 +10,15 @@ const agents = {
 };
 const state = {catalog: [], sample: [], selected: null, filter: "sample", request: 0, previews: {}, results: new Map(), inflight: new Map(), api: false, batch: null, drawing: false, seed: null, showAnswers: false, answers: null, loadingAnswers: false, base: "sintetica", collecting: false};
 
+// "não se aplica" é uma resposta completa: o agente avaliou e não tem o que comparar.
+const answered = (agent) => agent?.status === "ok" || agent?.status === "não se aplica";
+
+// Preferências deste navegador: base escolhida e gabarito visível.
+const prefs = {
+  get(key) { try { return localStorage.getItem(key); } catch { return null; } },
+  set(key, value) { try { localStorage.setItem(key, value); } catch { /* sem armazenamento: segue sem lembrar */ } },
+};
+
 function element(tag, text, className) {
   const node = document.createElement(tag);
   if (text != null) node.textContent = text;
@@ -186,7 +195,8 @@ function renderCase(data) {
   const steps = [
     ["01 · Interpretar", data.agentes.llm?.status === "ok" ? data.agentes.llm.verdict : "Parecer de linguagem"],
     ["02 · Filtrar", admitted.length ? admitted.join(", ") + " admissível(is)" : "Nenhum documento admissível"],
-    ["03 · Comparar", data.agentes.neuro?.status === "ok" ? data.agentes.neuro.verdict : "Entidade, métrica, período e unidade"],
+    ["03 · Comparar", data.agentes.neuro?.status === "ok" ? data.agentes.neuro.verdict
+      : data.agentes.neuro?.status === "não se aplica" ? "Sem número comparável" : "Entidade, métrica, período e unidade"],
     ["04 · Decidir", resultado?.veredito || "Aguardando análise"]
   ];
   byId("decision-flow").replaceChildren(...steps.map(([title, body]) => {
@@ -226,6 +236,7 @@ function renderCase(data) {
   byId("document-count").textContent = String(caso.documents.length).padStart(2, "0");
   byId("documents").replaceChildren(...caso.documents.map((doc) => {
     const block = element("article", null, "document");
+    const viaSearch = (data.fontes || []).some((source) => source.document === doc.id && source.origem === "busca");
     const decisive = (resultado?.evidencias || []).filter((item) => item.document === doc.id);
     const body = element("details");
     body.append(element("summary", "Ler texto coletado"), element("p", doc.text));
@@ -233,6 +244,7 @@ function renderCase(data) {
       doc.period === "não informado" ? "Sem período único anotado" : "Período anotado " + doc.period,
       doc.version === "nao_verificada" ? "Versão documental não verificada" : doc.version].join(" · ")) ,
       element("strong", doc.origin));
+    if (viaSearch) block.append(element("span", "Encontrada na busca web", "search-tag"));
     if (doc.url) {
       block.append(sourceLink(doc.url, "Abrir fonte"), body);
     } else {
@@ -259,7 +271,7 @@ function renderCase(data) {
   byId("collect-sources").disabled = state.collecting;
   byId("source-reports").replaceChildren(...(data.fontes || []).map((source) => {
     const row = element("div", null, "source-report");
-    row.append(sourceLink(source.url, source.document + " · " + source.titulo),
+    row.append(sourceLink(source.url, (source.origem === "busca" ? "Busca · " : "") + source.document + " · " + source.titulo),
       element("small", source.status === "ok"
         ? "Texto coletado" + (source.truncated ? " · trecho limitado a 20 mil caracteres" : "")
         : source.error || source.status, "cell-note"));
@@ -272,8 +284,9 @@ function renderCase(data) {
     return row;
   }));
   byId("gold").className = "details";
-  byId("run").disabled = !data.api_configurada || state.collecting;
-  const unavailable = Object.entries(data.agentes).filter(([, opinion]) => opinion.status !== "ok");
+  byId("run").disabled = !data.api_configurada || state.collecting || state.inflight.has(caso.id);
+  syncRunButton();
+  const unavailable = Object.entries(data.agentes).filter(([, opinion]) => !answered(opinion));
   const partial = unavailable.length
     ? "Análise parcial. Indisponível: " + unavailable.map(([name]) => agents[name]).join(", ") + "."
     : "";
@@ -342,6 +355,14 @@ function openCase(id) {
   setView("detail");
 }
 
+function syncRunButton() {
+  const busy = state.inflight.has(state.selected);
+  const run = byId("run");
+  run.classList.toggle("busy", busy);
+  run.setAttribute("aria-busy", String(busy));
+  run.firstChild.textContent = busy ? "Analisando… " : "Analisar com API ";
+}
+
 function analyze(id) {
   if (state.inflight.has(id)) return state.inflight.get(id);
   const request = getJSON("/api/casos/" + encodeURIComponent(id) + "/analisar", {
@@ -352,18 +373,22 @@ function analyze(id) {
   }).finally(() => {
     state.inflight.delete(id);
     renderMatrix();
+    syncRunButton();
     renderAblation();
   });
   state.inflight.set(id, request);
   renderMatrix();
+  syncRunButton();
   return request;
 }
 
 function badge(label) {
   const styles = {"sustentada": "support", "contradita": "contradiction",
     "evidência insuficiente": "abstain", "indisponível": "contradiction",
-    "Aguardando API": "wait", "Não executado": "wait", "Em análise…": "wait"};
-  return element("span", label, "badge " + (styles[label] || ""));
+    "Aguardando API": "wait", "Não executado": "wait", "Em análise…": "wait", "não se aplica": "na"};
+  const node = element("span", label, "badge " + (styles[label] || ""));
+  if (label === "Em análise…") node.prepend(element("span", null, "spinner"));
+  return node;
 }
 
 function renderMatrix() {
@@ -375,6 +400,7 @@ function renderMatrix() {
     .some((value) => value.toLocaleLowerCase("pt-BR").includes(term)));
   byId("matrix-rows").replaceChildren(...rows.map((item) => {
     const row = element("tr");
+    row.classList.toggle("running", state.inflight.has(item.id));
     const heading = element("th");
     heading.scope = "row";
     const link = element("button", null, "case-link");
@@ -411,7 +437,7 @@ function renderMatrix() {
     if (run && Object.keys(run.resultado.divergencia).length) {
       coordinator.append(element("small", "↳ Divergência", "cell-note"));
     }
-    if (run && Object.values(run.agentes).some((agent) => agent.status !== "ok")) {
+    if (run && Object.values(run.agentes).some((agent) => !answered(agent))) {
       coordinator.append(element("small", "Análise parcial", "cell-note"));
     }
     row.append(coordinator);
@@ -420,18 +446,30 @@ function renderMatrix() {
       answer.append(badge(state.answers[item.id]));
       row.append(answer);
     }
+    row.append(actionCell(item.id));
     return row;
   }));
   if (!rows.length && state.catalog.length) {
     const row = element("tr");
     const cell = element("td", "Nenhum caso corresponde à busca.");
-    cell.colSpan = state.showAnswers ? 7 : 6;
+    cell.colSpan = state.showAnswers ? 8 : 7;
     row.append(cell);
     byId("matrix-rows").append(row);
   }
-  const scope = state.filter === "sample" ? state.sample : state.catalog.map((item) => item.id);
-  byId("run-sample").textContent = "Analisar " + scope.length + " casos com API";
-  byId("run-sample").disabled = !state.api || Boolean(state.batch) || state.drawing || !scope.length;
+  const scope = batchScope();
+  const missing = scope.filter(pending).length;
+  const idle = !state.api || Boolean(state.batch) || state.drawing;
+  for (const [id, force, label] of [
+    ["run-sample", false, missing ? "Analisar " + missing + " pendente" + (missing > 1 ? "s" : "") : "Nenhum pendente"],
+    ["run-all", true, "Reanalisar todos (" + scope.length + ")"],
+  ]) {
+    const button = byId(id);
+    const running = state.batch?.force === force;
+    button.classList.toggle("busy", running);
+    button.setAttribute("aria-busy", String(running));
+    button.textContent = running ? "Analisando lote…" : label;
+    button.disabled = idle || !(force ? scope.length : missing);
+  }
   byId("resample").disabled = Boolean(state.batch) || state.drawing || state.loadingAnswers || !state.catalog.length;
   byId("dataset").disabled = Boolean(state.batch) || state.drawing || state.inflight.size > 0 || state.collecting || state.loadingAnswers;
   byId("answer-heading").hidden = !state.showAnswers;
@@ -452,7 +490,7 @@ function renderMatrix() {
 function renderAblation() {
   const content = byId("ablation-content");
   const runs = [...state.results.values()].filter((run) => (run.base || "sintetica") === state.base);
-  const complete = runs.filter((run) => Object.values(run.agentes).every((agent) => agent.status === "ok"));
+  const complete = runs.filter((run) => Object.values(run.agentes).every(answered));
   content.replaceChildren(element("p", complete.length + " caso(s) com quatro agentes disponíveis. " +
     (runs.length - complete.length) + " análise(s) parcial(is) fora da comparação.", "footnote"));
   if (!complete.length) {
@@ -524,9 +562,48 @@ byId("stop-batch").addEventListener("click", () => {
   byId("matrix-status").textContent = "Parando após o caso em andamento…";
 });
 
-byId("run-sample").addEventListener("click", async () => {
-  const ids = state.filter === "sample" ? [...state.sample] : state.catalog.map((item) => item.id);
-  const batch = {stop: false};
+function actionCell(id) {
+  const cell = element("td", null, "action-cell");
+  const running = state.inflight.has(id);
+  const done = state.results.has(id);
+  const label = running ? "Analisando " + id + "…" : (done ? "Reanalisar " : "Analisar ") + id + " com API";
+  const button = element("button", null, "row-action");
+  button.type = "button";
+  button.title = label;
+  button.setAttribute("aria-label", label);
+  // Ícones: play para analisar, seta circular para reanalisar, spinner enquanto roda.
+  button.innerHTML = running ? '<span class="spinner"></span>' : done
+    ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5"/></svg>'
+    : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" class="fill"/></svg>';
+  button.disabled = running || !state.api || Boolean(state.batch) || state.drawing;
+  button.addEventListener("click", async () => {
+    try {
+      await analyze(id);
+      byId("matrix-status").textContent = id + " analisado e salvo.";
+    } catch (error) {
+      byId("matrix-status").textContent = id + " · " + error.message;
+    }
+  });
+  cell.append(button);
+  return cell;
+}
+
+function batchScope() {
+  return state.filter === "sample" ? [...state.sample] : state.catalog.map((item) => item.id);
+}
+
+// Pendente: sem análise salva ou com algum agente indisponível.
+function pending(id) {
+  const run = state.results.get(id);
+  return !run || Object.values(run.agentes).some((agent) => !answered(agent));
+}
+
+byId("run-sample").addEventListener("click", () => runBatch(false));
+byId("run-all").addEventListener("click", () => runBatch(true));
+
+async function runBatch(force) {
+  const ids = batchScope().filter((id) => force || pending(id));
+  const batch = {stop: false, force};
   state.batch = batch;
   renderMatrix();
   let done = 0;
@@ -535,12 +612,9 @@ byId("run-sample").addEventListener("click", async () => {
   try {
     for (const id of ids) {
       if (batch.stop) break;
-      const previous = state.results.get(id);
-      if (!previous || Object.values(previous.agentes).some((agent) => agent.status !== "ok")) {
-        byId("matrix-status").textContent = "Analisando " + id + " · " + (done + 1) + " / " + ids.length;
-        const data = await analyze(id);
-        if (Object.values(data.agentes).some((agent) => agent.status !== "ok")) partial++;
-      }
+      byId("matrix-status").textContent = "Analisando " + id + " · " + (done + 1) + " / " + ids.length;
+      const data = await analyze(id);
+      if (Object.values(data.agentes).some((agent) => !answered(agent))) partial++;
       done++;
     }
   } catch (error) {
@@ -552,7 +626,7 @@ byId("run-sample").addEventListener("click", async () => {
     byId("matrix-status").textContent = status + " · " + done + " / " + ids.length +
       " processados · " + partial + " parciais" + errorMessage;
   }
-});
+}
 
 byId("toggle-answers").addEventListener("click", async () => {
   state.loadingAnswers = true;
@@ -561,6 +635,7 @@ byId("toggle-answers").addEventListener("click", async () => {
   try {
     if (!state.answers) state.answers = await getJSON("/api/gabaritos?base=" + state.base);
     state.showAnswers = !state.showAnswers;
+    prefs.set("gabarito", state.showAnswers ? "1" : "0");
   } catch (error) {
     errorMessage = error.message;
   } finally {
@@ -607,6 +682,8 @@ async function loadCatalog(base) {
   renderMatrix();
   try {
     const data = await getJSON("/api/casos?base=" + encodeURIComponent(base));
+    const saved = await getJSON("/api/analises?base=" + encodeURIComponent(base));
+    for (const [id, run] of Object.entries(saved)) state.results.set(id, run);
     state.request++;
     state.base = data.base;
     state.catalog = data.casos;
@@ -628,6 +705,13 @@ async function loadCatalog(base) {
     byId("real-notice").hidden = base !== "real";
     byId("sample-description").textContent = data.descricao_amostra;
     byId("dataset").value = state.base;
+    prefs.set("base", state.base);
+    if (prefs.get("gabarito") === "1") {
+      try {
+        state.answers = await getJSON("/api/gabaritos?base=" + state.base);
+        state.showAnswers = true;
+      } catch { /* o botão continua disponível para tentar de novo */ }
+    }
     renderCases();
     renderAblation();
     setView("matrix");
@@ -679,4 +763,6 @@ byId("collect-sources").addEventListener("click", async () => {
     renderAblation();
   }
 });
-loadCatalog(new URLSearchParams(location.search).get("base") === "real" ? "real" : "sintetica");
+// A base na URL (?base=real) tem prioridade sobre a última escolha salva.
+const requestedBase = new URLSearchParams(location.search).get("base") || prefs.get("base");
+loadCatalog(requestedBase === "real" ? "real" : "sintetica");

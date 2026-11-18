@@ -55,6 +55,38 @@ class ChatClient:
             raise AgentUnavailable("Falha de conexão ou resposta inválida da API.") from exc
 
 
+    def search(self, instructions: str, query: str) -> list[dict]:
+        """Busca web da OpenAI (Responses API). Devolve [{url, titulo}]; outros provedores não buscam."""
+        if not self.configured or self.url.rstrip("/") != "https://api.openai.com/v1":
+            return []
+        options = {"reasoning": {"effort": "low"}} if self.model.startswith("gpt-5") else {}
+        try:
+            response = self.client.post(
+                self.url.rstrip("/") + "/responses",
+                headers={"Authorization": f"Bearer {self.key}"},
+                json={**options, "model": self.model, "tools": [{"type": "web_search"}],
+                      "include": ["web_search_call.action.sources"],
+                      "instructions": instructions, "input": query},
+            )
+            response.raise_for_status()
+            body = response.json()
+        except httpx.HTTPStatusError as exc:
+            raise AgentUnavailable(f"Busca web retornou HTTP {exc.response.status_code}.") from exc
+        except (httpx.RequestError, ValueError) as exc:
+            raise AgentUnavailable("Falha de conexão na busca web.") from exc
+        if isinstance(body.get("model"), str):
+            self.models_used.add(body["model"])
+        links = []
+        for item in body.get("output") or []:
+            if item.get("type") == "message":
+                for part in item.get("content") or []:
+                    links += [note for note in part.get("annotations") or [] if note.get("type") == "url_citation"]
+            elif item.get("type") == "web_search_call":
+                links += (item.get("action") or {}).get("sources") or []
+        return [{"url": link["url"], "titulo": link.get("title") or link["url"]}
+                for link in links if isinstance(link.get("url"), str)]
+
+
 class Citation(BaseModel):
     document: str
     quote: str | None = Field(default=None, min_length=1)
@@ -97,7 +129,11 @@ class Fact(BaseModel):
     metric: str = Field(min_length=1)
     period: str = Field(min_length=1)
     unit: str = Field(min_length=1)
-    value: int = Field(strict=True, ge=0, le=10**12)
+    value: float = Field(ge=0, le=10**13)
+    # Número como aparece no trecho ("6 mil", "52,9%"); o servidor recalcula o valor a partir dele.
+    value_text: str | None = None
+    # Só para a alegação real: período deduzido do context quando a fala não diz o ano.
+    period_inferred: bool = False
 
 
 class Extraction(BaseModel):
@@ -163,7 +199,10 @@ class LanguageAgent:
             instructions += ("\nMetadados desconhecidos de período e vigência são lacunas, não provas de falsidade. "
                              "Avalie o que o texto coletado efetivamente documenta e explique a ligação com a alegação. "
                              "Use insuficiente quando o conteúdo não permite estabelecer o contexto necessário. "
-                             "Um rótulo categórico deve cobrir a alegação completa, incluindo qualificadores e datas. "
+                             "Um rótulo categórico deve cobrir o núcleo factual completo, incluindo datas, números, autoria e "
+                             "qualificadores que descrevem fatos. Rótulos avaliativos ou ideológicos (por exemplo, "
+                             "\"governo de esquerda\", \"desastroso\") não são verificáveis e não impedem o veredito "
+                             "sobre o núcleo factual; mencione-os como opinião na justificativa. "
                              "O campo temporal preserva referências por trecho e sua origem. "
                              "Use essas referências para contextualizar os fatos. Publicação, atualização e coleta "
                              "não são o período dos dados. Status indicio ou ambiguo exige cautela, "
@@ -187,6 +226,40 @@ class LanguageAgent:
         return Opinion(assessment.verdict, assessment.rationale, assessment.model_dump(mode="json"))
 
 
+MULTIPLIERS = {"mil": 10**3, "milhão": 10**6, "milhões": 10**6, "mi": 10**6,
+               "bilhão": 10**9, "bilhões": 10**9, "bi": 10**9, "trilhão": 10**12, "trilhões": 10**12, "tri": 10**12}
+NUMBER = re.compile(r"(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?\s*(%|por cento|mil|milhões|milhão|mi|bilhões|bilhão|bi|trilhões|trilhão|tri)?(?!\w)",
+                    re.IGNORECASE)
+
+
+def parse_number(text: str) -> tuple[float, float] | None:
+    """Valor e tolerância de arredondamento de um número escrito em português."""
+    match = NUMBER.fullmatch(text.strip())
+    if not match:
+        return None
+    whole, decimals, suffix = match.groups()
+    scale = MULTIPLIERS.get((suffix or "").lower(), 1)
+    value = (int(whole.replace(".", "")) + (int(decimals) / 10 ** len(decimals) if decimals else 0)) * scale
+    # "6 mil" vale de 5.500 a 6.499; "52,9%" de 52,85 a 52,95; inteiros por extenso são exatos.
+    tolerance = 0.5 * scale / 10 ** len(decimals or "") if scale > 1 or decimals else 0
+    return value, tolerance
+
+
+def grounded_loose(fact: Fact, text: str, claim: bool) -> tuple[float, float] | None:
+    """Lastro da base real: número literal no trecho, entidade e métrica alinhadas pelo LLM."""
+    number = fact.value_text or ""
+    parsed = parse_number(number)
+    if (not parsed or fact.quote not in text or number not in fact.quote
+            or abs(parsed[0] - fact.value) > max(parsed[1], 1e-9) or not fact.unit.strip()):
+        return None
+    if not re.fullmatch(r"(19|20)\d{2}(-(19|20)\d{2})?", fact.period.strip()):
+        return None
+    # Documentos precisam citar o período; a alegação pode deduzi-lo do context.
+    if not (fact.period in text or claim and fact.period_inferred):
+        return None
+    return parsed
+
+
 def grounded(fact: Fact, text: str) -> bool:
     fields = (fact.entity, fact.metric, fact.period, fact.unit)
     if fact.quote not in text or any(not field.strip() for field in fields):
@@ -194,7 +267,8 @@ def grounded(fact: Fact, text: str) -> bool:
     entity, metric, period, unit = (re.escape(field.strip()) for field in fields)
     # Require the metric and quantity in the same clause, with a literal unit.
     # This prevents an extraction from borrowing a value from a second sentence.
-    quantity = rf"(?<!\w){metric}(?!\w)[^\d.!?;]{{0,40}}{fact.value}\s+{unit}(?!\w)"
+    number = int(fact.value) if float(fact.value).is_integer() else fact.value
+    quantity = rf"(?<!\w){metric}(?!\w)[^\d.!?;]{{0,40}}{number}\s+{unit}(?!\w)"
     return all(re.search(pattern, fact.quote, re.IGNORECASE) for pattern in (
         rf"(?<!\w){entity}(?!\w)", rf"(?<!\w){period}(?!\w)", quantity,
     ))
@@ -207,18 +281,35 @@ class NeuroSymbolicAgent:
     def assess(self, case: Case) -> Opinion:
         instructions = EXTRACT
         if case.category == "real":
-            instructions += ("\nEste comparador exige valor inteiro escrito integralmente em dígitos e ano literal "
-                             "na alegação. Se o período for não informado, o valor estiver abreviado "
-                             "(por exemplo, 6 mil) ou a alegação for qualitativa, use kind=indeterminado "
-                             "e claim=null. Não invente ano nem converta unidades.")
+            instructions += ("\nNa base real, extraia a alegação quando ela trouxer uma quantidade em dígitos, "
+                             "inclusive abreviada (\"6 mil\", \"33 milhões\", \"R$ 12 bilhões\") ou percentual (\"40%\"). "
+                             "value_text é o número exatamente como aparece no quote, com o multiplicador ou %, "
+                             "e value é o mesmo número por extenso em dígitos. period é um ano (\"2023\") ou "
+                             "intervalo (\"2019-2022\"). Se a fala não escreve o ano, deduza-o do context "
+                             "(evento, falante, governo mencionado) e marque period_inferred=true na alegação. "
+                             "Nos documentos, extraia apenas fatos cujo ano esteja escrito no texto e use em entity "
+                             "e metric exatamente os mesmos textos da alegação quando o fato medir a mesma coisa, "
+                             "mesmo que o documento use outras palavras; o quote deve conter value_text literal. "
+                             "Use a mesma unit para a mesma grandeza (por exemplo, \"obras\", \"%\", \"reais\"). "
+                             "Se a alegação for qualitativa ou não tiver número, use kind=indeterminado e claim=null.")
         extraction = request(self.client, Extraction, instructions, case)
         claim = extraction.claim
+        real = case.category == "real"
         if extraction.kind == "opiniao" and claim is None:
             return Opinion(Verdict.OPINION, "A extração identificou uma opinião.")
         if extraction.kind == "indeterminado" and claim is None:
-            return Opinion(Verdict.INSUFFICIENT, "A alegação não contém todos os campos exigidos pelo comparador numérico atual."
-                           if case.category == "real" else "A extração não identificou uma alegação quantificável.")
-        if (extraction.kind != "fato" or claim is None or claim.document != "alegacao"
+            if real:
+                # Fala qualitativa: o comparador numérico não vota, em vez de votar "insuficiente".
+                return Opinion(Verdict.INSUFFICIENT, "A alegação não traz um número comparável; o comparador não se aplica.",
+                               status="não se aplica")
+            return Opinion(Verdict.INSUFFICIENT, "A extração não identificou uma alegação quantificável.")
+        tolerances = {}
+        if real and extraction.kind == "fato" and claim and claim.document == "alegacao":
+            parsed = grounded_loose(claim, case.publication, claim=True)
+            if parsed is None:
+                raise AgentUnavailable("Alegação estruturada sem número literal ou período válido.")
+            claim.value, tolerances["alegacao"] = parsed
+        elif (extraction.kind != "fato" or claim is None or claim.document != "alegacao"
                 or claim.period != case.period or not grounded(claim, case.publication)):
             raise AgentUnavailable("Alegação estruturada sem lastro literal ou período compatível.")
         texts = {doc.id: doc for doc in case.documents}
@@ -229,16 +320,23 @@ class NeuroSymbolicAgent:
             if index:
                 fact.document = document_id(case, fact.document, fact.quote)
             doc = texts.get(fact.document)
-            if index and (doc is None or (doc.period != fact.period and not (
-                    case.category == "real" and doc.period == "não informado"
-            )) or not grounded(fact, doc.text)):
+            if index and real:
+                parsed = doc and doc.period in {fact.period, "não informado"} and grounded_loose(fact, doc.text, claim=False)
+                if not parsed:
+                    rejected.append(fact.document)
+                    continue
+                fact.value = parsed[0]
+            elif index and (doc is None or doc.period != fact.period or not grounded(fact, doc.text)):
                 rejected.append(fact.document)
                 continue
             fact_id = f"f{index}" if index else "alegacao"
             extracted[fact_id] = fact
+            value = fact.value
             env.find_template("fato").assert_fact(
                 id=fact_id, entidade=fact.entity.strip().casefold(), metrica=fact.metric.strip().casefold(),
-                periodo=fact.period, unidade=fact.unit.strip().casefold(), valor=fact.value,
+                periodo=fact.period, unidade=fact.unit.strip().casefold(),
+                valor=int(value) if float(value).is_integer() else float(value),
+                tolerancia=float(tolerances.get(fact_id, 0)),
             )
         env.run()
         relations = []

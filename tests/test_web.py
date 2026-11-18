@@ -97,3 +97,16 @@ def test_random_sample_and_answer_column(monkeypatch):
         answers = client.get("/api/gabaritos").json()
         assert set(answers) == set(categories)
         assert answers["C009"] == "contradita"
+
+
+def test_every_analysis_is_appended_and_latest_is_served(monkeypatch):
+    from checagem.adapters import web
+    stamps = iter(["primeira", "segunda"])
+    monkeypatch.setattr(web, "result_for", lambda case_id, live: {"caso": {"id": case_id}, "base": "sintetica",
+                                                                    "versao": next(stamps)})
+    with TestClient(app, base_url="http://localhost") as client:
+        for _ in range(2):
+            assert client.post("/api/casos/C009/analisar", headers={"X-Checagem-Local": "1"}).status_code == 200
+        latest = client.get("/api/analises?base=sintetica").json()
+    assert latest["C009"]["versao"] == "segunda"
+    assert len(web.RUNS.read_text().splitlines()) == 2

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#ffd23f"/>
+  <!-- Harpia de perfil: crista dupla, cabeça cinza, bico em gancho e faixa escura no peito -->
+  <path fill="#191612" d="M11 64c1-9 6-15 14-17h16c6 3 9 9 10 17z"/>
+  <path fill="#3a352f" d="M22 28 9 5l17 13zM28 21 22 2l12 16z"/>
+  <path fill="#9b968e" d="M17 36c0-12 8-21 20-21 9 0 15 6 16 14l-4 7c-2 7-8 12-16 12-9 0-16-5-16-12z"/>
+  <path fill="#cfcac1" d="M34 23c6-1 12 3 13 9l-3 5c-5 1-10-2-11-7z"/>
+  <path fill="#191612" d="M44 25c8-1 15 5 15 13 0 4-1 7-3 9 0-4-2-7-6-7-3 0-5 1-7 2l-3-8z"/>
+  <circle cx="40" cy="29" r="3.3" fill="#191612"/>
+  <circle cx="41" cy="28" r="1.1" fill="#ffd23f"/>
+</svg>

@@ -31,6 +31,8 @@ class Document:
     url: str | None = None
     retrieved_at: str | None = None
     temporal: tuple[TemporalReference, ...] = ()
+    # "checagem": link citado pela publicação; "busca": encontrado pela busca web.
+    found_by: str = "checagem"
 
 
 @dataclass(frozen=True)

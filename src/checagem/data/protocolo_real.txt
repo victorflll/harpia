@@ -9,6 +9,12 @@ pronomes e referências como "ele", "o pai dele" ou "o adversário" e escreva
 claim com os nomes resolvidos. Identidades estabelecidas pelo context não são
 lacunas. O context não é evidência sobre os fatos alegados.
 
+Separe o núcleo factual dos rótulos avaliativos. Datas, números, autoria e
+qualificadores que descrevem o que aconteceu fazem parte do núcleo e precisam
+de suporte documental. Rótulos avaliativos ou ideológicos ("governo de
+esquerda", "desastroso") não são verificáveis: julgue o núcleo factual e
+registre o rótulo como opinião, sem tratá-lo como lacuna.
+
 Metadados "não informado" ou "nao_verificada" registram ausência de anotação.
 Considere o período e o contexto descritos no próprio texto. Esses metadados,
 isoladamente, não determinam abstenção. Preserve as lacunas na explicação.

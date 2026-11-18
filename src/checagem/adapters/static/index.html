@@ -9,13 +9,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
   <title>Harpia · Checagem multiagente</title>
-  <link rel="stylesheet" href="/static/style.css?v=6">
-  <script src="/static/panel.js?v=6" defer></script>
+  <link rel="icon" type="image/svg+xml" href="/static/harpia.svg">
+  <link rel="stylesheet" href="/static/style.css?v=19">
+  <script src="/static/panel.js?v=15" defer></script>
 </head>
 <body>
   <header class="masthead">
     <div class="masthead-meta"><span>Laboratório multiagente</span><span><span class="environment" id="base-label">Porto Neblina · base sintética</span><button type="button" class="theme-toggle" id="theme-toggle">Tema escuro</button></span></div>
-    <div class="brand"><span class="mark" aria-hidden="true">✓</span>Harpia</div>
+    <div class="brand"><img class="harpia" src="/static/harpia.svg" alt="">Harpia<span class="mark" aria-hidden="true">✓</span></div>
     <p class="tagline">Olhos de gavião-real sobre o que se diz em público.</p>
   </header>
   <div class="base-selector">
@@ -36,7 +37,8 @@
       <div><div class="eyebrow">01 / COMPARAÇÃO ENTRE AGENTES</div><h2>Matriz de casos</h2>
       <p>Cada linha é um caso. Abra o dossiê para ver as evidências por trás dos pareceres.</p></div>
       <div class="batch-actions">
-        <button type="button" class="primary" id="run-sample" disabled>Analisar 10 casos com API</button>
+        <button type="button" class="primary" id="run-sample" disabled>Analisar pendentes</button>
+        <button type="button" class="secondary" id="run-all" disabled>Reanalisar todos</button>
         <button type="button" class="secondary" id="stop-batch" hidden>Parar após este caso</button>
       </div>
     </div>
@@ -65,11 +67,12 @@
           <th scope="col">Neuro-simbólico <small>Compara fatos</small></th>
           <th scope="col">Coordenador <small>Decisão final</small></th>
           <th scope="col" id="answer-heading" hidden>Gabarito <small>Resposta esperada</small></th>
+          <th scope="col" class="action-heading" title="Ação: analisar só este caso"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span class="sr-only">Ação: analisar só este caso</span></th>
         </tr></thead>
         <tbody id="matrix-rows"></tbody>
       </table>
     </div>
-    <p class="footnote">A prévia da amostra executa regras e Bayes localmente. A análise em lote pode fazer até duas chamadas à API por caso e reaproveita resultados completos da sessão.</p>
+    <p class="footnote">A prévia da amostra executa regras e Bayes localmente. "Analisar pendentes" roda só os casos sem análise completa salva; "Reanalisar todos" refaz o recorte inteiro e guarda versões novas. Cada caso usa duas ou três chamadas à API.</p>
   </main>
   <main id="ablation" class="overview" hidden>
     <div class="overview-head"><div>

@@ -1,20 +1,23 @@
 from dataclasses import asdict
+from datetime import datetime, timezone
+import json
 from pathlib import Path
 from typing import Annotated, Literal
 from secrets import randbelow
 
 import httpx
 from fastapi import FastAPI, Header, HTTPException
+from fastapi.encoders import jsonable_encoder
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
-from ..application import collect, compare_ablations
+from ..application import AgentUnavailable, collect, compare_ablations
 from ..sampling import SEED, sample
 from .bayesian import BayesianAgent
 from .files import JsonRepository
 from .language import ChatClient
-from .real import RealRepository, SourceCollector
+from .real import RealRepository, SourceCollector, SourceSearch
 from .runtime import agents_for
 from .symbolic import RulesAgent
 
@@ -25,6 +28,9 @@ app.mount("/static", StaticFiles(directory=STATIC), name="static")
 repository = JsonRepository()
 real_repository = RealRepository()
 source_collector = SourceCollector()
+source_search = SourceSearch()
+# Histórico append-only: cada análise vira uma linha; o painel usa a mais recente de cada caso.
+RUNS = Path("resultados/analises.jsonl")
 BaseName = Literal["sintetica", "real"]
 
 
@@ -84,15 +90,19 @@ def get_case(case_id: str):
 def result_for(case_id: str, live: bool, collect_sources: bool = False):
     case = get_case(case_id)
     reports = []
-    if case.category == "real":
-        case, reports = source_collector.materialize(
-            case, real_repository.references[case_id], refresh=collect_sources,
-            offline=not (live or collect_sources),
-        )
     with httpx.Client(timeout=90) as http:
         client = ChatClient(http)
         if live and not client.configured:
             raise HTTPException(409, "Configure a credencial da API no arquivo .env.")
+        if case.category == "real":
+            cited = real_repository.references[case_id]
+            try:
+                found = source_search.discover(case, cited, client, offline=not live)
+            except AgentUnavailable:
+                found = []  # Sem busca, a análise segue só com os links citados.
+            case, reports = source_collector.materialize(
+                case, cited + found, refresh=collect_sources, offline=not (live or collect_sources),
+            )
         agents = agents_for(client)
         if not live:
             agents = {name: agents[name] for name in ("regras", "bayes")}
@@ -123,7 +133,25 @@ def preview(case_id: str):
 def analyze(case_id: str, x_checagem_local: Annotated[str | None, Header()] = None):
     if x_checagem_local != "1":
         raise HTTPException(403, "Requisição fora do painel local.")
-    return result_for(case_id, live=True)
+    result = jsonable_encoder(result_for(case_id, live=True))
+    result["salvo_em"] = datetime.now(timezone.utc).isoformat()
+    RUNS.parent.mkdir(parents=True, exist_ok=True)
+    with RUNS.open("a", encoding="utf-8") as file:
+        file.write(json.dumps(result, ensure_ascii=False) + "\n")
+    return result
+
+
+@app.get("/api/analises")
+def saved_runs(base: BaseName = "sintetica"):
+    """Análise mais recente de cada caso; as anteriores continuam no arquivo."""
+    latest = {}
+    if RUNS.exists():
+        for line in RUNS.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                run = json.loads(line)
+                if run.get("base") == base:
+                    latest[run["caso"]["id"]] = run
+    return latest
 
 
 @app.get("/api/gabaritos")

@@ -9,7 +9,7 @@ from pathlib import Path
 import random
 import re
 from tempfile import NamedTemporaryFile
-from urllib.parse import urlsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from typing import Literal
 
 import httpx
@@ -30,6 +30,8 @@ class SourceReference(BaseModel):
     period: str = "não informado"
     version: Literal["vigente", "superada", "nao_verificada"] = "nao_verificada"
     kind: Literal["primaria", "secundaria"] | None = None
+    # "checagem": link citado pela publicação; "busca": encontrado pela busca web.
+    origem: Literal["checagem", "busca"] = "checagem"
 
     @model_validator(mode="after")
     def public_web_link(self):
@@ -91,6 +93,8 @@ def adapt(source: Path, destination: Path = REAL_DATA):
             "falante": participantes.get(row.falante, row.falante),
             "interlocutor": participantes.get(row.interlocutor, row.interlocutor),
             "evento": " · ".join(filter(None, (evento.get("nome"), evento.get("veiculo"), evento.get("data")))) or None,
+            "data_do_evento": evento.get("data"),
+            "participantes": list(participantes) or None,
             "tema": row.tema,
             "resumo_da_publicacao": row.resumo,
             "checagem_publicada_por": (row.checagem or {}).get("publicado_por"),
@@ -124,6 +128,91 @@ class RealRepository(JsonRepository):
 
     def sample(self, seed: int) -> list[str]:
         return real_sample({key: answer.source_label for key, answer in self.answers.items()}, seed)
+
+
+# Sites de checagem publicam o veredito; trazê-los ao dossiê vazaria o gabarito.
+FACT_CHECKERS = ("ranking.org.br", "aosfatos.org", "lupa.uol.com.br", "lupa.news", "boatos.org", "e-farsas.com",
+                 "projetocomprova.com.br", "checamos.afp.com", "politifact.com", "factcheck.org", "snopes.com",
+                 "debatometro.com.br", "verifiqueaverdade.com.br", "pentefinobrasil.app", "vitorpereira.ia.br")
+CHECK_PATHS = ("fato-ou-fake", "checagem", "checamos", "verifica", "fact-check", "factcheck", "comprova",
+               "debate", "selo=", "transcricao")
+
+
+def clean_url(url: str) -> str:
+    parts = urlsplit(url)
+    query = [(key, value) for key, value in parse_qsl(parts.query) if not key.startswith("utm_")]
+    return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), ""))
+
+
+def blocked(url: str, event_date: str | None = None) -> bool:
+    parts = urlsplit(url)
+    host = (parts.hostname or "").removeprefix("www.")
+    path = (parts.path + "?" + parts.query).lower()
+    dates = []
+    if event_date:
+        year, month, day = event_date.split("-")
+        dates = [f"{year}-{month}-{day}", f"{year}/{month}/{day}", f"{day}-{month}-{year}", f"{day}/{month}/{year}"]
+    return (any(host == site or host.endswith("." + site) for site in FACT_CHECKERS)
+            or any(word in host for word in ("check", "fake", "boato", "verifica"))
+            or any(word in path for word in CHECK_PATHS) or any(date in path for date in dates))
+
+
+def covers_event(text: str, names: list[str]) -> bool:
+    """Página que fala do debate e cita os dois participantes: provável cobertura da fala checada."""
+    lowered = text.lower()
+    surnames = [name.split()[-1].lower() for name in names]
+    return "debate" in lowered and len(surnames) > 1 and all(name in lowered for name in surnames)
+
+
+SEARCH = """Você ajuda a montar o dossiê de uma checagem de fatos. Busque na web documentos que
+permitam verificar cada parte da alegação: dados oficiais, leis, decisões, relatórios e
+reportagens sobre os fatos mencionados. Use o context para saber quem falou e de quem fala.
+Prefira fontes primárias (gov.br, leg.br, jus.br, IBGE, TCU) e veículos jornalísticos.
+Não use agências ou seções de checagem de fatos nem matérias sobre o debate em que a frase
+foi dita; queremos os fatos, não avaliações da fala. Liste as fontes encontradas."""
+
+
+class SourceSearch:
+    """Busca fontes extras uma vez por caso e guarda os links em cache."""
+
+    def __init__(self, cache: Path = Path(".cache/checagem/buscas"), limit: int = 5):
+        self.cache = cache
+        self.limit = limit
+
+    def discover(self, case: Case, cited: list[SourceReference], client=None, offline: bool = False) -> list[SourceReference]:
+        target = self.cache / f"{case.id}.json"
+        context = case.context or {}
+        if target.exists():
+            # O filtro vale também para buscas antigas em cache.
+            return [item for item in TypeAdapter(list[SourceReference]).validate_json(target.read_bytes())
+                    if not blocked(item.url, context.get("data_do_evento"))]
+        if offline or client is None:
+            return []
+        query = json.dumps({"alegacao": case.publication, "context": context}, ensure_ascii=False)
+        if context.get("data_do_evento"):
+            query += f"\nUse fontes publicadas antes de {context['data_do_evento']}."
+        seen = {clean_url(reference.url) for reference in cited}
+        found = []
+        for link in client.search(SEARCH, query):
+            url = clean_url(link["url"])
+            if url in seen or blocked(url, context.get("data_do_evento")):
+                continue
+            try:
+                found.append(SourceReference(titulo=link["titulo"], url=url, origem="busca"))
+            except ValueError:
+                continue
+            seen.add(url)
+            if len(found) == self.limit:
+                break
+        self.cache.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps([item.model_dump() for item in found], ensure_ascii=False, indent=2))
+        return found
+
+
+def published_on(snapshot: dict) -> str | None:
+    dates = [row["value"] for row in snapshot.get("temporal_metadata", [])
+             if row.get("kind") == "publicacao" and row.get("status") == "explicito"]
+    return dates[0][:10] if dates else None
 
 
 class SourceCollector:
@@ -190,6 +279,7 @@ class SourceCollector:
             with httpx.Client(timeout=15, follow_redirects=True,
                               headers={"User-Agent": "ChecagemAcademica/0.1"}) as http:
                 return self.materialize(case, references, refresh, http, offline)
+        cutoff = (case.context or {}).get("data_do_evento")
         with ThreadPoolExecutor(max_workers=4) as pool:
             snapshots = list(pool.map(lambda reference: self.read(reference, client, refresh, offline), references))
         documents = []
@@ -203,6 +293,18 @@ class SourceCollector:
                 temporal += (TemporalReference("periodo_anotado", reference.period, reference.period,
                                                "anotacao", "periodo"),)
             snapshot["temporal"] = [asdict(mention) for mention in temporal]
+            snapshot["origem"] = reference.origem
+            published = published_on(snapshot)
+            reason = None
+            if snapshot["status"] == "ok" and reference.origem == "busca":
+                if cutoff and published and published >= cutoff:
+                    reason = f"Publicada em {published}, depois do evento; descartada."
+                elif covers_event(snapshot.get("text", ""), (case.context or {}).get("participantes", [])):
+                    reason = "Trata do debate em que a fala foi feita; descartada para não trazer avaliações da fala."
+            if reason:
+                # Cobertura do próprio evento pode conter o veredito da checagem.
+                snapshot = snapshot | {"status": "descartada", "error": reason}
+                snapshots[index - 1] = snapshot
             if snapshot["status"] != "ok":
                 continue
             host = urlsplit(snapshot.get("final_url", snapshot["url"])).hostname or ""
@@ -212,6 +314,7 @@ class SourceCollector:
                 id=snapshot["document"], origin=host, kind=reference.kind or ("primaria" if official else "secundaria"),
                 period=reference.period, version=reference.version, text=snapshot["text"],
                 url=snapshot["url"], retrieved_at=snapshot["retrieved_at"], temporal=temporal,
+                found_by=reference.origem,
             ))
         reports = [{key: value for key, value in snapshot.items() if key != "text"} for snapshot in snapshots]
         return replace(case, documents=tuple(documents),

@@ -158,3 +158,36 @@ def test_real_cases_carry_speech_context_without_answers():
     for key in repo.ids(True):
         text = json.dumps(repo.case(key).context, ensure_ascii=False)
         assert repo.gold(key).rationale not in text and repo.gold(key).source_label not in text
+
+
+def test_search_drops_fact_checkers_and_cited_links(tmp_path):
+    from checagem.adapters.real import SourceSearch, blocked, covers_event
+
+    assert blocked("https://www.aosfatos.org/noticias/x/")
+    assert blocked("https://g1.globo.com/fato-ou-fake/noticia/x.ghtml")
+    assert not blocked("https://www.gov.br/cnj/pt-br/resolucao-213")
+    assert blocked("https://www.debatometro.com.br/e/globo?selo=verdadeiro")
+    assert blocked("https://fakechecker.82-112-245-57.sslip.io/")
+    assert blocked("https://exemplo.com/noticia/2026/10/23/x", "2026-10-23")
+    assert covers_event("No debate, Lula rebateu Flávio Bolsonaro.", ["Lula", "Flávio Bolsonaro"])
+    assert not covers_event("Lula vetou a saidinha em 2024.", ["Lula", "Flávio Bolsonaro"])
+
+    class FakeSearch:
+        calls = 0
+
+        def search(self, instructions, query):
+            self.calls += 1
+            assert "Use fontes publicadas antes de 2026-10-23" in query
+            return [{"url": "https://ranking.org.br/artigos/checagem", "titulo": "Checagem"},
+                    {"url": "https://www.cnj.jus.br/resolucao?utm_source=openai", "titulo": "CNJ"},
+                    {"url": "https://exemplo.com/citado", "titulo": "Já citado"}]
+
+    repo = RealRepository()
+    case = repo.case("R071")
+    cited = [SourceReference(titulo="Citado", url="https://exemplo.com/citado")]
+    client = FakeSearch()
+    search = SourceSearch(tmp_path)
+    found = search.discover(case, cited, client)
+    assert [item.url for item in found] == ["https://www.cnj.jus.br/resolucao"]
+    assert found[0].origem == "busca"
+    assert search.discover(case, cited, client) == found and client.calls == 1

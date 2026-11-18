@@ -47,7 +47,7 @@ No topo, escolha a base: **Sintética · 100 casos** (município fictício de Po
 
 - Cada linha é um caso, e cada coluna mostra o voto de um agente.
 - **Amostra** mostra 10 casos e **Todos** mostra a base inteira.
-- **Analisar N casos com API** roda o recorte atual em sequência. **Parar após este caso** interrompe o lote.
+- **Analisar N pendentes** roda, em sequência, os casos do recorte que ainda não têm análise completa salva. **Reanalisar todos** roda o recorte inteiro de novo. **Parar após este caso** interrompe o lote.
 - **Sortear amostra** gera outra amostra proporcional e mostra a semente. O sorteio vale até você recarregar a página.
 - **Mostrar gabarito** exibe a resposta esperada de cada caso.
 - A busca só filtra o que aparece na tela.
@@ -62,7 +62,7 @@ Clique num caso para abrir o dossiê. Nesta visão você encontra:
 
 Botões:
 
-- **Analisar com API** roda os quatro agentes neste caso, com duas chamadas ao modelo.
+- **Analisar com API** roda os quatro agentes neste caso, com duas chamadas ao modelo. Na base real, a primeira análise de cada caso também faz uma busca web por fontes extras (uma chamada a mais), guardada em cache. Os documentos encontrados aparecem marcados com "Encontrada na busca web".
 - **Coletar ou atualizar fontes citadas** (só na base real) baixa os textos dos links citados, sem gastar API.
 - **Consultar gabarito de referência** mostra a resposta esperada.
 
@@ -70,7 +70,13 @@ Botões:
 
 Compara o sistema completo com versões sem cada agente, usando os casos já analisados na sessão. Não faz chamadas extras à API.
 
-Os resultados ficam só na aba aberta e se perdem ao recarregar a página.
+## Onde ficam as análises
+
+Toda análise feita com API é acrescentada a `resultados/analises.jsonl`, uma linha por análise, com data e modelo. Nada é sobrescrito. Ao abrir o painel, cada caso mostra a análise mais recente. Rodar de novo cria uma versão nova, e as antigas continuam no arquivo.
+
+Na matriz, **Analisar pendentes** roda só os casos do recorte sem análise completa salva, e **Reanalisar todos** refaz o recorte inteiro, gravando versões novas. O painel também lembra a base escolhida e se o gabarito estava visível.
+
+Para refazer a busca web de um caso, apague `.cache/checagem/buscas/<ID>.json`.
 
 ## Linha de comando
 
