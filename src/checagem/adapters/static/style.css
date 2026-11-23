@@ -311,3 +311,36 @@ td>.badge.na{border-color:var(--muted)}
   .library{height:auto;overflow:visible}
   .library .case-list{max-height:200px;overflow:auto}
 }
+/* ---------- Gráficos da ablação (paletas validadas: claro sobre #faf7f1, escuro sobre #1c1915) ---------- */
+:root{--v-sustentada:#17784a;--v-evidencia:#d69e1e;--v-contradita:#c23a2b;--v-fora:#9c9384;--v-ink-on-amber:#191612}
+:root[data-theme="dark"]{--v-sustentada:#2b8f60;--v-evidencia:#b88c10;--v-contradita:#e55a72;--v-fora:#6f675b;--v-ink-on-amber:#191612}
+.ablation-charts{display:grid;gap:18px;margin:18px 0 28px}
+.stat-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stat-tile{background:var(--paper);border:1px solid var(--ink);padding:14px 16px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.stat-tile strong{font:600 26px/1.15 var(--serif);overflow-wrap:anywhere}
+.stat-tile span{font:500 11px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.chart{margin:0;background:var(--paper);border:1px solid var(--ink);padding:18px 20px 16px}
+.chart-title{display:block;font:600 18px var(--serif);margin:0 0 4px}
+.chart-note{margin:0 0 10px;font-size:12px;color:var(--muted)}
+.hbar-row{display:grid;grid-template-columns:150px minmax(0,1fr) 46px 64px;gap:12px;align-items:center;min-height:34px}
+.chart:last-child .hbar-row{grid-template-columns:150px minmax(0,1fr)}
+.hbar-label{font-size:13px;color:var(--ink-2)}
+.hbar-row:first-of-type .hbar-label{font-weight:700;color:var(--ink)}
+.hbar-track{height:18px;background:var(--sunk);border-radius:0 4px 4px 0;cursor:default}
+.hbar-fill{height:100%;background:var(--ink);border-radius:0 4px 4px 0;min-width:2px;transition:width .4s}
+.hbar-value{font:600 13px var(--mono);color:var(--ink);text-align:right}
+.hbar-delta{font:500 11px var(--mono);color:var(--muted)}
+.stack{display:flex;gap:2px;height:26px;background:var(--paper)}
+.segment{display:flex;align-items:center;justify-content:center;gap:4px;min-width:22px;font:600 11px var(--mono);color:#fff;cursor:default;overflow:hidden}
+.segment:first-child{border-radius:4px 0 0 4px}.segment:last-child{border-radius:0 4px 4px 0}.segment:only-child{border-radius:4px}
+.segment b{font-weight:700}
+.v-sustentada{background:var(--v-sustentada)}.v-evidência{background:var(--v-evidencia);color:var(--v-ink-on-amber)}
+.v-contradita{background:var(--v-contradita)}.v-fora{background:var(--v-fora)}
+.chart-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:2px 0 12px;font-size:12px;color:var(--ink-2)}
+.legend-item{display:inline-flex;align-items:center;gap:6px}
+.swatch{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:3px;color:#fff;font:700 10px var(--mono);font-style:normal}
+.swatch.v-evidência{color:var(--v-ink-on-amber)}
+.chart-tooltip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--paper);font-size:12px;padding:6px 9px;border-radius:4px;max-width:300px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+td.changed{box-shadow:inset 0 0 0 2px var(--hl)}
+#ablation .chart-title+.table-scroll{margin-top:8px}
+@media(max-width:680px){.stat-row{grid-template-columns:1fr}.hbar-row{grid-template-columns:110px minmax(0,1fr) 40px}.hbar-delta{display:none}.chart:last-child .hbar-row{grid-template-columns:110px minmax(0,1fr)}}

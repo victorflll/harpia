@@ -307,7 +307,10 @@ class NeuroSymbolicAgent:
         if real and extraction.kind == "fato" and claim and claim.document == "alegacao":
             parsed = grounded_loose(claim, case.publication, claim=True)
             if parsed is None:
-                raise AgentUnavailable("Alegação estruturada sem número literal ou período válido.")
+                # A extração não se sustenta no texto da fala: o comparador não vota, mas a API respondeu.
+                return Opinion(Verdict.INSUFFICIENT, "A extração do número da alegação não passou na validação "
+                               "(número literal, ano válido ou período deduzido ausentes); o comparador não se aplica.",
+                               {"rejected": ["alegacao"]}, status="não se aplica")
             claim.value, tolerances["alegacao"] = parsed
         elif (extraction.kind != "fato" or claim is None or claim.document != "alegacao"
                 or claim.period != case.period or not grounded(claim, case.publication)):

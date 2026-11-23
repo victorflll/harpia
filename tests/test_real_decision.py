@@ -207,3 +207,14 @@ def test_real_rules_exclude_late_unrelated_and_off_period_sources():
     assert ("D3", "excluir-busca-sem-relacao") in fired
     assert ("D4", "excluir-anos-citados-incompativeis") in fired
     assert {row["document"] for row in rules.details["excluded"]} == {"D2", "D3", "D4"}
+
+
+def test_real_claim_extraction_without_period_is_not_a_vote():
+    class NoPeriod(AbbreviatedExtraction):
+        def complete(self, instructions, payload):
+            result = super().complete(instructions, payload)
+            result["claim"].update(period="não informado", period_inferred=False)
+            return result
+
+    neuro = NeuroSymbolicAgent(NoPeriod(("6.120", 6120))).assess(numeric_case("Em 2023 havia 6.120 obras paradas."))
+    assert neuro.status == "não se aplica" and neuro.details["rejected"] == ["alegacao"]

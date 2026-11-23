@@ -487,6 +487,99 @@ function renderMatrix() {
   }
 }
 
+const VERDICTS = [
+  ["sustentada", "Sustentada", "✓"], ["evidência insuficiente", "Insuficiente", "?"],
+  ["contradita", "Contradita", "✕"], ["fora do escopo factual", "Fora do escopo", "—"],
+];
+const pct = (part, total) => total ? Math.round(100 * part / total) : 0;
+
+function statTile(value, label) {
+  const tile = element("div", null, "stat-tile");
+  tile.append(element("strong", value), element("span", label));
+  return tile;
+}
+
+function ablationCharts(complete, comparable) {
+  const wrap = element("div", null, "ablation-charts");
+  const scores = Object.entries(variants).map(([key, name]) => ({
+    key, name,
+    correct: comparable.filter((run) => run.ablacoes[key].veredito === run.gabarito.verdict).length,
+    changed: complete.filter((run) => run.ablacoes[key].veredito !== run.ablacoes.completo.veredito).length,
+  }));
+  const full = scores[0];
+  const worst = scores.slice(1).reduce((a, b) => (b.changed > a.changed ? b : a), scores[1]);
+  const tiles = element("div", null, "stat-row");
+  tiles.append(
+    statTile(String(complete.length), "casos com os quatro agentes"),
+    statTile(full.correct + " de " + comparable.length, (state.base === "real" ? "concordâncias" : "acertos") + " do sistema completo"),
+    statTile(worst.changed ? worst.name : "—", worst.changed ? "remoção que mais muda (" + worst.changed + " caso" + (worst.changed > 1 ? "s" : "") + ")" : "nenhuma remoção mudou vereditos"),
+  );
+  wrap.append(tiles);
+
+  // Gráfico 1: acertos por configuração (uma série, barras horizontais).
+  const accuracy = element("figure", null, "chart");
+  accuracy.append(element("figcaption", state.base === "real"
+    ? "Concordância com os rótulos da publicação" : "Acertos em relação ao gabarito", "chart-title"));
+  if (state.base === "real") accuracy.append(element("p",
+    (complete.length - comparable.length) + " caso(s) com rótulo Impreciso ficam fora deste cálculo.", "chart-note"));
+  for (const score of scores) {
+    const row = element("div", null, "hbar-row");
+    const track = element("div", null, "hbar-track");
+    const fill = element("div", null, "hbar-fill" + (score.key === "completo" ? " is-full" : ""));
+    fill.style.width = pct(score.correct, comparable.length) + "%";
+    track.append(fill);
+    track.dataset.tip = score.name + ": " + score.correct + " de " + comparable.length + " (" + pct(score.correct, comparable.length) +
+      "%) · " + (score.key === "completo" ? "referência" : score.changed + " veredito(s) diferente(s) do completo");
+    const value = element("span", score.correct + "/" + comparable.length, "hbar-value");
+    row.append(element("span", score.name, "hbar-label"), track, value,
+      element("span", score.key === "completo" ? "" : score.changed ? "muda " + score.changed : "igual", "hbar-delta"));
+    accuracy.append(row);
+  }
+  wrap.append(accuracy);
+
+  // Gráfico 2: distribuição dos vereditos por configuração (barras 100% empilhadas).
+  const mix = element("figure", null, "chart");
+  mix.append(element("figcaption", "Distribuição dos vereditos", "chart-title"));
+  const legend = element("div", null, "chart-legend");
+  for (const [code, label, mark] of VERDICTS) {
+    const key = element("span", null, "legend-item");
+    key.append(element("i", mark, "swatch v-" + code.split(" ")[0]), document.createTextNode(label));
+    legend.append(key);
+  }
+  mix.append(legend);
+  for (const [key, name] of Object.entries(variants)) {
+    const counts = VERDICTS.map(([code]) => complete.filter((run) => run.ablacoes[key].veredito === code).length);
+    const row = element("div", null, "hbar-row");
+    const stack = element("div", null, "stack");
+    VERDICTS.forEach(([code, label, mark], index) => {
+      if (!counts[index]) return;
+      const segment = element("div", counts[index], "segment v-" + code.split(" ")[0]);
+      segment.style.flexGrow = counts[index];
+      segment.dataset.tip = name + " · " + label + ": " + counts[index] + " de " + complete.length + " (" + pct(counts[index], complete.length) + "%)";
+      segment.prepend(element("b", mark));
+      stack.append(segment);
+    });
+    row.append(element("span", name, "hbar-label"), stack);
+    mix.append(row);
+  }
+  wrap.append(mix);
+  return wrap;
+}
+
+// Tooltip único para os gráficos: segue o ponteiro e lê data-tip do elemento sob ele.
+const tooltip = element("div", null, "chart-tooltip");
+tooltip.setAttribute("role", "tooltip");
+tooltip.hidden = true;
+document.body.append(tooltip);
+document.addEventListener("pointermove", (event) => {
+  const target = event.target.closest?.("[data-tip]");
+  tooltip.hidden = !target;
+  if (!target) return;
+  tooltip.textContent = target.dataset.tip;
+  tooltip.style.left = Math.min(event.clientX + 14, innerWidth - tooltip.offsetWidth - 8) + "px";
+  tooltip.style.top = event.clientY + 16 + "px";
+});
+
 function renderAblation() {
   const content = byId("ablation-content");
   const runs = [...state.results.values()].filter((run) => (run.base || "sintetica") === state.base);
@@ -500,21 +593,8 @@ function renderAblation() {
     content.append(element("p", "Analise um caso ou a amostra pela API para preencher esta visão."), action);
     return;
   }
-  const metrics = element("div", null, "ablation-metrics");
   const comparable = complete.filter((run) => run.gabarito.verdict !== null);
-  metrics.append(element("h3", state.base === "real" ? "Concordância com os rótulos comparáveis da publicação" : "Acertos em relação ao gabarito"));
-  if (state.base === "real") metrics.append(element("p",
-    (complete.length - comparable.length) + " caso(s) com rótulo Impreciso fora do cálculo. Os rótulos originais são referências editoriais.", "footnote"));
-  for (const [key, name] of Object.entries(variants)) {
-    const correct = comparable.filter((run) => run.ablacoes[key].veredito === run.gabarito.verdict).length;
-    const bar = element("progress");
-    bar.max = Math.max(1, comparable.length);
-    bar.value = correct;
-    bar.setAttribute("aria-label", name + " · acertos");
-    const line = element("div", null, "bar-row");
-    line.append(element("strong", name), bar, element("span", correct + " / " + comparable.length));
-    metrics.append(line);
-  }
+  const charts = ablationCharts(complete, comparable);
   const scroll = element("div", null, "table-scroll");
   scroll.tabIndex = 0;
   scroll.setAttribute("aria-label", "Tabela de resultados por ablação");
@@ -542,6 +622,7 @@ function renderAblation() {
       const cell = element("td");
       cell.append(badge(result.veredito));
       if (result.veredito !== run.ablacoes.completo.veredito) {
+        cell.classList.add("changed");
         cell.append(element("small", result.justificativa, "cell-note"));
       }
       row.append(cell);
@@ -550,7 +631,7 @@ function renderAblation() {
   }
   table.append(head, body);
   scroll.append(table);
-  content.append(metrics, scroll);
+  content.append(charts, element("h3", "Veredito por caso", "chart-title"), scroll);
 }
 
 document.querySelectorAll("[data-view]").forEach((button) =>
