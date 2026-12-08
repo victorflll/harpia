@@ -1,8 +1,8 @@
 import httpx
 from fastapi.testclient import TestClient
 
-from checagem.adapters.language import ChatClient
-from checagem.adapters.web import app
+from checagem.adapters.outbound.llm.chat_client import ChatClient
+from checagem.adapters.inbound.web import app
 
 
 def test_panel_and_preview_without_api(monkeypatch, tmp_path):
@@ -39,7 +39,7 @@ def test_dotenv_openai_key_is_not_used_for_custom_providers(monkeypatch, tmp_pat
 
 
 def test_panel_ablations_reuse_opinions(monkeypatch):
-    from checagem.adapters import web
+    from checagem.adapters.inbound import web
     from checagem.domain import Opinion, Verdict
 
     calls = []
@@ -82,8 +82,8 @@ def test_panel_ablations_reuse_opinions(monkeypatch):
 def test_random_sample_and_answer_column(monkeypatch):
     from collections import Counter
 
-    from checagem.adapters import web
-    from checagem.sampling import QUOTAS, sample
+    from checagem.adapters.inbound import web
+    from checagem.domain.sampling import QUOTAS, sample
 
     monkeypatch.setattr(web, "randbelow", lambda _: 123456)
     with TestClient(app, base_url="http://localhost") as client:
@@ -100,7 +100,7 @@ def test_random_sample_and_answer_column(monkeypatch):
 
 
 def test_every_analysis_is_appended_and_latest_is_served(monkeypatch):
-    from checagem.adapters import web
+    from checagem.adapters.inbound import web
     stamps = iter(["primeira", "segunda"])
     monkeypatch.setattr(web, "result_for", lambda case_id, live: {"caso": {"id": case_id}, "base": "sintetica",
                                                                     "versao": next(stamps)})
@@ -113,7 +113,7 @@ def test_every_analysis_is_appended_and_latest_is_served(monkeypatch):
 
 
 def test_frozen_experiment_includes_all_failures_and_ablations_without_api(monkeypatch):
-    from checagem.adapters import web
+    from checagem.adapters.inbound import web
 
     def no_inference(*args, **kwargs):
         raise AssertionError("Consultar a rodada salva não executa agentes.")
@@ -143,7 +143,7 @@ def test_frozen_experiment_includes_all_failures_and_ablations_without_api(monke
 
 
 def test_experiment_is_separate_from_latest_analyses(monkeypatch):
-    from checagem.adapters import web
+    from checagem.adapters.inbound import web
     import json
 
     new_run = {"caso": {"id": "B084"}, "base": "sintetica", "versao": "reanalisada"}
@@ -159,7 +159,7 @@ def test_experiment_is_separate_from_latest_analyses(monkeypatch):
 
 
 def test_experiment_rejects_mismatched_current_catalog(monkeypatch):
-    from checagem.adapters import web
+    from checagem.adapters.inbound import web
     from dataclasses import replace
 
     original = web.repository.case

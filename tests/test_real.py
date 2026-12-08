@@ -4,10 +4,11 @@ import json
 import httpx
 from fastapi.testclient import TestClient
 
-from checagem.adapters.language import LanguageAgent
-from checagem.adapters.real import RealRepository, SourceCollector, SourceReference, adapt
-from checagem.adapters.symbolic import RulesAgent
-from checagem.adapters.web import app
+from checagem.adapters.outbound.agents.language import LanguageAgent
+from checagem.adapters.outbound.real.repository import RealRepository, SourceReference, adapt
+from checagem.adapters.outbound.real.collector import SourceCollector
+from checagem.adapters.outbound.agents.rules import RulesAgent
+from checagem.adapters.inbound.web import app
 from checagem.domain import Case, Verdict
 
 
@@ -90,7 +91,7 @@ def test_source_snapshots_cache_failures_and_admissibility(tmp_path):
 
 
 def test_real_catalog_and_source_action_without_api(monkeypatch, tmp_path):
-    from checagem.adapters import web
+    from checagem.adapters.inbound import web
 
     monkeypatch.chdir(tmp_path)
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
@@ -161,7 +162,7 @@ def test_real_cases_carry_speech_context_without_answers():
 
 
 def test_search_drops_fact_checkers_and_cited_links(tmp_path):
-    from checagem.adapters.real import SourceSearch, blocked, covers_event
+    from checagem.adapters.outbound.real.search import SourceSearch, blocked, covers_event
 
     assert blocked("https://www.aosfatos.org/noticias/x/")
     assert blocked("https://g1.globo.com/fato-ou-fake/noticia/x.ghtml")

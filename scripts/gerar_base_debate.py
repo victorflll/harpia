@@ -8,8 +8,8 @@ import json
 from pathlib import Path
 import random
 
-from checagem.adapters.files import DATA, JsonRepository
-from checagem.sampling import sample
+from checagem.adapters.outbound.repositories.json_files import DATA, JsonRepository
+from checagem.domain.sampling import sample
 from sintetica.casos_debate import build
 from sintetica.dossies_aurora import EXTRAS, TEMAS
 

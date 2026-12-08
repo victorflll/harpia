@@ -3,8 +3,8 @@ from pathlib import Path
 import json
 import random
 from collections import Counter
-from checagem.adapters.files import DATA
-from checagem.sampling import sample
+from checagem.adapters.outbound.repositories.json_files import DATA
+from checagem.domain.sampling import sample
 
 ROOT = DATA / 'sintetica_v2'
 FAMILIES = {

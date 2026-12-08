@@ -1,6 +1,6 @@
 import pytest
 
-from checagem.adapters import web
+from checagem.adapters.inbound import web
 
 
 @pytest.fixture(autouse=True)

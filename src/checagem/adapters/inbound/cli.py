@@ -6,10 +6,8 @@ from typing import Annotated
 import httpx
 import typer
 
-from ..application import collect, decide, evaluate
-from .files import CaseInput, SyntheticRepository
-from .language import ChatClient
-from .runtime import agents_for
+from checagem.application import collect, decide, evaluate
+from checagem.bootstrap import agents_for, chat_client, parse_case, synthetic_repository
 
 app = typer.Typer(no_args_is_help=True, help="Checagem educacional de alegações políticas sintéticas.")
 
@@ -34,11 +32,11 @@ def caso(
     if (id is None) == (arquivo is None):
         raise typer.BadParameter("Informe um ID ou --arquivo.")
     try:
-        case = CaseInput.model_validate_json(arquivo.read_bytes()).domain() if arquivo else SyntheticRepository().case(id)
+        case = parse_case(arquivo.read_bytes()) if arquivo else synthetic_repository().case(id)
     except (KeyError, ValueError) as exc:
         raise typer.BadParameter(str(exc)) from exc
     with httpx.Client(timeout=45) as http:
-        client = ChatClient(http)
+        client = chat_client(http)
         result = decide(case, collect(case, agents_for(client)))
     result["modelo_configurado"] = client.model
     result["modelos_retornados_pela_api"] = sorted(client.models_used)
@@ -64,11 +62,11 @@ def avaliar(
 ):
     """Avalia o sistema completo e as quatro ablações."""
     with httpx.Client(timeout=45) as http:
-        client = ChatClient(http)
+        client = chat_client(http)
         if not client.configured:
             typer.echo("Configure OPENAI_API_KEY ou as variáveis CHECAGEM_API_* e CHECAGEM_MODELO.", err=True)
             raise typer.Exit(2)
-        results = evaluate(SyntheticRepository(), agents_for(client), todos)
+        results = evaluate(synthetic_repository(), agents_for(client), todos)
     results["modelo_configurado"] = client.model
     results["modelos_retornados_pela_api"] = sorted(client.models_used)
     results["avaliacao_completa"] = not results["resumo"]["completo"]["falhas"]

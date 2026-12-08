@@ -3,7 +3,7 @@ import json
 import random
 from pathlib import Path
 
-from checagem.sampling import SEED, sample
+from checagem.domain.sampling import SEED, sample
 
 ROOT = Path(__file__).resolve().parents[1] / "src" / "checagem" / "data"
 PROJECTS = [

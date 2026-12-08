@@ -4,10 +4,11 @@ from collections import Counter
 import pytest
 from checagem.domain import Case, Document, Opinion, Verdict
 from checagem.application import collect, compare_ablations, decide
-from checagem.adapters.files import DATA, JsonRepository, SyntheticRepository
-from checagem.adapters.bayesian import BayesianAgent
-from checagem.adapters.symbolic import RulesAgent
-from checagem.adapters.language import LanguageAgent, NeuroSymbolicAgent
+from checagem.adapters.outbound.repositories.json_files import DATA, JsonRepository, SyntheticRepository
+from checagem.adapters.outbound.agents.bayesian import BayesianAgent
+from checagem.adapters.outbound.agents.rules import RulesAgent
+from checagem.adapters.outbound.agents.language import LanguageAgent
+from checagem.adapters.outbound.agents.neurosymbolic import NeuroSymbolicAgent
 
 
 def qualitative(kind='primaria', reliability=.95, groups=('origem',)):
@@ -116,7 +117,7 @@ def test_self_citation_is_excluded_and_not_used_as_evidence():
 
 
 def test_literal_percentage_without_space_is_grounded():
-    from checagem.adapters.language import Fact, grounded
+    from checagem.adapters.outbound.agents.neurosymbolic import Fact, grounded
     text='Centro Alfa executou 40% em 2024.'
     fact=Fact(document='alegacao',quote=text,entity='Centro Alfa',metric='executou',period='2024',unit='%',value=40)
     assert grounded(fact,text)
@@ -171,7 +172,7 @@ def test_bayes_compares_natural_quantities_by_unit_and_period():
 
 
 def test_neural_fact_may_state_quantity_before_metric():
-    from checagem.adapters.language import Fact, grounded
+    from checagem.adapters.outbound.agents.neurosymbolic import Fact, grounded
     text='Em 2030, o Cadastro Nacional de Aurora contabilizou 8100 obras paradas.'
     fact=Fact(document='D1',quote=text,entity='Cadastro Nacional de Aurora',metric='paradas',period='2030',unit='obras',value=8100)
     assert grounded(fact,text)

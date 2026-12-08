@@ -2,8 +2,8 @@ from dataclasses import replace
 
 import pytest
 
-from checagem.adapters.language import NeuroSymbolicAgent
-from checagem.adapters.symbolic import RulesAgent
+from checagem.adapters.outbound.agents.neurosymbolic import NeuroSymbolicAgent
+from checagem.adapters.outbound.agents.rules import RulesAgent
 from checagem.application import collect, compare_ablations, decide
 from checagem.domain import Case, Document, Opinion, Verdict
 
@@ -125,7 +125,7 @@ def test_abstention_preserves_the_documental_reason_and_considered_sources():
 
 
 def test_parse_number_reads_abbreviations_and_rounding():
-    from checagem.adapters.language import parse_number
+    from checagem.adapters.outbound.agents.neurosymbolic import parse_number
     assert parse_number("6 mil") == (6000, 500)
     assert parse_number("8,6 mil") == (8600, 50)
     assert parse_number("52,9%") == (52.9, 0.05)

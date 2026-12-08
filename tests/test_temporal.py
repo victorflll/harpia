@@ -4,10 +4,11 @@ import json
 
 import httpx
 
-from checagem.adapters.files import CaseInput
-from checagem.adapters.language import LanguageAgent
-from checagem.adapters.real import SourceCollector, SourceReference, adapt
-from checagem.adapters.temporal import extract_text, normalize, page_dates, source_temporal
+from checagem.adapters.outbound.repositories.json_files import CaseInput
+from checagem.adapters.outbound.agents.language import LanguageAgent
+from checagem.adapters.outbound.real.collector import SourceCollector
+from checagem.adapters.outbound.real.repository import SourceReference, adapt
+from checagem.adapters.outbound.real.temporal import extract_text, normalize, page_dates, source_temporal
 from checagem.domain import Case, TemporalReference, Verdict
 
 

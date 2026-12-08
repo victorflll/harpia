@@ -4,10 +4,9 @@ from typing import Literal
 
 from pydantic import BaseModel, Field, TypeAdapter, model_validator
 
-from ..domain import Case, Document, Gold, TemporalReference
+from checagem.domain import Case, Document, Gold, TemporalReference
 
-DATA = Path(__file__).resolve().parents[1] / "data"
-ACTIVE_SYNTHETIC = DATA / 'sintetica_debate'
+from ..resources import ACTIVE_SYNTHETIC, DATA
 
 
 class DocumentInput(BaseModel):

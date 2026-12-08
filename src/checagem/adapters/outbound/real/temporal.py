@@ -9,7 +9,7 @@ from urllib.parse import urlsplit
 from dateparser import parse
 from lxml import etree, html
 
-from ..domain import TemporalReference
+from checagem.domain import TemporalReference
 
 YEAR = r"(?:18|19|20|21)\d{2}"
 MONTH = (r"(?:janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|"

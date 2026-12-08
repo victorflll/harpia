@@ -7,10 +7,11 @@ import json
 import math
 from pathlib import Path
 
-from checagem.adapters.bayesian import BayesianAgent
-from checagem.adapters.files import JsonRepository
-from checagem.adapters.language import LanguageAgent, NeuroSymbolicAgent
-from checagem.adapters.symbolic import RulesAgent
+from checagem.adapters.outbound.agents.bayesian import BayesianAgent
+from checagem.adapters.outbound.repositories.json_files import JsonRepository
+from checagem.adapters.outbound.agents.language import LanguageAgent
+from checagem.adapters.outbound.agents.neurosymbolic import NeuroSymbolicAgent
+from checagem.adapters.outbound.agents.rules import RulesAgent
 from checagem.application import collect, compare_ablations
 
 ROOT = Path(__file__).resolve().parents[1]

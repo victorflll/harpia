@@ -8,7 +8,9 @@ import json
 from pathlib import Path
 
 
-EXPERIMENT = Path(__file__).resolve().parents[3] / "resultados/aurora_dossies_100_2026-12-07"
+from ..resources import PROJECT_ROOT
+
+EXPERIMENT = PROJECT_ROOT / "resultados/aurora_dossies_100_2026-12-07"
 
 
 def read_experiment(repository, root: Path = EXPERIMENT) -> dict | None:

@@ -2,7 +2,7 @@
 import argparse
 from pathlib import Path
 
-from checagem.adapters.real import REAL_DATA, adapt
+from checagem.adapters.outbound.real.repository import REAL_DATA, adapt
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()

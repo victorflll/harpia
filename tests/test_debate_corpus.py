@@ -6,9 +6,9 @@ import json
 import pytest
 from pathlib import Path
 
-from checagem.adapters.files import DATA, JsonRepository
-from checagem.adapters.language import LanguageAgent
-from checagem.sampling import sample
+from checagem.adapters.outbound.repositories.json_files import DATA, JsonRepository
+from checagem.adapters.outbound.agents.language import LanguageAgent
+from checagem.domain.sampling import sample
 
 ROOT = Path(__file__).resolve().parents[1]
 CORPUS = DATA / 'sintetica_debate'
@@ -75,7 +75,7 @@ def test_previous_corpus_and_results_are_preserved():
 
 
 def test_active_catalog_keeps_historical_ids_separate():
-    from checagem.adapters.files import SyntheticRepository
+    from checagem.adapters.outbound.repositories.json_files import SyntheticRepository
     repo = SyntheticRepository()
     assert all(key.startswith('B') for key in repo.ids(True))
     assert repo.case('S024') == JsonRepository(DATA/'sintetica_v2').case('S024')

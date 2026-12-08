@@ -12,24 +12,19 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
-from ..application import AgentUnavailable, collect, compare_ablations
-from ..sampling import SEED, sample
-from .bayesian import BayesianAgent
-from .files import SyntheticRepository
-from .experiments import EXPERIMENT, read_experiment
-from .language import ChatClient
-from .real import RealRepository, SourceCollector, SourceSearch
-from .runtime import agents_for
-from .symbolic import RulesAgent
+from checagem import bootstrap
+from checagem.application import AgentUnavailable, collect, compare_ablations
+from checagem.bootstrap import agents_for, chat_client, local_agents
+from checagem.domain.sampling import SEED, sample
 
 STATIC = Path(__file__).with_name("static")
 app = FastAPI(title="Harpia", docs_url=None, redoc_url=None)
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
 app.mount("/static", StaticFiles(directory=STATIC), name="static")
-repository = SyntheticRepository()
-real_repository = RealRepository()
-source_collector = SourceCollector()
-source_search = SourceSearch()
+repository = bootstrap.synthetic_repository()
+real_repository = bootstrap.real_repository()
+source_collector = bootstrap.source_collector()
+source_search = bootstrap.source_search()
 # Histórico append-only: cada análise vira uma linha; o painel usa a mais recente de cada caso.
 RUNS = Path("resultados/analises.jsonl")
 BaseName = Literal["sintetica", "real"]
@@ -63,9 +58,9 @@ def cases(sortear: bool = False, base: BaseName = "sintetica"):
         selected = repo.sample(seed) if base == "real" else sample({case.id: case.category for case in catalog}, seed)
     else:
         selected = repo.ids()
-    local = {"regras": RulesAgent(), "bayes": BayesianAgent()}
+    local = local_agents()
     with httpx.Client() as http:
-        configured = ChatClient(http).configured
+        configured = chat_client(http).configured
     return {
         "api_configurada": configured,
         "base": base,
@@ -92,7 +87,7 @@ def result_for(case_id: str, live: bool, collect_sources: bool = False):
     case = get_case(case_id)
     reports = []
     with httpx.Client(timeout=90) as http:
-        client = ChatClient(http)
+        client = chat_client(http)
         if live and not client.configured:
             raise HTTPException(409, "Configure a credencial da API no arquivo .env.")
         if case.category == "real":
@@ -162,12 +157,12 @@ def saved_runs(base: BaseName = "sintetica"):
 def experiment():
     """Rodada do relatório, preservada mesmo depois de reanálises pelo painel."""
     try:
-        result = read_experiment(repository, EXPERIMENT)
+        result = bootstrap.report_run(repository)
     except ValueError as exc:
         raise HTTPException(409, str(exc)) from exc
     if result:
         with httpx.Client() as http:
-            configured = ChatClient(http).configured
+            configured = chat_client(http).configured
         for run in result["casos"].values():
             run["api_configurada"] = configured
     return result

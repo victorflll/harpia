@@ -21,9 +21,9 @@ from threading import Lock
 
 import httpx
 
-from checagem.adapters.files import DATA, JsonRepository
-from checagem.adapters.language import ChatClient
-from checagem.adapters.runtime import agents_for
+from checagem.adapters.outbound.repositories.json_files import DATA, JsonRepository
+from checagem.adapters.outbound.llm.chat_client import ChatClient
+from checagem.bootstrap import agents_for
 from checagem.application import collect, compare_ablations
 from checagem.domain import Verdict
 
@@ -32,11 +32,10 @@ VARIANTS = ('completo', 'sem_regras', 'sem_bayes', 'sem_llm', 'sem_neuro')
 INPUTS = ['src/checagem/data/casos.json', 'src/checagem/data/gabaritos.json',
           'src/checagem/data/amostra.json', 'src/checagem/data/protocolo.txt',
           'src/checagem/data/rede.json', 'src/checagem/data/admissibilidade.clp',
-          'src/checagem/data/comparacao.clp', 'src/checagem/adapters/language.py',
-          'src/checagem/adapters/symbolic.py', 'src/checagem/adapters/bayesian.py',
-          'src/checagem/application.py', 'src/checagem/domain.py', 'uv.lock']
-INPUTS += ['src/checagem/adapters/runtime.py', 'scripts/avaliar_base_sintetica.py',
-           'src/checagem/data/rede_independente.json']
+          'src/checagem/data/comparacao.clp', 'uv.lock', 'scripts/avaliar_base_sintetica.py',
+          'src/checagem/data/rede_independente.json']
+# Todo o código do pacote entra no hash, para qualquer reorganização ficar registrada.
+INPUTS += sorted(str(p.relative_to(ROOT)) for p in (ROOT / 'src/checagem').rglob('*.py'))
 INPUTS += ['scripts/gerar_base_debate.py', 'scripts/sintetica/casos_debate.py', 'scripts/sintetica/dossies_aurora.py', 'base_debate_globo.json']
 
 

@@ -7,14 +7,16 @@ import httpx
 import pytest
 from typer.testing import CliRunner
 
-from checagem.adapters.bayesian import BayesianAgent
-from checagem.adapters.cli import app
-from checagem.adapters.files import JsonRepository
-from checagem.adapters.language import ChatClient, LanguageAgent, NeuroSymbolicAgent
-from checagem.adapters.symbolic import RulesAgent
+from checagem.adapters.outbound.agents.bayesian import BayesianAgent
+from checagem.adapters.inbound.cli import app
+from checagem.adapters.outbound.repositories.json_files import JsonRepository
+from checagem.adapters.outbound.llm.chat_client import ChatClient
+from checagem.adapters.outbound.agents.language import LanguageAgent
+from checagem.adapters.outbound.agents.neurosymbolic import NeuroSymbolicAgent
+from checagem.adapters.outbound.agents.rules import RulesAgent
 from checagem.application import AgentUnavailable, collect, decide, evaluate
 from checagem.domain import Verdict
-from checagem.sampling import QUOTAS, sample
+from checagem.domain.sampling import QUOTAS, sample
 
 
 def test_corpus():

@@ -9,13 +9,32 @@ Projeto educacional sobre cooperação entre raciocínio simbólico, probabilís
 
 ## Arquitetura
 
-| Camada | Arquivos | Papel |
-|---|---|---|
-| Núcleo | `domain.py`, `application.py` | Modelos (`Case`, `Document`, `Opinion`, `Verdict`), coleta de pareceres, política do coordenador e ablações |
-| Bases | `adapters/files.py`, `adapters/real.py` | Leitura e validação (Pydantic) das bases sintética e real; coleta das fontes citadas |
-| Agentes | `adapters/symbolic.py`, `bayesian.py`, `language.py` | Regras CLIPS, rede pgmpy, LLM e neuro-simbólico |
-| Datas | `adapters/temporal.py` | Extração de datas e períodos com DateParser e lxml |
-| Interfaces | `adapters/web.py`, `adapters/cli.py`, `adapters/static/` | Painel FastAPI e CLI Typer |
+Arquitetura hexagonal (portas e adaptadores). As dependências apontam para dentro: o núcleo não importa adaptadores nem bibliotecas externas, e `tests/test_arquitetura.py` verifica essa regra.
+
+```
+src/checagem/
+├── domain/            núcleo: entidades e regras puras (só biblioteca padrão)
+│   ├── model.py       Case, Document, Opinion, Verdict, Gold
+│   ├── sampling.py    amostra estratificada com semente
+│   └── text.py        normalização lexical (termos de conteúdo)
+├── application/       casos de uso e portas
+│   ├── ports.py       Repository, Agent, LLM, AgentUnavailable
+│   ├── coordinator.py política do coordenador (decide, resolve_*)
+│   └── service.py     collect, compare_ablations, evaluate
+├── adapters/
+│   ├── inbound/       entrada: cli.py (Typer), web.py (FastAPI), static/ (painel)
+│   └── outbound/      saída: implementações das portas
+│       ├── agents/        rules.py (CLIPS), bayesian.py (pgmpy), language.py (LLM), neurosymbolic.py
+│       ├── llm/           chat_client.py (porta LLM), prompting.py (pedido comum aos agentes neurais)
+│       ├── repositories/  json_files.py (bases JSON), experiments.py (rodada congelada)
+│       ├── real/          repository.py, search.py, collector.py, temporal.py (base real)
+│       ├── rule_engine.py motor CLIPS compartilhado
+│       └── resources.py   localização de data/
+├── bootstrap.py       raiz de composição: único módulo que instancia adaptadores concretos
+└── data/              casos, gabaritos, regras .clp, redes e protocolos
+```
+
+Os adaptadores de entrada só falam com `application` e `bootstrap`; os de saída não conhecem os de entrada. Os agentes ficam fora do núcleo porque cada um encapsula uma tecnologia (CLIPS, pgmpy, API do modelo) atrás da mesma porta `Agent`; quem decide entre eles é o coordenador, no núcleo.
 
 O repositório entrega aos agentes apenas a alegação, o contexto e os documentos. Os gabaritos ficam em arquivos separados e só o avaliador os lê.
 
@@ -57,7 +76,7 @@ Bayes e LLM contextualizam a decisão e aparecem como divergência quando discor
 
 ### Base real
 
-Implementada em `resolve_real`, em `application.py`. Os passos são avaliados em ordem:
+Implementada em `resolve_real`, em `application/coordinator.py`. Os passos são avaliados em ordem:
 
 1. **Comparações numéricas** do neuro-simbólico com trecho literal e documento admissível, com prioridade para fontes primárias. Se comparações de mesma prioridade se contradizem, o resultado é evidência insuficiente.
 2. **Divergência entre fontes secundárias e o LLM:** se a comparação numérica só existe em fontes secundárias e o LLM, com citações válidas, conclui o oposto, o resultado é evidência insuficiente.
@@ -143,7 +162,7 @@ Exemplo do R042, rodado em 18/11/2026 com `gpt-5-mini-2025-08-07`:
 
 ### Busca de fontes extras
 
-Os links citados pela checagem cobrem só parte de cada alegação. Na primeira análise de um caso real, `SourceSearch`, em `adapters/real.py`, usa a ferramenta `web_search` da API Responses da OpenAI. Ela recebe a alegação e o contexto e guarda até 5 links novos em `.cache/checagem/buscas/<ID>.json`. Os documentos encontrados recebem `origem: "busca"` e passam pelo mesmo coletor.
+Os links citados pela checagem cobrem só parte de cada alegação. Na primeira análise de um caso real, `SourceSearch`, em `adapters/outbound/real/search.py`, usa a ferramenta `web_search` da API Responses da OpenAI. Ela recebe a alegação e o contexto e guarda até 5 links novos em `.cache/checagem/buscas/<ID>.json`. Os documentos encontrados recebem `origem: "busca"` e passam pelo mesmo coletor.
 
 Trazer a cobertura do próprio debate vazaria o gabarito. Por isso, há quatro barreiras:
 
@@ -165,7 +184,7 @@ O painel recupera os links citados com HTTPX e Trafilatura. Ele aceita HTML e re
 
 ### Agente de regras na base real
 
-O agente CLIPS (`fontes_reais.clp`) recebe, para cada documento, sinais calculados em `symbolic.py`:
+O agente CLIPS (`fontes_reais.clp`) recebe, para cada documento, sinais calculados em `adapters/outbound/agents/rules.py`:
 
 - **`origem`:** se o documento foi citado pela checagem ou veio da busca.
 - **`publicacao`:** se foi publicado antes ou depois do evento, pelos metadados da página.
@@ -191,7 +210,7 @@ As regras são a segunda barreira, válida também para os links citados, e regi
 
 ## Datas e períodos
 
-`adapters/temporal.py` extrai datas explícitas em português com DateParser e lê metadados HTML e JSON-LD com lxml.
+`adapters/outbound/real/temporal.py` extrai datas explícitas em português com DateParser e lê metadados HTML e JSON-LD com lxml.
 
 - **Tipos:** as regras de contexto distinguem publicação, atualização, período citado e início ou fim de vigência.
 - **Precisão:** datas completas viram dia/mês/ano; referências mensais e anuais preservam sua precisão; intervalos mantêm os limites.
@@ -203,7 +222,7 @@ Cada documento guarda seus períodos por trecho no campo `temporal`. O campo `pe
 
 ## Painel
 
-O painel é em HTML, CSS e JavaScript sem framework (`adapters/static/`), com linguagem visual de redação de checagem.
+O painel é em HTML, CSS e JavaScript sem framework (`adapters/inbound/static/`), com linguagem visual de redação de checagem.
 
 - **Matriz:** funciona como mapa de calor dos votos.
 - **Dossiê:** traz a alegação com o contexto, o carimbo de veredito com medidor de três posições e a linha "Como cada agente votou".

@@ -2,7 +2,11 @@
 
 Quatro agentes de IA (regras, rede bayesiana, LLM e neuro-simbólico) analisam a mesma alegação, e um coordenador dá o veredito: **sustentada**, **contradita**, **evidência insuficiente** ou **fora do escopo factual**.
 
-A coordenação atual, o desenho da base e a avaliação estão em [docs/coordenacao.md](docs/coordenacao.md). A fonte metodológica e os critérios autorais estão em [docs/protocolo.md](docs/protocolo.md). A conferência com o enunciado e os registros está em [docs/revisao_relatorio.md](docs/revisao_relatorio.md).
+A coordenação atual, o desenho da base e a avaliação estão em [docs/coordenacao.md](docs/coordenacao.md). A fonte metodológica e os critérios autorais estão em [docs/protocolo.md](docs/protocolo.md). A conferência com o enunciado e os registros está em [docs/revisao_relatorio.md](docs/revisao_relatorio.md). A arquitetura hexagonal e o mapa de pastas estão em [docs/sistema.md](docs/sistema.md).
+
+## Atalhos
+
+O `Makefile` reúne os comandos mais usados. Rode `make` para ver a lista; por exemplo, `make testes`, `make painel`, `make caso ID=B027` e `make reproduzir`.
 
 ## Requisitos
 
@@ -32,7 +36,7 @@ O modelo padrão é o `gpt-5-mini`. Para trocar, adicione `CHECAGEM_MODELO=outro
 ## Abrir o painel
 
 ```sh
-uv run --locked uvicorn checagem.adapters.web:app --host 127.0.0.1 --port 8000
+uv run --locked uvicorn checagem.adapters.inbound.web:app --host 127.0.0.1 --port 8000
 ```
 
 Abra <http://127.0.0.1:8000>. Para ir direto à base real, use <http://127.0.0.1:8000/?base=real>.
