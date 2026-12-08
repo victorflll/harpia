@@ -9,6 +9,7 @@ const agents = {
   llm: "Parecer do LLM", neuro: "Inferência neuro-simbólica"
 };
 const state = {catalog: [], sample: [], selected: null, filter: "sample", request: 0, previews: {}, results: new Map(), inflight: new Map(), api: false, batch: null, drawing: false, seed: null, showAnswers: false, answers: null, loadingAnswers: false, base: "sintetica", collecting: false};
+Object.assign(state, {experiment: null, frozen: new Map(), latest: new Map(), source: "recentes"});
 
 // "não se aplica" é uma resposta completa: o agente avaliou e não tem o que comparar.
 const answered = (agent) => agent?.status === "ok" || agent?.status === "não se aplica";
@@ -75,6 +76,26 @@ function renderAgent(name, opinion, analyzed) {
       style: "percent", maximumFractionDigits: 1
     })));
     details.append(row);
+  }
+  if (data.acceptance_threshold != null) {
+    const labels = {quality: ["Confiabilidade anotada alta", "Confiabilidade anotada média", "Confiabilidade anotada baixa", "Sem fontes"],
+      independence: ["Fonte primária presente", "Origens distintas", "Uma única origem", "Sem origens"],
+      robustness: ["Fontes robustas", "Fontes com robustez limitada"],
+      coverage: ["Cobertura completa", "Cobertura parcial"],
+      stance: ["Evidência favorável", "Evidência contrária", "Evidências em conflito", "Sem orientação factual"]};
+    const observations = element("ul", null, "bayes-observations");
+    for (const [key, value] of Object.entries(data.observacoes || {})) {
+      observations.append(element("li", labels[key]?.[value] || key + ": " + value));
+    }
+    details.append(element("p", "Limiar para conclusão factual: " + pct(data.acceptance_threshold, 1) + "%.", "cell-note"), observations);
+    if (data.adequacy_probability != null) {
+      details.append(element("p", "Adequação das fontes do dossiê: " + (100 * data.adequacy_probability).toLocaleString("pt-BR", {maximumFractionDigits: 1}) + "%. Esse valor não comprova a alegação."));
+      if (!data.orientation_observed) details.append(element("p", "A leitura literal não observou a orientação dos documentos. As probabilidades factuais marginalizam essa informação ausente."));
+      const subsets = element("details");
+      subsets.append(element("summary", "Adequação por documento e par de fontes"));
+      for (const item of data.source_assessments || []) subsets.append(element("p", item.documents.join(" + ") + ": " + (100 * item.probability).toLocaleString("pt-BR", {maximumFractionDigits: 1}) + "%"));
+      details.append(subsets);
+    }
   }
   if (data.admissible) details.append(element("p", "Admissíveis: " + (data.admissible.join(", ") || "nenhum")));
   for (const warning of data.warnings || []) {
@@ -177,7 +198,7 @@ function renderJury(data) {
     return item;
   }));
   byId("jury-agreement").textContent = final
-    ? aligned + " de " + voters + " votos com o coordenador"
+    ? aligned + " de " + voters + " pareceres coincidem com a decisão"
     : "Prévia local";
 }
 
@@ -193,21 +214,35 @@ function renderCase(data) {
     claimTemporal.append(element("p", "A alegação não informa uma data ou período explícito. Os documentos abaixo podem fornecer contexto."));
   }
   const steps = [
-    ["01 · Interpretar", data.agentes.llm?.status === "ok" ? data.agentes.llm.verdict : "Parecer de linguagem"],
-    ["02 · Filtrar", admitted.length ? admitted.join(", ") + " admissível(is)" : "Nenhum documento admissível"],
-    ["03 · Comparar", data.agentes.neuro?.status === "ok" ? data.agentes.neuro.verdict
+    ["Simbólico · Regras", admitted.length ? admitted.join(", ") + " admissível(is)" : "Nenhum documento admissível"],
+    ["Bayesiano · Probabilidades", data.agentes.bayes?.status === "ok" ? data.agentes.bayes.verdict : "Inferência bayesiana"],
+    ["LLM · Interpretação", data.agentes.llm?.status === "ok" ? data.agentes.llm.verdict : "Parecer de linguagem"],
+    ["Neuro-simbólico · Comparação", data.agentes.neuro?.status === "ok" ? data.agentes.neuro.verdict
       : data.agentes.neuro?.status === "não se aplica" ? "Sem número comparável" : "Entidade, métrica, período e unidade"],
-    ["04 · Decidir", resultado?.veredito || "Aguardando análise"]
+    ["Coordenador · Resolução de conflitos", resultado?.veredito || "Aguardando os pareceres"]
   ];
   byId("decision-flow").replaceChildren(...steps.map(([title, body]) => {
     const step = element("li");
+    if (title.startsWith("Coordenador")) step.className = "coordinator-step";
     step.append(element("strong", title), element("small", body));
     return step;
   }));
   byId("case-label").textContent = caso.id + " / " + category[caso.category].toUpperCase() + " / " + caso.period;
   byId("claim").textContent = caso.publication;
-  const contextLabels = {falante: "Quem disse", interlocutor: "Para quem", evento: "Onde",
-    tema: "Tema", resumo_da_publicacao: "Resumo", checagem_publicada_por: "Checagem de"};
+  const provenance = byId("case-provenance");
+  provenance.hidden = !data.proveniencia;
+  provenance.replaceChildren();
+  if (data.proveniencia) {
+    const source = data.proveniencia;
+    provenance.append(element("summary", "Origem e adaptação deste caso"),
+      element("p", "Cenário fictício de Aurora. Os documentos abaixo foram criados para este caso e não são documentos sobre os participantes reais."),
+      element("p", "Alegação de origem #" + source.original_id + " · " + source.original_speaker),
+      element("blockquote", source.original_publication),
+      sourceLink(source.source_url, "Consultar publicação de origem"));
+  }
+  const contextLabels = {falante: "Quem disse", interlocutor: "Para quem", evento: "Onde", referente: "Referente", parentesco: "Relação entre envolvidos",
+    tema: "Tema", resumo_da_publicacao: "Resumo", checagem_publicada_por: "Checagem de", publicado_por: "Publicado por", publicado_em: "Data da publicação"};
+  if (data.proveniencia) contextLabels.tema = "Tema de origem";
   const context = Object.entries(caso.context || {}).filter(([key]) => key in contextLabels);
   if (resultado?.alegacao && resultado.alegacao !== caso.publication) {
     contextLabels.proposicao = "Proposição analisada";
@@ -230,7 +265,7 @@ function renderCase(data) {
   byId("disagreements").textContent = disagreements.length
     ? "Divergência · " + disagreements.map(([name, verdict]) => agents[name] + ": " + verdict).join("  /  ")
     : "";
-  byId("decision-warnings").replaceChildren(...(resultado?.avisos || []).map((warning) => element("li", warning)));
+  byId("decision-warnings").replaceChildren(...[...(resultado?.arbitragem || []), ...(resultado?.avisos || [])].map((warning) => element("li", warning)));
   renderJury(data);
   byId("agents").replaceChildren(...Object.keys(agents).map((name) => renderAgent(name, data.agentes[name], Boolean(resultado))));
   byId("document-count").textContent = String(caso.documents.length).padStart(2, "0");
@@ -290,8 +325,8 @@ function renderCase(data) {
   const partial = unavailable.length
     ? "Análise parcial. Indisponível: " + unavailable.map(([name]) => agents[name]).join(", ") + "."
     : "";
-  byId("feedback").textContent = [partial, resultado?.proxima_acao,
-    data.api_configurada ? "" : "Adicione OPENAI_API_KEY ao .env e recarregue o painel."
+  byId("feedback").textContent = [data.origem === "experimento" ? "Resultado preservado da rodada do relatório." : "", partial, resultado?.proxima_acao,
+    !resultado && !data.api_configurada ? "Adicione OPENAI_API_KEY ao .env para executar uma nova análise." : ""
   ].filter(Boolean).join(" ");
 }
 
@@ -368,7 +403,8 @@ function analyze(id) {
   const request = getJSON("/api/casos/" + encodeURIComponent(id) + "/analisar", {
     method: "POST", headers: {"X-Checagem-Local": "1"}
   }).then((data) => {
-    state.results.set(id, data);
+    state.latest.set(id, data);
+    selectResults("recentes");
     return data;
   }).finally(() => {
     state.inflight.delete(id);
@@ -424,7 +460,7 @@ function renderMatrix() {
         if (name === "bayes" && opinion?.details.observacoes) {
           const observations = Object.keys(opinion.details.observacoes);
           const probability = opinion.details.posterior[opinion.verdict];
-          cell.append(element("small", observations.length ? probability.toLocaleString("pt-BR", {
+          cell.append(element("small", opinion.details.orientation_observed === false ? "Orientação não observada" : observations.length ? probability.toLocaleString("pt-BR", {
             style: "percent", maximumFractionDigits: 1
           }) : "Sem sinais observados", "cell-note"));
         }
@@ -433,8 +469,8 @@ function renderMatrix() {
     }
     const coordinator = element("td");
     coordinator.append(badge(state.inflight.has(item.id) ? "Em análise…" :
-      run?.resultado.veredito || (preview ? "Aguardando API" : "Não executado")));
-    if (run && Object.keys(run.resultado.divergencia).length) {
+      run?.resultado?.veredito || (preview ? "Aguardando API" : "Não executado")));
+    if (run && Object.keys(run.resultado?.divergencia || {}).length) {
       coordinator.append(element("small", "↳ Divergência", "cell-note"));
     }
     if (run && Object.values(run.agentes).some((agent) => !answered(agent))) {
@@ -473,17 +509,20 @@ function renderMatrix() {
   byId("resample").disabled = Boolean(state.batch) || state.drawing || state.loadingAnswers || !state.catalog.length;
   byId("dataset").disabled = Boolean(state.batch) || state.drawing || state.inflight.size > 0 || state.collecting || state.loadingAnswers;
   byId("answer-heading").hidden = !state.showAnswers;
-  const toggle = byId("toggle-answers");
-  toggle.disabled = state.loadingAnswers || state.drawing || !state.catalog.length;
-  toggle.setAttribute("aria-pressed", String(state.showAnswers));
-  toggle.querySelector("span").textContent = state.showAnswers ? "Ocultar gabarito" : "Mostrar gabarito";
+  for (const toggle of document.querySelectorAll("[data-toggle-answers]")) {
+    toggle.disabled = state.loadingAnswers || state.drawing || !state.catalog.length;
+    toggle.setAttribute("aria-pressed", String(state.showAnswers));
+    toggle.querySelector("span").textContent = state.showAnswers ? "Ocultar gabarito" : "Mostrar gabarito";
+  }
+  byId("result-source").disabled = Boolean(state.batch) || state.inflight.size > 0 || state.drawing || state.collecting;
   byId("sample-seed").textContent = state.seed === null ? "" : "Semente da amostra " + state.seed;
   byId("stop-batch").hidden = !state.batch;
   byId("stop-batch").disabled = Boolean(state.batch?.stop);
   if (!state.batch && scope.length) {
     const count = scope.filter((id) => state.results.has(id)).length;
+    const failures = scope.filter((id) => state.results.has(id) && Object.values(state.results.get(id).agentes).some((agent) => !answered(agent))).length;
     byId("matrix-status").textContent = count + " / " + scope.length +
-      " com análise registrada" + (state.api ? "" : " · API sem credencial");
+      " com análise registrada" + (failures ? " · " + failures + " com falha de agente" : "");
   }
 }
 
@@ -510,7 +549,7 @@ function ablationCharts(complete, comparable) {
   const worst = scores.slice(1).reduce((a, b) => (b.changed > a.changed ? b : a), scores[1]);
   const tiles = element("div", null, "stat-row");
   tiles.append(
-    statTile(String(complete.length), "casos com os quatro agentes"),
+    statTile(String(complete.length), "casos na comparação"),
     statTile(full.correct + " de " + comparable.length, (state.base === "real" ? "concordâncias" : "acertos") + " do sistema completo"),
     statTile(worst.changed ? worst.name : "—", worst.changed ? "remoção que mais muda (" + worst.changed + " caso" + (worst.changed > 1 ? "s" : "") + ")" : "nenhuma remoção mudou vereditos"),
   );
@@ -582,15 +621,26 @@ document.addEventListener("pointermove", (event) => {
 
 function renderAblation() {
   const content = byId("ablation-content");
-  const runs = [...state.results.values()].filter((run) => (run.base || "sintetica") === state.base);
-  const complete = runs.filter((run) => Object.values(run.agentes).every(answered));
-  content.replaceChildren(element("p", complete.length + " caso(s) com quatro agentes disponíveis. " +
-    (runs.length - complete.length) + " análise(s) parcial(is) fora da comparação.", "footnote"));
+  const scope = byId("ablation-scope").value;
+  const ids = new Set(state.catalog.map((item) => item.id));
+  const runs = [...state.results.values()].filter((run) => ids.has(run.caso.id) &&
+    (scope === "all" || scope === "sample" && state.sample.includes(run.caso.id) ||
+      state.experiment?.desenho[run.caso.id]?.particao === scope));
+  // Uma falha faz parte do experimento. Só a ausência de uma configuração
+  // impede a comparação. Excluir as falhas mudaria a amostra do relatório.
+  const complete = runs.filter((run) => Object.keys(variants).every((key) => run.ablacoes?.[key]));
+  const failures = complete.filter((run) => Object.values(run.agentes).some((agent) => !answered(agent))).length;
+  content.replaceChildren(element("p", complete.length + " casos com as cinco configurações salvas. " +
+    failures + " com falha de agente, incluídos na comparação." +
+    (runs.length > complete.length ? " " + (runs.length - complete.length) + " sem todas as ablações." : ""), "footnote"));
+  if (scope === "teste" || scope === "desenvolvimento") content.append(element("p",
+    scope === "teste" ? "70 casos definidos antes da rodada, sem repetir alegações de origem do recorte de desenvolvimento. As famílias linguísticas podem se repetir. Dossiês e gabaritos são autorais."
+      : "30 casos do recorte de desenvolvimento, estratificados por categoria. A rodada preserva os pareceres originais, incluindo falhas.", "scope-note"));
   if (!complete.length) {
     const action = element("button", "Abrir matriz de casos", "primary");
     action.type = "button";
     action.addEventListener("click", () => setView("matrix"));
-    content.append(element("p", "Analise um caso ou a amostra pela API para preencher esta visão."), action);
+    content.append(element("p", "Não há resultados salvos para este recorte."), action);
     return;
   }
   const comparable = complete.filter((run) => run.gabarito.verdict !== null);
@@ -601,14 +651,14 @@ function renderAblation() {
   const table = element("table");
   const head = element("thead");
   const header = element("tr");
-  for (const label of ["Caso", ...Object.values(variants)]) {
+  for (const label of ["Caso", ...Object.values(variants), ...(state.showAnswers ? ["Gabarito"] : [])]) {
     const cell = element("th", label);
     cell.scope = "col";
     header.append(cell);
   }
   head.append(header);
   const body = element("tbody");
-  for (const run of complete) {
+  for (const run of [...complete].sort((a, b) => a.caso.id.localeCompare(b.caso.id))) {
     const row = element("tr");
     const heading = element("th");
     heading.scope = "row";
@@ -616,6 +666,8 @@ function renderAblation() {
     link.type = "button";
     link.addEventListener("click", () => openCase(run.caso.id));
     heading.append(link);
+    const partition = state.experiment?.desenho[run.caso.id]?.particao;
+    if (partition) heading.append(element("small", partition === "teste" ? "Recorte de teste" : "Desenvolvimento", "cell-note"));
     row.append(heading);
     for (const key of Object.keys(variants)) {
       const result = run.ablacoes[key];
@@ -623,16 +675,68 @@ function renderAblation() {
       cell.append(badge(result.veredito));
       if (result.veredito !== run.ablacoes.completo.veredito) {
         cell.classList.add("changed");
-        cell.append(element("small", result.justificativa, "cell-note"));
+        cell.append(element("small", "Decisão alterada", "cell-note"));
       }
+      const explanation = element("details", null, "ablation-explanation");
+      explanation.append(element("summary", "Ver explicação"), element("p", result.justificativa));
+      const posterior = result.bayes_posterior;
+      if (posterior) {
+        for (const [label, value] of Object.entries(posterior)) {
+          explanation.append(element("small", label + ": " + (100 * value).toLocaleString("pt-BR", {maximumFractionDigits: 1}) + "%"));
+        }
+      }
+      cell.append(explanation);
+      row.append(cell);
+    }
+    if (state.showAnswers) {
+      const cell = element("td");
+      cell.append(badge(run.gabarito.source_label || run.gabarito.verdict));
       row.append(cell);
     }
     body.append(row);
   }
   table.append(head, body);
   scroll.append(table);
-  content.append(charts, element("h3", "Veredito por caso", "chart-title"), scroll);
+  content.append(charts, ablationSummary(complete, comparable), element("h3", "Veredito por caso", "chart-title"), scroll);
 }
+
+function ablationSummary(runs, comparable) {
+  const section = element("section", null, "ablation-summary");
+  section.append(element("h3", "Efeito de cada remoção", "chart-title"), element("p",
+    "Acertos perdidos e erros corrigidos são comparados caso a caso com o sistema completo. Abstenção é uma saída, não uma falha de execução.", "chart-note"));
+  const scroll = element("div", null, "table-scroll");
+  scroll.tabIndex = 0;
+  const table = element("table");
+  const head = element("thead");
+  const header = element("tr");
+  for (const label of ["Configuração", "Acertos", "Δ acertos", "Abstenções", "Decisões alteradas", "Acertos perdidos", "Erros corrigidos"]) {
+    const cell = element("th", label);
+    cell.scope = "col";
+    header.append(cell);
+  }
+  head.append(header);
+  const body = element("tbody");
+  const fullCorrect = comparable.filter((run) => run.ablacoes.completo.veredito === run.gabarito.verdict).length;
+  for (const [key, label] of Object.entries(variants)) {
+    const correct = comparable.filter((run) => run.ablacoes[key].veredito === run.gabarito.verdict).length;
+    const lost = comparable.filter((run) => run.ablacoes.completo.veredito === run.gabarito.verdict && run.ablacoes[key].veredito !== run.gabarito.verdict).length;
+    const fixed = comparable.filter((run) => run.ablacoes.completo.veredito !== run.gabarito.verdict && run.ablacoes[key].veredito === run.gabarito.verdict).length;
+    const changed = runs.filter((run) => run.ablacoes[key].veredito !== run.ablacoes.completo.veredito).length;
+    const abstentions = runs.filter((run) => run.ablacoes[key].veredito === "evidência insuficiente").length;
+    const row = element("tr");
+    const heading = element("th", label);
+    heading.scope = "row";
+    row.append(heading, ...[correct + "/" + comparable.length, key === "completo" ? "—" : String(correct - fullCorrect),
+      abstentions, key === "completo" ? "—" : changed, key === "completo" ? "—" : lost, key === "completo" ? "—" : fixed].map((value) => element("td", value)));
+    body.append(row);
+  }
+  table.append(head, body);
+  scroll.append(table);
+  section.append(scroll);
+  return section;
+}
+
+byId("ablation-scope").addEventListener("change", renderAblation);
 
 document.querySelectorAll("[data-view]").forEach((button) =>
   button.addEventListener("click", () => setView(button.dataset.view)));
@@ -673,10 +777,9 @@ function batchScope() {
   return state.filter === "sample" ? [...state.sample] : state.catalog.map((item) => item.id);
 }
 
-// Pendente: sem análise salva ou com algum agente indisponível.
+// Uma falha já registrada também é um resultado. Reexecutá-la é uma ação explícita.
 function pending(id) {
-  const run = state.results.get(id);
-  return !run || Object.values(run.agentes).some((agent) => !answered(agent));
+  return !state.results.has(id);
 }
 
 byId("run-sample").addEventListener("click", () => runBatch(false));
@@ -709,7 +812,7 @@ async function runBatch(force) {
   }
 }
 
-byId("toggle-answers").addEventListener("click", async () => {
+document.querySelectorAll("[data-toggle-answers]").forEach((button) => button.addEventListener("click", async () => {
   state.loadingAnswers = true;
   renderMatrix();
   let errorMessage = "";
@@ -722,9 +825,10 @@ byId("toggle-answers").addEventListener("click", async () => {
   } finally {
     state.loadingAnswers = false;
     renderMatrix();
+    renderAblation();
     if (errorMessage) byId("matrix-status").textContent = errorMessage;
   }
-});
+}));
 
 byId("resample").addEventListener("click", async () => {
   state.drawing = true;
@@ -745,6 +849,7 @@ byId("resample").addEventListener("click", async () => {
   } finally {
     state.drawing = false;
     renderMatrix();
+    renderAblation();
     if (errorMessage) byId("matrix-status").textContent = errorMessage;
   }
 });
@@ -762,9 +867,11 @@ async function loadCatalog(base) {
   state.drawing = true;
   renderMatrix();
   try {
-    const data = await getJSON("/api/casos?base=" + encodeURIComponent(base));
-    const saved = await getJSON("/api/analises?base=" + encodeURIComponent(base));
-    for (const [id, run] of Object.entries(saved)) state.results.set(id, run);
+    const [data, saved, experiment] = await Promise.all([
+      getJSON("/api/casos?base=" + encodeURIComponent(base)),
+      getJSON("/api/analises?base=" + encodeURIComponent(base)),
+      base === "sintetica" ? getJSON("/api/experimento") : Promise.resolve(null),
+    ]);
     state.request++;
     state.base = data.base;
     state.catalog = data.casos;
@@ -772,21 +879,31 @@ async function loadCatalog(base) {
     state.previews = data.previas;
     state.seed = data.semente;
     state.api = data.api_configurada;
+    state.experiment = experiment;
+    state.frozen = new Map(Object.entries(experiment?.casos || {}));
+    const currentIds = new Set(data.casos.map((item) => item.id));
+    state.latest = new Map(Object.entries(saved).filter(([id, run]) => currentIds.has(id) && (base !== "sintetica" || run.coordenacao === "independente")));
+    selectResults(experiment ? "experimento" : "recentes");
     state.selected = null;
     state.answers = null;
     state.showAnswers = false;
-    state.filter = "sample";
+    state.filter = experiment ? "all" : "sample";
     byId("search").value = "";
     byId("matrix-search").value = "";
     document.querySelectorAll("[data-filter]").forEach((item) =>
-      item.setAttribute("aria-pressed", item.dataset.filter === "sample" ? "true" : "false"));
+      item.setAttribute("aria-pressed", item.dataset.filter === state.filter ? "true" : "false"));
     document.querySelectorAll('[data-count="sample"]').forEach((item) => item.textContent = data.amostra.length);
     document.querySelectorAll('[data-count="all"]').forEach((item) => item.textContent = data.casos.length);
-    byId("base-label").textContent = base === "real" ? "Ranking dos Políticos · base real" : "Porto Neblina · base sintética";
+    byId("base-label").textContent = base === "real" ? "Ranking dos Políticos · base real" : "Aurora · cenários adaptados do debate";
     byId("real-notice").hidden = base !== "real";
     byId("sample-description").textContent = data.descricao_amostra;
     byId("dataset").value = state.base;
-    prefs.set("base", state.base);
+    prefs.set("base-v2", state.base);
+    for (const option of byId("ablation-scope").options) {
+      option.hidden = !experiment && ["teste", "desenvolvimento"].includes(option.value);
+      if (option.value === "all") option.textContent = "Todos · " + data.casos.length + " casos";
+    }
+    byId("ablation-scope").value = "all";
     if (prefs.get("gabarito") === "1") {
       try {
         state.answers = await getJSON("/api/gabaritos?base=" + state.base);
@@ -804,6 +921,26 @@ async function loadCatalog(base) {
     renderMatrix();
   }
 }
+
+function selectResults(source) {
+  state.source = source;
+  state.results = source === "experimento" ? new Map(state.frozen) : new Map([...state.frozen, ...state.latest]);
+  byId("experiment-strip").hidden = !state.experiment;
+  byId("result-source").value = source;
+  if (!state.experiment) return;
+  const date = new Date(state.experiment.finalizado_em).toLocaleDateString("pt-BR", {timeZone: "America/Maceio"});
+  byId("experiment-title").textContent = source === "experimento" ? "Rodada do relatório · " + date : "Análises mais recentes";
+  byId("experiment-description").textContent = source === "experimento"
+    ? state.frozen.size + " casos analisados · quatro agentes independentes · " + state.experiment.modelos.join(", ")
+    : "Resultados da rodada com as reanálises do painel sobrepostas. O experimento original permanece preservado.";
+}
+
+byId("result-source").addEventListener("change", () => {
+  selectResults(byId("result-source").value);
+  renderMatrix();
+  renderAblation();
+  if (state.selected) loadCase(state.selected);
+});
 
 function syncTheme() {
   const dark = document.documentElement.dataset.theme === "dark";
@@ -845,5 +982,5 @@ byId("collect-sources").addEventListener("click", async () => {
   }
 });
 // A base na URL (?base=real) tem prioridade sobre a última escolha salva.
-const requestedBase = new URLSearchParams(location.search).get("base") || prefs.get("base");
+const requestedBase = new URLSearchParams(location.search).get("base") || prefs.get("base-v2");
 loadCatalog(requestedBase === "real" ? "real" : "sintetica");

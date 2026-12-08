@@ -1,0 +1,25 @@
+{
+  "nome": "Base sintética adaptada do debate",
+  "seed": 42,
+  "source_file": "base_debate_globo.json",
+  "source_sha256": "31e9b8ad8eec4a1954fec460cb026665dde9e3fe548e66224cd0fc4abc0b3be1",
+  "source_records": 137,
+  "adapted_cases": 100,
+  "distinct_origins": 100,
+  "selection": "Seleção autoral de 100 registros para diversidade de operações, com intervenções documentadas. Não é amostra representativa do debate.",
+  "gold_policy": "Gabarito definido antes do sorteio e da primeira execução, exclusivamente pelo dossiê fictício.",
+  "documents_policy": "Documentos autorais sintéticos. As URLs de origem são proveniência, não evidência para as afirmações alteradas.",
+  "partition_policy": "30 desenvolvimento e 70 teste estratificados. Não há origem repetida. Famílias linguísticas podem ocorrer em ambos os recortes.",
+  "sample": [
+    "B026",
+    "B045",
+    "B050",
+    "B097",
+    "B014",
+    "B007",
+    "B081",
+    "B024",
+    "B023",
+    "B011"
+  ]
+}

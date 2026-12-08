@@ -8,3 +8,21 @@ __pycache__/
 /src/checagem/data/casos.json
 /src/checagem/data/gabaritos.json
 /src/checagem/data/amostra.json
+
+# Relatório, apresentação e cópias arquivadas não são versionados
+report/
+apresentacao/
+arquivados/
+
+# Rodadas antigas sem referência no código ou nos docs (mantidas só no disco)
+resultados/sintetica_100_2026-11-29/
+resultados/sintetica_v2_100_2026-11-30/
+resultados/sintetica_v2_dev_2026-11-30/
+
+# Histórico local: rodadas sobre a base antiga e planos de execução
+resultados/adaptada_debate_100_2026-12-02/
+resultados/adaptada_debate_100_2026-12-07/
+resultados/plano_*.json
+
+# macOS
+.DS_Store

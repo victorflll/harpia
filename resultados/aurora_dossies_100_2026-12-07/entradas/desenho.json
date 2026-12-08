@@ -1,0 +1,502 @@
+{
+  "B001": {
+    "familia": "percentual",
+    "grupo_origem": "debate-007",
+    "particao": "desenvolvimento"
+  },
+  "B002": {
+    "familia": "composto",
+    "grupo_origem": "debate-006",
+    "particao": "teste"
+  },
+  "B003": {
+    "familia": "credito_e_divida",
+    "grupo_origem": "debate-080",
+    "particao": "desenvolvimento"
+  },
+  "B004": {
+    "familia": "valor_legal",
+    "grupo_origem": "debate-020",
+    "particao": "desenvolvimento"
+  },
+  "B005": {
+    "familia": "composto",
+    "grupo_origem": "debate-055",
+    "particao": "teste"
+  },
+  "B006": {
+    "familia": "correferencia",
+    "grupo_origem": "debate-024",
+    "particao": "teste"
+  },
+  "B007": {
+    "familia": "contagem",
+    "grupo_origem": "debate-003",
+    "particao": "desenvolvimento"
+  },
+  "B008": {
+    "familia": "situacao_atual",
+    "grupo_origem": "debate-063",
+    "particao": "teste"
+  },
+  "B009": {
+    "familia": "vigencia",
+    "grupo_origem": "debate-032",
+    "particao": "desenvolvimento"
+  },
+  "B010": {
+    "familia": "associacao_causal",
+    "grupo_origem": "debate-076",
+    "particao": "teste"
+  },
+  "B011": {
+    "familia": "cobertura_geografica",
+    "grupo_origem": "debate-067",
+    "particao": "teste"
+  },
+  "B012": {
+    "familia": "vigencia",
+    "grupo_origem": "debate-021",
+    "particao": "teste"
+  },
+  "B013": {
+    "familia": "vigencia_futura",
+    "grupo_origem": "debate-033",
+    "particao": "teste"
+  },
+  "B014": {
+    "familia": "invencao_promocao",
+    "grupo_origem": "debate-036",
+    "particao": "teste"
+  },
+  "B015": {
+    "familia": "regra_incompleta",
+    "grupo_origem": "debate-066",
+    "particao": "teste"
+  },
+  "B016": {
+    "familia": "causalidade",
+    "grupo_origem": "debate-013",
+    "particao": "teste"
+  },
+  "B017": {
+    "familia": "universo_de_comparacao",
+    "grupo_origem": "debate-019",
+    "particao": "desenvolvimento"
+  },
+  "B018": {
+    "familia": "votacao_constitucional",
+    "grupo_origem": "debate-081",
+    "particao": "teste"
+  },
+  "B019": {
+    "familia": "recorde_incompleto",
+    "grupo_origem": "debate-073",
+    "particao": "teste"
+  },
+  "B020": {
+    "familia": "remuneracao",
+    "grupo_origem": "debate-083",
+    "particao": "teste"
+  },
+  "B021": {
+    "familia": "atribuicao",
+    "grupo_origem": "debate-061",
+    "particao": "desenvolvimento"
+  },
+  "B022": {
+    "familia": "cronologia",
+    "grupo_origem": "debate-044",
+    "particao": "desenvolvimento"
+  },
+  "B023": {
+    "familia": "posicionamento",
+    "grupo_origem": "debate-069",
+    "particao": "desenvolvimento"
+  },
+  "B024": {
+    "familia": "previsao_e_fato",
+    "grupo_origem": "debate-093",
+    "particao": "desenvolvimento"
+  },
+  "B025": {
+    "familia": "retificacao_orcamentaria",
+    "grupo_origem": "debate-078",
+    "particao": "teste"
+  },
+  "B026": {
+    "familia": "beneficios_pessoas",
+    "grupo_origem": "debate-022",
+    "particao": "desenvolvimento"
+  },
+  "B027": {
+    "familia": "retificacao_percentual",
+    "grupo_origem": "debate-092",
+    "particao": "teste"
+  },
+  "B028": {
+    "familia": "recorde_delimitado",
+    "grupo_origem": "debate-051",
+    "particao": "desenvolvimento"
+  },
+  "B029": {
+    "familia": "reajuste_salarial",
+    "grupo_origem": "debate-087",
+    "particao": "desenvolvimento"
+  },
+  "B030": {
+    "familia": "estado_processual",
+    "grupo_origem": "debate-070",
+    "particao": "teste"
+  },
+  "B031": {
+    "familia": "quantificador",
+    "grupo_origem": "debate-017",
+    "particao": "teste"
+  },
+  "B032": {
+    "familia": "contrafactual",
+    "grupo_origem": "debate-018",
+    "particao": "teste"
+  },
+  "B033": {
+    "familia": "recorde_indefinido",
+    "grupo_origem": "debate-050",
+    "particao": "teste"
+  },
+  "B034": {
+    "familia": "periodo_ausente",
+    "grupo_origem": "debate-052",
+    "particao": "teste"
+  },
+  "B035": {
+    "familia": "identidade_e_evento",
+    "grupo_origem": "debate-068",
+    "particao": "desenvolvimento"
+  },
+  "B036": {
+    "familia": "juizo_de_valor",
+    "grupo_origem": "debate-010",
+    "particao": "teste"
+  },
+  "B037": {
+    "familia": "taxa_nominal",
+    "grupo_origem": "debate-099",
+    "particao": "teste"
+  },
+  "B038": {
+    "familia": "tramitacao",
+    "grupo_origem": "debate-027",
+    "particao": "desenvolvimento"
+  },
+  "B039": {
+    "familia": "producao_hospitalar",
+    "grupo_origem": "debate-085",
+    "particao": "teste"
+  },
+  "B040": {
+    "familia": "cronologia",
+    "grupo_origem": "debate-025",
+    "particao": "teste"
+  },
+  "B041": {
+    "familia": "duracao",
+    "grupo_origem": "debate-082",
+    "particao": "teste"
+  },
+  "B042": {
+    "familia": "atribuicao",
+    "grupo_origem": "debate-046",
+    "particao": "teste"
+  },
+  "B043": {
+    "familia": "autoria_legal",
+    "grupo_origem": "debate-102",
+    "particao": "desenvolvimento"
+  },
+  "B044": {
+    "familia": "autoria_financeira",
+    "grupo_origem": "debate-002",
+    "particao": "teste"
+  },
+  "B045": {
+    "familia": "contagem",
+    "grupo_origem": "debate-037",
+    "particao": "desenvolvimento"
+  },
+  "B046": {
+    "familia": "atribuicao",
+    "grupo_origem": "debate-056",
+    "particao": "desenvolvimento"
+  },
+  "B047": {
+    "familia": "registro_audiovisual",
+    "grupo_origem": "debate-042",
+    "particao": "teste"
+  },
+  "B048": {
+    "familia": "causalidade",
+    "grupo_origem": "debate-040",
+    "particao": "teste"
+  },
+  "B049": {
+    "familia": "anuncio_entrega",
+    "grupo_origem": "debate-014",
+    "particao": "teste"
+  },
+  "B050": {
+    "familia": "autoria_institucional",
+    "grupo_origem": "debate-071",
+    "particao": "desenvolvimento"
+  },
+  "B051": {
+    "familia": "horizonte_de_previsao",
+    "grupo_origem": "debate-100",
+    "particao": "desenvolvimento"
+  },
+  "B052": {
+    "familia": "composto",
+    "grupo_origem": "debate-015",
+    "particao": "teste"
+  },
+  "B053": {
+    "familia": "cronologia",
+    "grupo_origem": "debate-004",
+    "particao": "teste"
+  },
+  "B054": {
+    "familia": "data_relativa",
+    "grupo_origem": "debate-026",
+    "particao": "teste"
+  },
+  "B055": {
+    "familia": "negacao",
+    "grupo_origem": "debate-034",
+    "particao": "teste"
+  },
+  "B056": {
+    "familia": "vigencia",
+    "grupo_origem": "debate-094",
+    "particao": "teste"
+  },
+  "B057": {
+    "familia": "conceitos_distintos",
+    "grupo_origem": "debate-049",
+    "particao": "teste"
+  },
+  "B058": {
+    "familia": "parentesco",
+    "grupo_origem": "debate-058",
+    "particao": "teste"
+  },
+  "B059": {
+    "familia": "intervalo_temporal",
+    "grupo_origem": "debate-045",
+    "particao": "teste"
+  },
+  "B060": {
+    "familia": "biografia",
+    "grupo_origem": "debate-043",
+    "particao": "desenvolvimento"
+  },
+  "B061": {
+    "familia": "cronologia",
+    "grupo_origem": "debate-047",
+    "particao": "teste"
+  },
+  "B062": {
+    "familia": "extensao",
+    "grupo_origem": "debate-011",
+    "particao": "teste"
+  },
+  "B063": {
+    "familia": "anuncio_entrega",
+    "grupo_origem": "debate-012",
+    "particao": "teste"
+  },
+  "B064": {
+    "familia": "local_e_data",
+    "grupo_origem": "debate-057",
+    "particao": "desenvolvimento"
+  },
+  "B065": {
+    "familia": "retificacao_contagem",
+    "grupo_origem": "debate-088",
+    "particao": "teste"
+  },
+  "B066": {
+    "familia": "correferencia",
+    "grupo_origem": "debate-038",
+    "particao": "teste"
+  },
+  "B067": {
+    "familia": "periodo_ausente",
+    "grupo_origem": "debate-077",
+    "particao": "desenvolvimento"
+  },
+  "B068": {
+    "familia": "escopo_da_obra",
+    "grupo_origem": "debate-009",
+    "particao": "desenvolvimento"
+  },
+  "B069": {
+    "familia": "atendimento_hospitalar",
+    "grupo_origem": "debate-079",
+    "particao": "desenvolvimento"
+  },
+  "B070": {
+    "familia": "percentual",
+    "grupo_origem": "debate-041",
+    "particao": "teste"
+  },
+  "B071": {
+    "familia": "natureza_da_obra",
+    "grupo_origem": "debate-001",
+    "particao": "desenvolvimento"
+  },
+  "B072": {
+    "familia": "data_relativa",
+    "grupo_origem": "debate-091",
+    "particao": "teste"
+  },
+  "B073": {
+    "familia": "juizo_de_valor",
+    "grupo_origem": "debate-039",
+    "particao": "teste"
+  },
+  "B074": {
+    "familia": "vigencia_beneficio",
+    "grupo_origem": "debate-089",
+    "particao": "teste"
+  },
+  "B075": {
+    "familia": "composto",
+    "grupo_origem": "debate-028",
+    "particao": "teste"
+  },
+  "B076": {
+    "familia": "divida_publica",
+    "grupo_origem": "debate-098",
+    "particao": "desenvolvimento"
+  },
+  "B077": {
+    "familia": "unidade_monetaria",
+    "grupo_origem": "debate-048",
+    "particao": "teste"
+  },
+  "B078": {
+    "familia": "edicao_de_fala",
+    "grupo_origem": "debate-065",
+    "particao": "teste"
+  },
+  "B079": {
+    "familia": "retificacao_contagem",
+    "grupo_origem": "debate-096",
+    "particao": "teste"
+  },
+  "B080": {
+    "familia": "tendencia_incompleta",
+    "grupo_origem": "debate-074",
+    "particao": "teste"
+  },
+  "B081": {
+    "familia": "estado_processual",
+    "grupo_origem": "debate-054",
+    "particao": "desenvolvimento"
+  },
+  "B082": {
+    "familia": "atribuicao",
+    "grupo_origem": "debate-060",
+    "particao": "teste"
+  },
+  "B083": {
+    "familia": "taxa_subsidiada",
+    "grupo_origem": "debate-053",
+    "particao": "teste"
+  },
+  "B084": {
+    "familia": "mercado_financeiro",
+    "grupo_origem": "debate-097",
+    "particao": "teste"
+  },
+  "B085": {
+    "familia": "ranking",
+    "grupo_origem": "debate-095",
+    "particao": "teste"
+  },
+  "B086": {
+    "familia": "estado_da_obra",
+    "grupo_origem": "debate-008",
+    "particao": "teste"
+  },
+  "B087": {
+    "familia": "juizo_de_valor",
+    "grupo_origem": "debate-030",
+    "particao": "desenvolvimento"
+  },
+  "B088": {
+    "familia": "cadastro_populacao",
+    "grupo_origem": "debate-072",
+    "particao": "teste"
+  },
+  "B089": {
+    "familia": "pessoas_dividas",
+    "grupo_origem": "debate-023",
+    "particao": "teste"
+  },
+  "B090": {
+    "familia": "posicionamento",
+    "grupo_origem": "debate-062",
+    "particao": "teste"
+  },
+  "B091": {
+    "familia": "desconto_estudantil",
+    "grupo_origem": "debate-086",
+    "particao": "teste"
+  },
+  "B092": {
+    "familia": "contagem",
+    "grupo_origem": "debate-029",
+    "particao": "teste"
+  },
+  "B093": {
+    "familia": "percentual",
+    "grupo_origem": "debate-035",
+    "particao": "teste"
+  },
+  "B094": {
+    "familia": "votacao",
+    "grupo_origem": "debate-059",
+    "particao": "teste"
+  },
+  "B095": {
+    "familia": "posicionamento",
+    "grupo_origem": "debate-064",
+    "particao": "teste"
+  },
+  "B096": {
+    "familia": "alteracao_legal",
+    "grupo_origem": "debate-075",
+    "particao": "teste"
+  },
+  "B097": {
+    "familia": "reducao_embalagens",
+    "grupo_origem": "debate-090",
+    "particao": "teste"
+  },
+  "B098": {
+    "familia": "estado_da_obra",
+    "grupo_origem": "debate-005",
+    "particao": "desenvolvimento"
+  },
+  "B099": {
+    "familia": "autoria_legal",
+    "grupo_origem": "debate-031",
+    "particao": "teste"
+  },
+  "B100": {
+    "familia": "retificacao_percentual",
+    "grupo_origem": "debate-084",
+    "particao": "teste"
+  }
+}

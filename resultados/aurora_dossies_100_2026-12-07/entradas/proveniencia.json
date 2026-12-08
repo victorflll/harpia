@@ -1,0 +1,2927 @@
+{
+  "B001": {
+    "original_id": 7,
+    "original_publication": "“Nós anunciamos um programa de aceleração do crescimento de um trilhão e setecentos bilhões, do qual 48% já foi executado.”",
+    "original_speaker": "Lula",
+    "original_context": "O Novo PAC prevê R$ 1,7 trilhão (R$ 1,3 trilhão até 2026). O balanço oficial registra R$ 944,8 bilhões executados até agosto de 2025 (cerca de 56% de R$ 1,7 trilhão), percentual acima do citado. Os valores incluem investimento privado e financiamentos.",
+    "original_theme": "Obras e infraestrutura",
+    "document_roles": {
+      "D1": "X",
+      "D2": "nucleo",
+      "D3": "V"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "O Povo/Agência Brasil – Novo PAC 70,8% executado (10/12/2025)",
+        "url": "https://www.opovo.com.br/noticias/politica/2025/12/10/novo-pac-708-dos-rs-13-trilhao-ja-foram-executados.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "percentual"
+  },
+  "B002": {
+    "original_id": 6,
+    "original_publication": "“O túnel de Santos, quem está colocando dinheiro para fazer somos nós, tanto do orçamento quanto financiamento do BNDES.”",
+    "original_speaker": "Lula",
+    "original_context": "O túnel custa R$ 6,8 bilhões: R$ 2,5 bilhões da União, R$ 2,5 bilhões do Estado de São Paulo (empréstimo do Banco do Brasil, não do BNDES, com garantia da União) e R$ 1,7 bilhão da PPP. Em março de 2026, o TCU suspendeu os aportes federais até a apresentação de instrumento de governança.",
+    "original_theme": "Obras e infraestrutura",
+    "document_roles": {
+      "D1": "X",
+      "D2": "nucleo",
+      "D3": "V"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Portal Tela – BB formaliza crédito de R$ 2,5 bi para o túnel (13/04/2026)",
+        "url": "https://www.portaltela.com/noticias/economia/2026/04/13/bb-formaliza-credito-de-25-bilhoes-para-tunel-santos-guaruja/"
+      },
+      {
+        "titulo": "Agência iNFRA – TCU suspende aportes federais (20/03/2026)",
+        "url": "https://agenciainfra.com/blog/?p=38252"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "composto"
+  },
+  "B003": {
+    "original_id": 80,
+    "original_publication": "“E sabe quem é credor das Santas Casas, candidato? A Caixa Econômica Federal. E você não fez nada para ajudar [a reduzir] a dívida das Santas Casas.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Em fevereiro de 2026, o governo editou medida provisória que abriu linha de crédito do FGTS, operada pela Caixa, para hospitais filantrópicos (cerca de R$ 4 bilhões em 2026). A linha é voltada a investimento, não ao refinanciamento das dívidas do setor, estimadas em R$ 15 bilhões.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "nucleo",
+      "D3": "nucleo",
+      "D4": "V"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Futuro da Saúde – Governo libera linha de crédito do FGTS para Santas Casas (09/02/2026)",
+        "url": "https://futurodasaude.com.br/linha-de-credito-fgts-santas-casas/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "credito_e_divida"
+  },
+  "B004": {
+    "original_id": 20,
+    "original_publication": "“O salário mínimo é de 1.621 reais.”",
+    "original_speaker": "Lula",
+    "original_context": "O decreto presidencial fixou o salário mínimo de 2026 em R$ 1.621.",
+    "original_theme": "Economia, salário mínimo e escala 6×1",
+    "document_roles": {
+      "D1": "A",
+      "D2": "I",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Jovem Pan – Decreto fixa salário mínimo em R$ 1.621 (2026)",
+        "url": "https://jovempan.com.br/noticias/economia/lula-publica-decreto-que-aumenta-salario-minimo-para-r-1-621-em-2026.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "valor_legal"
+  },
+  "B005": {
+    "original_id": 55,
+    "original_publication": "“Ontem os meus advogados e o ministro Camilo, senador, foram no Tribunal Eleitoral entregar toda a minha papelada. Ficamos esperando a turma dele apresentar. Não apareceram. Quando apareceram, apareceu […] Dallagnol […]. O meu material está lá.”",
+    "original_speaker": "Lula",
+    "original_context": "Lula protocolou no TSE, em 20/10, autorização para quebra de seus sigilos e dos filhos, e sua campanha aceitou as condições de Flávio. Flávio não entregou autorização equivalente: a equipe jurídica de sua campanha protocolou petição com condições, entre elas a abertura do sigilo de Marcola, ex-chefe de gabinete da Presidência, e não a concordância de um ministro do STF. Não há registro da participação de Deltan Dallagnol. O núcleo da fala (Lula entregou, Flávio não) se sustenta; os detalhes sobre a ausência da campanha adversária, Dallagnol e a condição citada não.",
+    "original_theme": "Ataques a Flávio Bolsonaro",
+    "document_roles": {
+      "D1": "V",
+      "D2": "nucleo",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Tribuna do Sertão – Lula entrega pedido ao TSE para abertura de sigilo (19/10/2026)",
+        "url": "https://tribunadosertao.com.br/politica/2026/10/19/1000913-lula-entrega-pedido-ao-tse-para-abertura-de-sigilo"
+      },
+      {
+        "titulo": "Mais Goiás – Campanha de Lula aceita condições de Flávio sobre abertura de sigilo (21/10/2026)",
+        "url": "https://www.maisgoias.com.br/politica/campanha-de-lula-diz-que-aceita-condicoes-de-flavio-sobre-abertura-de-sigilo/"
+      },
+      {
+        "titulo": "Mais Goiás – Flávio condiciona abertura de sigilo e campanha formaliza condição ao TSE (21/10/2026)",
+        "url": "https://www.maisgoias.com.br/politica/flavio-bolsonaro-diz-que-abre-sigilo-se-lula-abrir-o-de-marcola-e-campanha-formaliza-condicao-ao-tse/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "composto"
+  },
+  "B006": {
+    "original_id": 24,
+    "original_publication": "“O Tigre foi criado por você em 2022. […] Explica por que seu pai criou o Tigre.”",
+    "original_speaker": "Lula",
+    "original_context": "Os jogos on-line, como o “tigrinho”, só passaram a ser permitidos com a Lei 14.790/2023, sancionada por Lula. Antes disso, operavam sem autorização; o governo Bolsonaro não regulamentou nem autorizou esses jogos.",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Gazeta SP – O “Jogo do Tigrinho” é legal no Brasil? Entenda (Lei 14.790/2023)",
+        "url": "https://www.gazetasp.com.br/estado/o-jogo-do-tigrinho-e-legal-no-brasil-entenda/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "correferencia"
+  },
+  "B007": {
+    "original_id": 3,
+    "original_publication": "“Nós herdamos 6 mil obras paradas.”",
+    "original_speaker": "Lula",
+    "original_context": "O TCU apontou 8.603 obras paralisadas em 2023, e o próprio governo, ao sancionar o Pacto pela Retomada em 2023, falou em mais de 11 mil obras inacabadas. Na entrevista ao JN (15/10), Lula falou em “100 mil obras paralisadas”.",
+    "original_theme": "Obras e infraestrutura",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "TCU – 8,6 mil obras paralisadas (18/10/2023)",
+        "url": "https://portal.tcu.gov.br/imprensa/noticias/brasil-tem-86-mil-obras-paralisadas-financiadas-com-recursos-federais"
+      },
+      {
+        "titulo": "Monitor Mercantil – Governo vai retomar mais de 11 mil obras",
+        "url": "https://monitormercantil.com.br/governo-vai-retomar-mais-de-11-mil-obras-paralisadas/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "contagem"
+  },
+  "B008": {
+    "original_id": 63,
+    "original_publication": "“Você não se conforma que você criou um banqueiro e eu fiquei [fiz] prisioneiro.”",
+    "original_speaker": "Lula",
+    "original_context": "Daniel Vorcaro, dono do Banco Master, está preso preventivamente desde março de 2026, após a liquidação do banco pelo Banco Central em novembro de 2025. Mesmo veredito dado na Band para a afirmação de que Vorcaro foi preso. Fontes: fontes da checagem do debate da Band (prisão preventiva de Vorcaro, 04 / 03 / 2026).",
+    "original_theme": "Ataques a Flávio Bolsonaro",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "situacao_atual"
+  },
+  "B009": {
+    "original_id": 32,
+    "original_publication": "“Eu tive a coragem de acabar com a[s bets] […] nós acabamos com a[s bets].”",
+    "original_speaker": "Lula",
+    "original_context": "Lula assinou em 25/09/2026 medida provisória que proíbe as apostas online, com efeito imediato.",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "V",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Bem Paraná – A nove dias das eleições, Lula assina MP que veta bets (25/09/2026)",
+        "url": "https://www.bemparana.com.br/eleicoes-2026/a-nove-dias-das-eleicoes-lula-assina-mp-que-veta-bets-e-contraria-medidas-da-propria-gestao/amp/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "vigencia"
+  },
+  "B010": {
+    "original_id": 76,
+    "original_publication": "“Tem um estudo do FBI que diz que onde há […] aumento de maus-tratos de animais, há também um grande potencial de pessoas mais violentas.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Em 2016, o FBI passou a classificar a crueldade contra animais como crime grave em sua base nacional, justamente pela associação entre maus-tratos e violência contra pessoas.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "V",
+      "D2": "I",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "ASPCA – FBI passa a rastrear crimes de crueldade contra animais (2016)",
+        "url": "https://www.aspca.org/news/us-justice-department-now-tracking-animal-cruelty-nationwide"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "associacao_causal"
+  },
+  "B011": {
+    "original_id": 67,
+    "original_publication": "“O governador Tarcísio junto com o prefeito Ricardo Nunes e o Guilherme Derrite […] acabaram com a Cracolândia.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A concentração da Rua dos Protestantes foi desfeita em 2025, mas reportagens de 2026 registram a dispersão dos usuários em grupos menores por outras áreas do centro. O governo afirma que não há mais concentração massiva.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "X",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Brasil de Fato – Dispersão forçada: o novo cenário da Cracolândia (23/03/2026)",
+        "url": "https://www.brasildefato.com.br/2026/03/23/dispersao-forcada-e-vigilancia-o-novo-cenario-da-cracolandia-em-sao-paulo/"
+      },
+      {
+        "titulo": "Metrópoles – Dossiê da dispersão da Cracolândia",
+        "url": "https://www.metropoles.com/materias-especiais/dossie-dispersao-cracolandia"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "cobertura_geografica"
+  },
+  "B012": {
+    "original_id": 21,
+    "original_publication": "“Como nós aprovamos o fim das escalas […] os trabalhadores vão ter dois dias para ficar em casa.”",
+    "original_speaker": "Lula",
+    "original_context": "A PEC que acaba com a escala 6×1 foi aprovada pelo Congresso e promulgada em 16/10/2026.",
+    "original_theme": "Economia, salário mínimo e escala 6×1",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "V",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Poder360 – Congresso promulga fim da escala 6×1 (16/10/2026)",
+        "url": "https://www.poder360.com.br/poder-congresso/congresso-promulgara-fim-da-escala-6-x-1-na-6a-feira-16-out/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "vigencia"
+  },
+  "B013": {
+    "original_id": 33,
+    "original_publication": "“Nós aumentamos de um para dois funcionários e aumentamos também o […] [teto] de 81 […] para 110, e foi para 140 em 2028.”",
+    "original_speaker": "Lula",
+    "original_context": "A mesma lei eleva o teto de faturamento do MEI de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil em 2028, e permite contratar até dois empregados.",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "V",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Itatiaia – Lula sanciona perdão de dívidas para MEIs e eleva teto a R$ 140 mil (21/10/2026)",
+        "url": "https://www.itatiaia.com.br/politica/lula-sanciona-perdao-de-dividas-para-meis-e-eleva-teto-de-faturamento-a-r-140-mil/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "vigencia_futura"
+  },
+  "B014": {
+    "original_id": 36,
+    "original_publication": "“Ele inventou remédio pra vender, cloroquina.”",
+    "original_speaker": "Lula",
+    "original_context": "Bolsonaro defendeu e promoveu o uso da cloroquina contra a covid, sem eficácia comprovada, e o governo ampliou a produção pelo laboratório do Exército. Mas o remédio já existia e não há registro de que ele tenha lucrado com a venda.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "O Povo – Declarações polêmicas de Jair Bolsonaro durante o mandato (28/09/2022)",
+        "url": "https://www.opovo.com.br/noticias/mundo/2022/09/28/declaracoes-polemicas-de-jair-bolsonaro-durante-seu-mandato-no-brasil.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "invencao_promocao"
+  },
+  "B015": {
+    "original_id": 66,
+    "original_publication": "“Os chefes dessas organizações vão poder pegar até 80 anos de cadeia e vão ter que cumprir a pena, mas integralmente.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Pela Lei Antifacção (Lei 15.358/2026), a pena-base para líderes é de 20 a 40 anos e pode chegar a 80 com causas de aumento, mas o Código Penal limita o cumprimento efetivo a 40 anos. Mesmo veredito dado na Band. Fontes: Lei 15.358 / 2026 e Código Penal (art. 75), citados na checagem da Band.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "V",
+      "D2": "nucleo",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "regra_incompleta"
+  },
+  "B016": {
+    "original_id": 13,
+    "original_publication": "“Nós levamos indústria automobilística para Pernambuco, levamos indústria automobilística que você tirou da Bahia. Nós levamos outra para a Bahia, levamos para o Ceará.”",
+    "original_speaker": "Lula",
+    "original_context": "A Ford encerrou a produção em Camaçari em 2021 por decisão da própria empresa, que fechou todas as fábricas no Brasil. Houve novas montadoras na Bahia (BYD) e anúncios de montadoras chinesas no Ceará; a fábrica de Pernambuco (Jeep) é de 2015, no governo Dilma.",
+    "original_theme": "Nordeste",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Autoo – Ford fecha fábricas em Camaçari e Taubaté (jan/2021)",
+        "url": "https://www.autoo.com.br/ford-nao-produzira-mais-carros-no-brasil-e-fecha-fabrica-em-camacari-ba/"
+      },
+      {
+        "titulo": "Autodata – Duas montadoras chinesas ocuparão complexo no Ceará (25/04/2025)",
+        "url": "https://www.autodata.com.br/noticias/2025/04/25/duas-montadoras-chinesas-ocuparao-complexo-produtivo-no-ceara/87281/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "causalidade"
+  },
+  "B017": {
+    "original_id": 19,
+    "original_publication": "“Pedir outra vez para o Google ver quem é que gastava mais no cartão corporativo […]. Eles gastaram quase 30% a mais do que nós.”",
+    "original_speaker": "Lula",
+    "original_context": "O resultado depende do recorte. Considerando toda a Presidência, o governo Bolsonaro gastou R$ 82,4 milhões em quatro anos, e o governo Lula cerca de R$ 45,2 milhões de 2023 a 2025, o que dá média anual maior para Bolsonaro. Mas levantamento com dados do TCU apontou R$ 55,5 milhões de Lula até abril de 2025, acima dos R$ 32,6 milhões corrigidos de Bolsonaro em um recorte do CPGF da Presidência. Não há base única que confirme os “quase 30%”.",
+    "original_theme": "Economia, salário mínimo e escala 6×1",
+    "document_roles": {
+      "D1": "V",
+      "D2": "nucleo",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Aos Fatos – Posts enganam ao comparar gastos de cartão corporativo de Lula e Bolsonaro (24/02/2026)",
+        "url": "https://www.aosfatos.org/noticias/posts-enganam-ao-comparar-gastos-de-cartao-corporativo-de-lula-e-bolsonaro/"
+      },
+      {
+        "titulo": "Portal de Prefeitura/TCU – Gastos de Lula com cartão corporativo já superam Bolsonaro (22/08/2025)",
+        "url": "https://portaldeprefeitura.com.br/bastidores-da-politica/gastos-de-lula-com-cartao-corporativo-ja-superam-bolsonaro/601815/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "universo_de_comparacao"
+  },
+  "B018": {
+    "original_id": 81,
+    "original_publication": "“O Lula votou contra a Constituição de 88 que criou o SUS. […] você, que era deputado constituinte.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A bancada do PT, liderada por Lula, votou contra o texto final da Constituinte em protesto, mas assinou a Constituição promulgada em 1988, segundo a própria Fundação Perseu Abramo, ligada ao partido.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "nucleo",
+      "D3": "A",
+      "D4": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Fundação Perseu Abramo – O PT na Constituinte de 1988",
+        "url": "https://fpabramo.org.br/pt43anos/pt-na-constituinte-1988/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "votacao_constitucional"
+  },
+  "B019": {
+    "original_id": 73,
+    "original_publication": "“No seu governo, recorde de mulheres assassinadas.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "O Anuário Brasileiro de Segurança Pública registrou recorde de 1.571 feminicídios em 2025, o quarto recorde seguido. Mesmo veredito dado no JN e na Band.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "A",
+      "D2": "X",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "O Povo/DW – Letalidade policial e feminicídios batem recorde (24/07/2026)",
+        "url": "https://www.opovo.com.br/noticias/mundo/2026/07/24/amp/letalidade-policial-e-feminicidios-batem-recorde-no-brasil.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "recorde_incompleto"
+  },
+  "B020": {
+    "original_id": 83,
+    "original_publication": "“A tabela SUS […] paga 10 reais para um médico por consulta.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Segundo o Conselho Federal de Medicina, a tabela SUS paga R$ 10 pela consulta médica, valor sem correção há anos.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "I",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Legismap/CFM – Honorário médico no SUS tem defasagem de até 1.284%",
+        "url": "https://legismap.com.br/conteudos/artigos-e-noticias/honorario-medico-no-sus-apresenta-deficit-de-ate-1-284"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "remuneracao"
+  },
+  "B021": {
+    "original_id": 61,
+    "original_publication": "“Ele me chamou de nove dedos.”",
+    "original_speaker": "Lula",
+    "original_context": "No bloco 2 deste debate, Flávio disse que Lula “dá com uma mão e tira com nove dedos”. Flávio pediu desculpas na tréplica. Fontes: transcrição do debate (bloco 2).",
+    "original_theme": "Ataques a Flávio Bolsonaro",
+    "document_roles": {
+      "D1": "I",
+      "D2": "nucleo",
+      "D3": "V"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "atribuicao"
+  },
+  "B022": {
+    "original_id": 44,
+    "original_publication": "“Eu, quando fiz a primeira campanha da minha vida, em 89, […] eu fiz 91 mil quilômetros de ônibus, de barco, de trem, para conhecer o Brasil.”",
+    "original_speaker": "Lula",
+    "original_context": "As viagens de ônibus e barco pelo país ficaram conhecidas como Caravanas da Cidadania e começaram em 1993, não em 1989. A Fundação Perseu Abramo, ligada ao PT, registra cerca de 30 mil quilômetros percorridos.",
+    "original_theme": "Trajetória, meio ambiente e universidade",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Fundação Perseu Abramo – As Caravanas da Cidadania",
+        "url": "https://fpabramo.org.br/pt43anos/viagem-ao-coracao-do-brasil-as-caravanas-da-cidadania/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "cronologia"
+  },
+  "B023": {
+    "original_id": 69,
+    "original_publication": "“Você é contra classificar o Comando Vermelho, PCC e milícias como organizações terroristas.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "O governo Lula se opôs publicamente à classificação de PCC e CV como organizações terroristas pelos EUA e reiterou que rejeita essa classificação.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "I",
+      "D2": "V",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Gazeta do Povo – Lula reitera que rejeita classificar facções como terroristas",
+        "url": "https://www.gazetadopovo.com.br/republica/lula-reitera-rejeita-classificar-faccoes-terroristas-documento-eua/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "posicionamento"
+  },
+  "B024": {
+    "original_id": 93,
+    "original_publication": "“Estima-se que seja de 28%. […] Vai ser o maior IVA do mundo.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A Fazenda estimou a alíquota de referência em 27,97% após as mudanças feitas pela Câmara, acima da maior alíquota cobrada hoje no mundo (Hungria, 27%). A alíquota definitiva será calibrada durante a transição.",
+    "original_theme": "Impostos, Bolsa Família e custo de vida",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Poder360 – Fazenda calcula IVA em quase 28%, o maior do mundo (23/08/2024)",
+        "url": "https://www.poder360.com.br/poder-economia/fazenda-calcula-aliquota-do-iva-em-quase-28-a-maior-do-mundo/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "previsao_e_fato"
+  },
+  "B025": {
+    "original_id": 78,
+    "original_publication": "“Você zerou o orçamento federal para ensino integral e tentou maquiar numa outra situação.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "O orçamento não foi zerado: em 2025, o governo remanejou R$ 685,9 milhões dos cerca de R$ 1,5 bilhão do programa Escola em Tempo Integral para o Pé-de-Meia, e a execução até julho foi de apenas 0,02% da dotação. O MEC afirmou que o programa seria custeado com recursos do Fundeb.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "nucleo",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Portal de Prefeitura – Governo remaneja recursos da escola integral para o Pé-de-Meia (09/07/2025)",
+        "url": "https://portaldeprefeitura.com.br/bastidores-da-politica/governo-lula-recursos-escola-integral-pagar-pe-de-meia/598700/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "retificacao_orcamentaria"
+  },
+  "B026": {
+    "original_id": 22,
+    "original_publication": "“[…] que vai aumentar 26 milhões de aposentados com o salário mínimo.”",
+    "original_speaker": "Lula",
+    "original_context": "Em dezembro de 2024, 28,5 milhões de benefícios do INSS (cerca de 70% do total) tinham valor de até um salário mínimo. O número citado está abaixo do real.",
+    "original_theme": "Economia, salário mínimo e escala 6×1",
+    "document_roles": {
+      "D1": "X",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Meu Tudo/INSS – 28,5 milhões de benefícios de até 1 salário mínimo (dez/2024)",
+        "url": "https://meutudo.com.br/blog/noticias/2025/01/08/maioria-dos-beneficiarios-do-inss-recebem-ate-um-salario-minimo/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "beneficios_pessoas"
+  },
+  "B027": {
+    "original_id": 92,
+    "original_publication": "“Você implementou a carga tributária mais alta desse país na história.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Segundo o Tesouro Nacional, a carga tributária bruta chegou a 32,4% do PIB em 2025 (dado preliminar), o maior patamar da série iniciada em 2010. Em 2024, havia sido de 32,22%.",
+    "original_theme": "Impostos, Bolsa Família e custo de vida",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Contábeis/Tesouro – Carga tributária recorde de 32,4% do PIB em 2025",
+        "url": "https://www.contabeis.com.br/noticias/76330/carga-tributaria-do-brasil-atinge-recorde-de-32-4-do-pib-em-2025/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "retificacao_percentual"
+  },
+  "B028": {
+    "original_id": 51,
+    "original_publication": "“Nunca se exportou tanto nesse país.”",
+    "original_speaker": "Lula",
+    "original_context": "As exportações de 2025 somaram US$ 348,7 bilhões, recorde histórico. Em 2026, até setembro, cresceram 11,5% sobre o mesmo período de 2025.",
+    "original_theme": "Agro, exportações e fome",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "I",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Movimento Econômico/MDIC – Exportações recorde em 2025",
+        "url": "https://movimentoeconomico.com.br/economia/comercio-exterior/2026/01/06/exportacoes-recorde-nao-impedem-queda-do-superavit-brasileiro-em-2025/"
+      },
+      {
+        "titulo": "Agrolink/MDIC – Superávit de US$ 61,77 bi até setembro de 2026",
+        "url": "https://www.agrolink.com.br/fertilizantes/noticia/brasil-acumula-superavit-de-us--61-77-bilhoes-em-setembro_519381.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "recorde_delimitado"
+  },
+  "B029": {
+    "original_id": 87,
+    "original_publication": "“Fomos nós que demos o maior reajuste da história para os professores, 33%.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Em janeiro de 2022, o piso do magistério foi reajustado em 33,24%, o maior desde a criação do piso. O índice decorre da fórmula prevista em lei, atrelada ao Fundeb.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "nucleo",
+      "D3": "V"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Poder360 – Bolsonaro anuncia reajuste de 33% para piso de professores (jan/2022)",
+        "url": "https://www.poder360.com.br/governo/bolsonaro-anuncia-reajuste-de-33-para-piso-de-professores/"
+      },
+      {
+        "titulo": "CNN Brasil – Fala de Bolsonaro sobre piso dos professores precisa de contexto",
+        "url": "https://www.cnnbrasil.com.br/politica/fatos-primeiro-fala-de-bolsonaro-sobre-piso-salarial-dos-professores-precisa-de-contexto/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "reajuste_salarial"
+  },
+  "B030": {
+    "original_id": 70,
+    "original_publication": "“Eu tenho a confiança de que não foi esse policial. Ele sequer foi julgado ainda.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "O policial é acusado pela morte da menina, mas ainda não foi julgado. Flávio, como advogado, recorreu ao STJ contra o envio do caso ao júri popular, recurso que foi negado.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Piauí Hoje – Flávio Bolsonaro defendeu PM acusado de assassinar criança de 5 anos",
+        "url": "https://piauihoje.com/noticias/politica/flavio-bolsonaro-defendeu-pm-acusado-de-assassinar-crianca-de-5-anos-no-rio-de-janeiro-466494.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "estado_processual"
+  },
+  "B031": {
+    "original_id": 17,
+    "original_publication": "“Vocês perceberam que a economia não crescia acima de 3% desde que eu deixei a presidência em 2010.”",
+    "original_speaker": "Lula",
+    "original_context": "O PIB cresceu cerca de 4% em 2011, no governo Dilma, e 4,8% em 2021, no governo Bolsonaro, segundo o IBGE.",
+    "original_theme": "Economia, salário mínimo e escala 6×1",
+    "document_roles": {
+      "D1": "V",
+      "D2": "nucleo",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Folha Vitória – PIB do 1º ano de mandato será o maior da era Dilma",
+        "url": "https://www.folhavitoria.com.br/economia/pib-do-1o-ano-de-mandato-sera-o-maior-da-era-dilma/"
+      },
+      {
+        "titulo": "BP Money/IBGE – PIB de 2021 revisado: país cresceu 4,8%",
+        "url": "https://bpmoney.com.br/economia/pib-2021-reduzido-pais-cresceu-4-8"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "quantificador"
+  },
+  "B032": {
+    "original_id": 18,
+    "original_publication": "“Se não fosse os governos do PT […] sabe quanto seria o salário mínimo por conta do seu pai e do Temer que não aumentaram? Seria 900 reais.”",
+    "original_speaker": "Lula",
+    "original_context": "A ordem de grandeza está correta: corrigido apenas pelo INPC desde abril de 2003, o mínimo estaria em torno de R$ 820 (cálculo do Ranking). Mas houve ganho real em 2019, no governo Bolsonaro, pela regra de valorização herdada. Mesmo veredito dado na Band para “não fizeram nenhum ano”.",
+    "original_theme": "Economia, salário mínimo e escala 6×1",
+    "document_roles": {
+      "D1": "A",
+      "D2": "X",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Dieese – Nota técnica 283: salário mínimo (2025)",
+        "url": "https://www.dieese.org.br/notatecnica/2025/notaTec283salarioMinimo.pdf"
+      },
+      {
+        "titulo": "Jovem Pan – Decreto fixa salário mínimo em R$ 1.621 (2026)",
+        "url": "https://jovempan.com.br/noticias/economia/lula-publica-decreto-que-aumenta-salario-minimo-para-r-1-621-em-2026.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "contrafactual"
+  },
+  "B033": {
+    "original_id": 50,
+    "original_publication": "“Eu duvido que em algum momento do governo do pai dele houve investimento no agronegócio como houve no meu governo. […] na agricultura familiar.”",
+    "original_speaker": "Lula",
+    "original_context": "O Plano Safra 2026/27 tem R$ 525,1 bilhões para a agricultura empresarial e R$ 97,3 bilhões para a familiar, os maiores valores nominais da série.",
+    "original_theme": "Agro, exportações e fome",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Agrolink – Plano Safra 2026/27: R$ 525,1 bi e taxas",
+        "url": "https://www.agrolink.com.br/noticias/plano-safra-reduz-juros-e-libera-r--525-1-bilhoes-para-o-agro_516179.html"
+      },
+      {
+        "titulo": "Poder360 – Plano Safra da Agricultura Familiar de R$ 97,3 bi (30/06/2026)",
+        "url": "https://www.poder360.com.br/poder-agro/lula-lanca-plano-safra-com-r-973-bi-para-agricultura-familiar/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "recorde_indefinido"
+  },
+  "B034": {
+    "original_id": 52,
+    "original_publication": "“Abrimos 700 novos mercados neste país.”",
+    "original_speaker": "Lula",
+    "original_context": "O ministro da Agricultura informou 660 novos mercados abertos até 30/07/2026, com meta de 700. O arredondamento é razoável.",
+    "original_theme": "Agro, exportações e fome",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Times Brasil – Brasil se aproxima de 700 novos mercados (30/07/2026)",
+        "url": "https://timesbrasil.com.br/empresas-e-negocios/agro/brasil-se-aproxima-de-700-novos-mercados-e-aposta-no-agro-para-ampliar-exportacoes/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "periodo_ausente"
+  },
+  "B035": {
+    "original_id": 68,
+    "original_publication": "“Você já se colocou a favor de manter as saidinhas […] como aconteceu com o sargento […] Dias, lá em Minas Gerais […] assassinado por alguém que […] não voltou para a cadeia depois da saidinha.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "O sargento Roger Dias, da PM de Minas, foi morto em janeiro de 2024 por um preso que não voltou da saída temporária. Lula vetou o trecho da lei que acabava com a saída para visita à família, e o Congresso derrubou o veto em maio de 2024. Mesmo veredito dado na Band.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "X",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Gazeta do Povo – Preso beneficiado por saidinha confessa e é indiciado por morte de PM (2024)",
+        "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/preso-beneficiado-saidinha-confessa-indiciado-morte-pm/"
+      },
+      {
+        "titulo": "Portal de Prefeitura – Pacheco quer mudar lei após morte de PM por suspeito em saidinha",
+        "url": "https://portaldeprefeitura.com.br/bastidores-da-politica/pacheco-quer-mudar-lei-apos-morte-de-pm-por-suspeito-em-saidinha-de-na/518068/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "identidade_e_evento"
+  },
+  "B036": {
+    "original_id": 10,
+    "original_publication": "“A transposição do rio São Francisco, que é hoje a maior obra hídrica em funcionamento no mundo.”",
+    "original_speaker": "Lula",
+    "original_context": "O Projeto de Transferência de Água Sul-Norte da China, em operação desde 2014, tem rotas de mais de 1.400 km cada e cerca de 2.700 km somados, várias vezes a extensão da transposição brasileira.",
+    "original_theme": "Nordeste",
+    "document_roles": {
+      "D1": "A",
+      "D2": "I",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Xataka – China realiza o maior projeto de engenharia hidráulica da história",
+        "url": "https://www.xataka.com.br/engenharia/a-megaobra-a-china-esta-realizando-maior-projeto-engenharia-hidraulica-da-historia-bem-diante-dos-nossos-olhos"
+      },
+      {
+        "titulo": "O Cafezinho – Projeto Sul-Norte de Água da China (abr/2026)",
+        "url": "https://www.ocafezinho.com/2026/04/12/china-supera-marca-de-767-bilhoes-de-metros-cubicos-transferidos-no-projeto-sul-norte-de-agua/amp/?p=233814"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "juizo_de_valor"
+  },
+  "B037": {
+    "original_id": 99,
+    "original_publication": "“Uma taxa de juro oficial no Brasil hoje está em torno de 14%.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "O Copom reduziu a Selic para 13,75% ao ano em setembro de 2026.",
+    "original_theme": "Dívida e juros",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "V",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Atlas Público/BC – Copom reduz Selic para 13,75% (set/2026)",
+        "url": "https://atlaspublico.com.br/bcb/noticias/copom-reduz-selic-para-13-75pct-ao-ano-em-decisao-unanime-87748"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "taxa_nominal"
+  },
+  "B038": {
+    "original_id": 27,
+    "original_publication": "“Ele está copiando uma coisa que eu já mandei para o Senado […] vamos comprar a dívida […] fazer um leilão nos bancos […] 90%, 92%, até 95% de deságio. Isso nós já fizemos.”",
+    "original_speaker": "Lula",
+    "original_context": "O Desenrola 3.0 foi criado por medida provisória (MPV 1393/2026), que tramita a partir da Câmara.",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "I",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Portal de Prefeitura – Governo lança Desenrola 3.0 e cronograma (26/09/2026)",
+        "url": "https://portaldeprefeitura.com.br/bastidores-da-politica/governo-federal-lanca-desenrola-30-com-previsao-de-renegociar-dividas/632927/"
+      },
+      {
+        "titulo": "Câmara dos Deputados – MPV 1393/2026",
+        "url": "https://www.camara.leg.br/enquetes/2647154"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "tramitacao"
+  },
+  "B039": {
+    "original_id": 85,
+    "original_publication": "“O governador Tarcísio […] criou a tabela SUS paulista. Com isso ele conseguiu reduzir e muito as filas.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A Tabela SUS Paulista, em vigor desde 2024, complementa os valores pagos a hospitais filantrópicos (cerca de R$ 6 bilhões em 2025). O estado registrou recorde de 1,3 milhão de cirurgias eletivas em 2025, e hospitais relatam redução de filas.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Alesp – Tabela SUS Paulista reduz filas em Santas Casas",
+        "url": "https://www.al.sp.gov.br/noticia/?id=500305"
+      },
+      {
+        "titulo": "Jovem Pan – SP realiza 1,3 milhão de cirurgias eletivas em 2025, recorde no SUS",
+        "url": "https://jovempan.com.br/saude/sao-paulo-realiza-13-milhao-de-cirurgias-eletivas-em-2025-recorde-no-sus/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "producao_hospitalar"
+  },
+  "B040": {
+    "original_id": 25,
+    "original_publication": "“Nós, desde o primeiro mês de mandato, nós criamos um primeiro [Desenrola] para resolver o problema da dívida.”",
+    "original_speaker": "Lula",
+    "original_context": "O Desenrola Brasil foi criado por medida provisória em junho de 2023 e começou a operar em julho, cerca de seis meses após a posse.",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "V",
+      "D2": "X",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Itatiaia/Fazenda – Desenrola Brasil beneficiou 15 milhões de pessoas (mai/2024)",
+        "url": "https://www.itatiaia.com.br/economia/desenrola-brasil-beneficiou-15-milhoes-de-pessoas-informa-fazenda/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "cronologia"
+  },
+  "B041": {
+    "original_id": 82,
+    "original_publication": "“A espera para uma cirurgia de câncer de tireoide ultrapassou os 700 dias.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Auditoria do TCU apontou espera média de 719 dias para cirurgia de câncer de tireoide no SUS em 2025, contra 75 dias em 2024.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "I",
+      "D2": "nucleo",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Jornal de Brasília/TCU – Aumenta espera por cirurgia de câncer no SUS (2025)",
+        "url": "https://jornaldebrasilia.com.br/noticias/saude/aumenta-espera-por-cirurgia-de-cancer-no-sus-aponta-tcu/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "duracao"
+  },
+  "B042": {
+    "original_id": 46,
+    "original_publication": "“O ministro do meio ambiente que dizia que era abrir a porteira, passar, e por cima de tudo.”",
+    "original_speaker": "Lula",
+    "original_context": "Na reunião ministerial de 22/04/2020, o então ministro Ricardo Salles sugeriu aproveitar a pandemia para “ir passando a boiada” e mudar regras ambientais.",
+    "original_theme": "Trajetória, meio ambiente e universidade",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "I",
+      "D3": "V"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Poder360 – Salles sugere “ir passando a boiada” (22/05/2020)",
+        "url": "https://www.poder360.com.br/governo/salles-sugere-ir-passando-a-boiada-para-mudar-regras-durante-pandemia/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "atribuicao"
+  },
+  "B043": {
+    "original_id": 102,
+    "original_publication": "“Nós fizemos o Banco Central independente […]. Esse é um legado do presidente Jair Bolsonaro.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A autonomia do Banco Central foi aprovada pelo Congresso e sancionada por Bolsonaro em fevereiro de 2021 (Lei Complementar 179).",
+    "original_theme": "Dívida e juros",
+    "document_roles": {
+      "D1": "I",
+      "D2": "nucleo",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Congresso em Foco – Bolsonaro sanciona autonomia do Banco Central (24/02/2021)",
+        "url": "https://congressoemfoco.com.br/economia/bolsonaro-sanciona-autonomia-do-banco-central-com-vetos-veja-integra-da-lei"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "autoria_legal"
+  },
+  "B044": {
+    "original_id": 2,
+    "original_publication": "“Em nenhum momento da história do país se investiu tanto em obras de infraestrutura como nós investimos nesses últimos anos.”",
+    "original_speaker": "Lula",
+    "original_context": "O investimento total em infraestrutura de 2025 (R$ 280 bilhões) é recorde na série EY/Abdib, iniciada em 2010, mas 84% veio do setor privado (R$ 234,9 bilhões). O investimento público (R$ 45,1 bilhões) caiu 11,05% no ano.",
+    "original_theme": "Obras e infraestrutura",
+    "document_roles": {
+      "D1": "X",
+      "D2": "nucleo",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "EY/Abdib – Investimentos em infraestrutura 2025 (fev/2026)",
+        "url": "https://www.ey.com/pt_br/newsroom/2026/02/investimentos-infraestrutura-devem-bater-recorde-2025"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "autoria_financeira"
+  },
+  "B045": {
+    "original_id": 37,
+    "original_publication": "“Todo mundo sabe que nós encontramos 5.600 creches paralisadas, escolas, escolas de tempo integral.”",
+    "original_speaker": "Lula",
+    "original_context": "O FNDE registrou 5.642 obras da educação básica inacabadas ou paralisadas em janeiro de 2023, entre creches, escolas e quadras.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "A",
+      "D2": "I",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Câmara/FNDE – Balanço da retomada de obras inacabadas e paralisadas (04/12/2024)",
+        "url": "https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/cffc/noticias/presidente-do-fnde-apresenta-balanco-na-cffc-sobre-a-retomada-de-obras-inacabadas-e-paralisadas"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "contagem"
+  },
+  "B046": {
+    "original_id": 56,
+    "original_publication": "“Ele entrou no [SPU] há mais de um ano, ficou esperando e o outro cidadão, que era amigo do meu adversário […] e que tinha indicado o diretor do [SPU], que era um coronel, em apenas uma semana conseguiu o título de propriedade.”",
+    "original_speaker": "Lula",
+    "original_context": "O pedido da empresa ligada a Richarlison, de setembro de 2021, não foi concluído; o da empresa de Willer Tomaz, amigo de Flávio, foi aprovado em julho de 2022, com procedimento especial aberto e concluído no mesmo dia. Mas não há registro de que Flávio tenha indicado o dirigente da SPU, e os R$ 10 milhões são valor informado pelo próprio jogador. A Justiça decidiu a favor da empresa de Tomaz.",
+    "original_theme": "Ataques a Flávio Bolsonaro",
+    "document_roles": {
+      "D1": "X",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Portal de Prefeitura – Governo Bolsonaro acelerou transferência de direitos sobre mansão",
+        "url": "https://portaldeprefeitura.com.br/esportes/governo-bolsonaro-acelerou-transferencia-de-direitos-sobre-mansao/629800/"
+      },
+      {
+        "titulo": "Tribuna do Sertão – Richarlison acusa Flávio Bolsonaro de tomar ilha em Angra e pede investigação da PF (17/10/2026)",
+        "url": "https://www.tribunadosertao.com.br/esportes/2026/10/17/999588-richarlison-acusa-flavio-bolsonaro-de-tomar-ilha-em-angra-e-pede-investigacao-da-pf"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "atribuicao"
+  },
+  "B047": {
+    "original_id": 42,
+    "original_publication": "“O pai dele apareceu na televisão rindo e imitando uma pessoa morrendo asfixiada porque não tinha oxigênio.”",
+    "original_speaker": "Lula",
+    "original_context": "Bolsonaro imitou uma pessoa com falta de ar em lives de março e maio de 2021, ao criticar o protocolo de Mandetta. A imitação não se referia à crise de oxigênio de Manaus (janeiro de 2021), como sugere a fala.",
+    "original_theme": "Argentina e pandemia",
+    "document_roles": {
+      "D1": "A",
+      "D2": "V",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Poder360 – Os 2 vídeos de Bolsonaro imitando falta de ar",
+        "url": "https://www.poder360.com.br/eleicoes/assista-aos-2-videos-com-bolsonaro-imitando-ter-falta-de-ar/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "registro_audiovisual"
+  },
+  "B048": {
+    "original_id": 40,
+    "original_publication": "“Na Argentina a pobreza chegou a 40%, o povo está comendo carne de burro.”",
+    "original_speaker": "Lula",
+    "original_context": "Não há registro de consumo de carne de burro como efeito da pobreza. O caso se refere a uma iniciativa produtiva localizada na Patagônia, que o próprio produtor diz não ter relação com a crise; o governo argentino tratou o episódio como caso isolado.",
+    "original_theme": "Argentina e pandemia",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Gazeta do Povo – Carne de burro: projeto regional virou notícia distorcida",
+        "url": "https://www.gazetadopovo.com.br/mundo/carne-de-burro-na-argentina-como-o-projeto-regional-virou-noticia-distorcida-no-brasil/"
+      },
+      {
+        "titulo": "BAE Negocios – Governo argentino diz que caso foi isolado",
+        "url": "https://www.baenegocios.com/politica/carne-de-burro-el-gobierno-asegura-que-fue-un-caso-aislado/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "causalidade"
+  },
+  "B049": {
+    "original_id": 14,
+    "original_publication": "“Nós fizemos 40 novos institutos federais e novas universidades.”",
+    "original_speaker": "Lula",
+    "original_context": "O governo anunciou em 2024 100 novos campi de institutos federais, 38 deles no Nordeste, com conclusão prevista para o fim de 2026. Trata-se de anúncio e obras em andamento, não de unidades entregues.",
+    "original_theme": "Nordeste",
+    "document_roles": {
+      "D1": "A",
+      "D2": "I",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Correio da Manhã – Nordeste terá maior parte dos novos institutos federais (mar/2024)",
+        "url": "https://www.correiodamanha.com.br/nacional/nordeste/2024/03/120617-nordeste-tera-maior-parte-dos-institutos-federais.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "anuncio_entrega"
+  },
+  "B050": {
+    "original_id": 71,
+    "original_publication": "“A audiência de custódia […] foi o CNJ durante o governo de esquerda e criou inclusive quando tinha na presidência lá […] o senhor Ricardo Lewandowski.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A audiência de custódia foi regulamentada pela Resolução 213/2015 do CNJ, aprovada quando Ricardo Lewandowski presidia o STF e o CNJ, durante o governo Dilma. Lewandowski depois foi ministro da Justiça de Lula.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "X",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "GEN Jurídico – Audiência de custódia e a Resolução 213/2015 do CNJ",
+        "url": "https://blog.grupogen.com.br/juridico/2016/02/01/audiencia-de-custodia-e-a-resolucao-2132015-do-cnj/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "autoria_institucional"
+  },
+  "B051": {
+    "original_id": 100,
+    "original_publication": "“Lá em outubro de 2022 […] a previsão de taxa de juros […] era que hoje nós tivéssemos uma taxa em torno de 7%.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "O Focus de setembro de 2022 projetava Selic de 7,50% no fim de 2025. Mesmo veredito dado no JN.",
+    "original_theme": "Dívida e juros",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Mais Retorno – Boletim Focus (set/2022)",
+        "url": "https://maisretorno.com/portal/ipca-para-2022-cede-de-670-para-661-projeta-boletim-focus"
+      },
+      {
+        "titulo": "Atlas Público/BC – Copom reduz Selic para 13,75% (set/2026)",
+        "url": "https://atlaspublico.com.br/bcb/noticias/copom-reduz-selic-para-13-75pct-ao-ano-em-decisao-unanime-87748"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "horizonte_de_previsao"
+  },
+  "B052": {
+    "original_id": 15,
+    "original_publication": "“Levamos o Instituto Tecnológico Aeronáutico para o Ceará […] porque é o estado que mais aprova jovens para fazer curso no ITA.”",
+    "original_speaker": "Lula",
+    "original_context": "As obras do campus do ITA em Fortaleza foram concluídas em 2026, com aulas previstas para 2027. O Ceará é o estado que mais aprova estudantes no vestibular do ITA.",
+    "original_theme": "Nordeste",
+    "document_roles": {
+      "D1": "X",
+      "D2": "nucleo",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "O Povo – A volta do ITA para o Ceará após 80 anos (31/05/2026)",
+        "url": "https://mais.opovo.com.br/jornal/reportagem/2026/05/31/a-volta-do-ita-para-o-ceara-apos-80-anos.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "composto"
+  },
+  "B053": {
+    "original_id": 4,
+    "original_publication": "“Nós estamos fazendo uma rodovia muito importante, que ninguém teve coragem de fazer, que liga Porto Velho a Manaus, que é a BR-319.”",
+    "original_speaker": "Lula",
+    "original_context": "A BR-319 foi construída e pavimentada nos anos 1970 e abandonada nos anos 1980. A Licença Prévia do trecho do meio foi emitida pelo Ibama em 2022. O governo lançou editais de pavimentação, mas a Justiça Federal no Amazonas suspendeu o edital em abril de 2026.",
+    "original_theme": "Obras e infraestrutura",
+    "document_roles": {
+      "D1": "A",
+      "D2": "X",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Agência iNFRA – Justiça suspende edital da BR-319 (28/04/2026)",
+        "url": "https://agenciainfra.com/blog/?p=40221"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "cronologia"
+  },
+  "B054": {
+    "original_id": 26,
+    "original_publication": "“Nós já mandamos a medida provisória, vamos fazer um leilão este mês, um leilão que pode chegar a mais de 150 bilhões de reais.”",
+    "original_speaker": "Lula",
+    "original_context": "A MP foi editada, mas o cronograma oficial prevê o chamamento em novembro, propostas em dezembro e contratos em fevereiro de 2027.",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "X",
+      "D2": "V",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Portal de Prefeitura – Governo lança Desenrola 3.0 e cronograma (26/09/2026)",
+        "url": "https://portaldeprefeitura.com.br/bastidores-da-politica/governo-federal-lanca-desenrola-30-com-previsao-de-renegociar-dividas/632927/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "data_relativa"
+  },
+  "B055": {
+    "original_id": 34,
+    "original_publication": "“Eles inventaram uma escola cívico-militar. É isso que eles inventaram e que não fizeram também.”",
+    "original_speaker": "Lula",
+    "original_context": "O programa de escolas cívico-militares do governo Bolsonaro chegou a 215 escolas cadastradas no MEC; o governo Lula decidiu encerrá-lo em julho de 2023.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Diário do Nordeste – Governo Lula decide encerrar programa de escolas cívico-militares (12/07/2023)",
+        "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/governo-lula-decide-encerrar-programa-de-escolas-civico-militares-1.3392001"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "negacao"
+  },
+  "B056": {
+    "original_id": 94,
+    "original_publication": "“O imposto de valor agregado […] que ele vai começar a cobrar a partir do ano que vem.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A CBS passa a ser cobrada em 2027; em 2026 houve apenas a fase de teste. A transição completa vai até 2033.",
+    "original_theme": "Impostos, Bolsa Família e custo de vida",
+    "document_roles": {
+      "D1": "I",
+      "D2": "nucleo",
+      "D3": "V"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Poder360 – Fazenda calcula IVA em quase 28%, o maior do mundo (23/08/2024)",
+        "url": "https://www.poder360.com.br/poder-economia/fazenda-calcula-aliquota-do-iva-em-quase-28-a-maior-do-mundo/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "vigencia"
+  },
+  "B057": {
+    "original_id": 49,
+    "original_publication": "“Eu tinha acabado com a fome nesse país em 2012. Eu voltei em 2023 com 33 mil [milhões] pessoas passando fome.”",
+    "original_speaker": "Lula",
+    "original_context": "O Brasil saiu do Mapa da Fome da FAO em 2014, no governo Dilma, não em 2012. Os 33,1 milhões são estimativa da Rede Penssan (insegurança alimentar grave); pelo critério da FAO eram cerca de 15 milhões. Mesmo veredito dado na checagem do JN. A transcrição registra “33 mil”, provável erro de fala ou de transcrição.",
+    "original_theme": "Agro, exportações e fome",
+    "document_roles": {
+      "D1": "V",
+      "D2": "nucleo",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Diário do Nordeste – Brasil sai do Mapa da Fome, diz ONU",
+        "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/brasil-sai-do-mapa-da-fome-diz-onu-1.3674647"
+      },
+      {
+        "titulo": "O Povo – 33,1 milhões de pessoas passam fome, aponta pesquisa (jun/2022)",
+        "url": "https://mais.opovo.com.br/jornal/reportagem/2022/06/10251083-331-milhoes-de-pessoas-passam-fome-aponta-pesquisa.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "conceitos_distintos"
+  },
+  "B058": {
+    "original_id": 58,
+    "original_publication": "“Defendendo miliciano, oferecendo condecoração para miliciano, dando emprego para a mãe […].”",
+    "original_speaker": "Lula",
+    "original_context": "Em 2005, como deputado estadual, Flávio concedeu a Medalha Tiradentes a Adriano da Nóbrega, depois apontado como chefe de milícia. A mãe e a esposa de Adriano trabalharam em gabinetes de Flávio até 2019. A transcrição registra “irmã”; o registro é de mãe e esposa.",
+    "original_theme": "Ataques a Flávio Bolsonaro",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Brasil de Fato – Miliciano homenageado por Flávio Bolsonaro pode perder Medalha Tiradentes (01/02/2020)",
+        "url": "https://www.brasildefato.com.br/2020/02/01/miliciano-homenageado-por-flavio-bolsonaro-pode-perder-medalha-tiradentes/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "parentesco"
+  },
+  "B059": {
+    "original_id": 45,
+    "original_publication": "“O Brasil só construiu a primeira universidade 420 anos depois da descoberta.”",
+    "original_speaker": "Lula",
+    "original_context": "A Universidade do Rio de Janeiro, atual UFRJ, criada em 1920, é considerada a primeira universidade do país, 420 anos após 1500.",
+    "original_theme": "Trajetória, meio ambiente e universidade",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Super Rádio Tupi – UFRJ, primeira universidade do Brasil, completa 100 anos",
+        "url": "https://www.tupi.fm/?p=429759"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "intervalo_temporal"
+  },
+  "B060": {
+    "original_id": 43,
+    "original_publication": "“Se tem alguém que perdeu o dedo com 17 anos fui eu, trabalhando na noite.”",
+    "original_speaker": "Lula",
+    "original_context": "Lula perdeu o dedo mínimo da mão esquerda em acidente na Metalúrgica Independência quando tinha 18 anos, em 1963, segundo biografias; algumas fontes citam 19 anos, em 1964. O turno de trabalho não foi confirmado.",
+    "original_theme": "Trajetória, meio ambiente e universidade",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "X",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "InfoMoney – A história de Lula",
+        "url": "https://www.infomoney.com.br/?p=1751719"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "biografia"
+  },
+  "B061": {
+    "original_id": 47,
+    "original_publication": "“Aliás, eles anularam o Fundo da Amazônia. Fomos nós que entramos e que fazemos o fundo funcionar.”",
+    "original_speaker": "Lula",
+    "original_context": "Em 2019, o governo Bolsonaro extinguiu os comitês do Fundo Amazônia, que ficou paralisado por quase três anos com cerca de R$ 3,2 bilhões parados. O STF determinou a reativação em novembro de 2022, e o fundo voltou a operar em 2023, no governo Lula.",
+    "original_theme": "Trajetória, meio ambiente e universidade",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "IHU Unisinos – Após quase 3 anos parado, Fundo Amazônia é reativado (08/11/2022)",
+        "url": "https://ihu.unisinos.br/623681-apos-quase-tres-anos-parado-por-sabotagem-de-salles-fundo-amazonia-e-reativado"
+      },
+      {
+        "titulo": "Agência Brasil – O que é o Fundo Amazônia (abr/2023)",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2023-04/agencia-brasil-explica-o-que-e-o-fundo-amazonia"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "cronologia"
+  },
+  "B062": {
+    "original_id": 11,
+    "original_publication": "“São quase 1.700 quilômetros de canal e 15 mil quilômetros de adutora.”",
+    "original_speaker": "Lula",
+    "original_context": "Os eixos Norte e Leste somam 477 km; com os ramais do Agreste, Apodi e Salgado, o projeto chega a 699 km, menos da metade do valor citado. O MDR não registra 15 mil km de adutoras: a Adutora do Agreste, a principal, tem 145 km.",
+    "original_theme": "Nordeste",
+    "document_roles": {
+      "D1": "I",
+      "D2": "V",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Poder360/MDR – Nota sobre a transposição do São Francisco (fev/2022)",
+        "url": "https://static.poder360.com.br/2022/02/nota-mdr-rio-sao-francisco.pdf"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "extensao"
+  },
+  "B063": {
+    "original_id": 12,
+    "original_publication": "“Levamos supercomputador para Natal, levamos supercomputador quântico para a Paraíba.”",
+    "original_speaker": "Lula",
+    "original_context": "O supercomputador do RN, em Macaíba, foi anunciado em agosto de 2026 e só deve operar no fim de 2027. Os computadores quânticos da Paraíba estão em montagem, com R$ 140 milhões do governo estadual e R$ 60 milhões do federal.",
+    "original_theme": "Nordeste",
+    "document_roles": {
+      "D1": "X",
+      "D2": "V",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Movimento Econômico – Supercomputador de R$ 1 bi no RN (20/08/2026)",
+        "url": "https://movimentoeconomico.com.br/tecnologia/2026/08/20/supercomputador-de-r-1-bi-no-rn-segue-plano-de-soberania-digital-e-ia-no-brasil/"
+      },
+      {
+        "titulo": "Movimento Econômico – Computadores quânticos ficam prontos até outubro na Paraíba (20/07/2026)",
+        "url": "https://movimentoeconomico.com.br/tecnologia/2026/07/20/contagem-regressiva-computadores-quanticos-ficam-prontos-ate-outubro-na-paraiba/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "anuncio_entrega"
+  },
+  "B064": {
+    "original_id": 57,
+    "original_publication": "“Esse uísque foi tomado por você em julho de 2020, quando o cara te ofereceu a vacina Covaxin para você e você foi para um barco em Brasília discutir essa vacina.”",
+    "original_speaker": "Lula",
+    "original_context": "Flávio levou Francisco Maximiano, dono da Precisa, representante da Covaxin, a uma reunião virtual com o presidente do BNDES em 13 de outubro de 2020; Flávio diz que o tema foi financiamento de outra empresa de Maximiano, e a CPI da Covid vinculou a atuação da Precisa ao senador. Não há registro de encontro em barco nem em julho de 2020: o país atingiu 100 mil mortes em agosto, dois meses antes da reunião. A relação de Flávio com o fornecedor da Covaxin é documentada; a data e o local citados não.",
+    "original_theme": "Ataques a Flávio Bolsonaro",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Poder360 – Flávio Bolsonaro teve reunião com dono da Precisa no BNDES em 2020",
+        "url": "https://www.poder360.com.br/governo/flavio-bolsonaro-teve-reuniao-com-dono-da-precisa-no-bndes-em-2020/"
+      },
+      {
+        "titulo": "A Gazeta – CPI aponta fluxograma e vincula atuação da Precisa a Flávio Bolsonaro (23/09/2021)",
+        "url": "https://www.agazeta.com.br/brasil/cpi-aponta-fluxograma-e-vincula-atuacao-da-precisa-a-flavio-bolsonaro-0921"
+      },
+      {
+        "titulo": "Poder360 – “Não tenho nenhuma relação comercial com Maximiano”, diz Flávio",
+        "url": "https://www.poder360.com.br/governo/nao-tenho-nenhuma-relacao-comercial-com-maximiano-diz-flavio-bolsonaro/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "local_e_data"
+  },
+  "B065": {
+    "original_id": 88,
+    "original_publication": "“Mais de um milhão de crianças que não têm aonde deixar o seu filho.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Levantamentos apontam mais de 2 milhões de crianças sem vaga em creche no país.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Monitor Mercantil – Mais de 2 milhões de crianças estão sem vagas em creches",
+        "url": "https://monitormercantil.com.br/mais-de-2-milhoes-de-criancas-no-pais-estao-sem-vagas-em-creches/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "retificacao_contagem"
+  },
+  "B066": {
+    "original_id": 38,
+    "original_publication": "“No governo do pai dele […] quem tomasse vacina ia virar quem? Ia virar jacaré?”",
+    "original_speaker": "Lula",
+    "original_context": "Em dezembro de 2020, Bolsonaro disse sobre a vacina da Pfizer: “Se você virar um jacaré, é problema seu”.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "V",
+      "D2": "I",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "DN – Bolsonaro sobre a vacina da Pfizer: “Se você virar jacaré, é problema seu” (dez/2020)",
+        "url": "https://www.dn.pt/mundo/bolsonaro-sobre-a-vacina-de-pfizer-se-voce-se-transformar-num-jacare-e-problema-e-seu-13155253.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "correferencia"
+  },
+  "B067": {
+    "original_id": 77,
+    "original_publication": "“A nota do Pisa no Brasil é uma das piores da história com o atual governo.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A edição mais recente divulgada, o Pisa 2022, foi aplicada no último ano do governo Bolsonaro, e as notas ficaram praticamente iguais às de 2018 (379 em matemática, 410 em leitura e 403 em ciências). Os resultados da edição 2025 ainda não foram divulgados.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "A",
+      "D2": "X",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "JB/Inep – Pisa: Brasil mantém estabilidade em matemática, leitura e ciências (dez/2023)",
+        "url": "https://www.jb.com.br/brasil/educacao/2023/12/1047677-pisa-brasil-mantem-estabilidade-em-matematica-leitura-e-ciencias.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "periodo_ausente"
+  },
+  "B068": {
+    "original_id": 9,
+    "original_publication": "“Muito próximo de concluir a tão sonhada transposição de São Francisco, que Dom Pedro tentou fazer em 1840 e não conseguiu.”",
+    "original_speaker": "Lula",
+    "original_context": "Os eixos Norte e Leste estão concluídos e os ramais complementares (como o do Apodi) estão em entrega. A ideia remonta ao período de D. Pedro II, nas décadas de 1840–1850.",
+    "original_theme": "Obras e infraestrutura",
+    "document_roles": {
+      "D1": "X",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Agência Gov – Transposição, sonho do século 19 (mai/2025)",
+        "url": "https://agenciagov.ebc.com.br/noticias/202505/lula-transposicao-do-sao-francisco-e-sonho-do-seculo-19-sendo-enfim-realizado"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "escopo_da_obra"
+  },
+  "B069": {
+    "original_id": 79,
+    "original_publication": "“Meu pai foi salvo de uma facada, foi dada por ex-integrantes do Psol, na Santa Casa de Juiz de Fora. Foi o SUS que salvou o presidente Bolsonaro.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Bolsonaro foi socorrido pelo SUS na Santa Casa de Juiz de Fora. O autor do ataque, Adélio Bispo, foi filiado ao PSOL de 2007 a 2014, mas agiu sozinho; não houve “integrantes”, no plural.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "nucleo",
+      "D3": "nucleo",
+      "D4": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Aos Fatos – Autor do ataque a Bolsonaro foi filiado ao PSOL de 2007 a 2014",
+        "url": "https://www.aosfatos.org/noticias/autor-de-ataque-jair-bolsonaro-nao-e-filiado-ao-pt/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "atendimento_hospitalar"
+  },
+  "B070": {
+    "original_id": 41,
+    "original_publication": "“Na Argentina a pobreza chegou a 40%.”",
+    "original_speaker": "Lula",
+    "original_context": "A pobreza atingiu 52,9% no 1º semestre de 2024, primeiro ano de Milei, caiu para 28,2% no 2º semestre de 2025 e voltou a 32,3% no 1º semestre de 2026, segundo o INDEC. Nenhum dos dados corresponde a 40%.",
+    "original_theme": "Argentina e pandemia",
+    "document_roles": {
+      "D1": "X",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Río Negro/INDEC – Pobreza chegou a 52,9% no 1º semestre de 2024",
+        "url": "https://www.rionegro.com.ar/economia/la-pobreza-llego-al-529-en-el-primer-semestre-de-2024-los-primeros-datos-de-la-era-milei-3810364/?amp=1"
+      },
+      {
+        "titulo": "SBT News/INDEC – Pobreza na Argentina sobe a 32,3% no 1º semestre de 2026",
+        "url": "https://sbtnews.sbt.com.br/noticia/economia/pobreza-na-argentina-sobe-a-32-3-no-primeiro-semestre"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "percentual"
+  },
+  "B071": {
+    "original_id": 1,
+    "original_publication": "“Nós estamos fazendo a Ferrovia de Araras, sabe, lá no Rio de Janeiro, que é uma obra de quase 12 bilhões de reais.”",
+    "original_speaker": "Lula",
+    "original_context": "A obra é rodoviária: a nova pista da Serra das Araras, na Via Dutra (BR-116). O investimento é de R$ 1,2 bilhão a R$ 1,5 bilhão e cabe à concessionária CCR RioSP (grupo Motiva), conforme contrato de concessão licitado em 2021. Se o áudio confirmar “1,2 bilhão”, o veredito passa a IMPRECISO: o valor fica correto, mas a obra é rodovia e é paga pela concessionária.",
+    "original_theme": "Obras e infraestrutura",
+    "document_roles": {
+      "D1": "V",
+      "D2": "nucleo",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Motiva/CCR RioSP – Obras da Serra das Araras",
+        "url": "https://rodovias.motiva.com.br/obras-motiva/obras-serra-das-araras1/"
+      },
+      {
+        "titulo": "Tribuna do Sertão – Novo trecho da Serra das Araras (24/06/2026)",
+        "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/06/24/927502-novo-trecho-da-serra-das-araras-sera-liberado-ao-trafego-nesta-quinta-feira"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "natureza_da_obra"
+  },
+  "B072": {
+    "original_id": 91,
+    "original_publication": "“Sabe quando ele lembrou de você? Há 17 dias. […] te deu um reajuste de três reais por dia.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "O piso do Bolsa Família subiu R$ 91 por mês (cerca de R$ 3 por dia), primeira correção desde março de 2023, mesmo veredito dado na Band para o valor. Mas o reajuste foi anunciado 17 dias antes do primeiro turno, em setembro, e não há 17 dias.",
+    "original_theme": "Impostos, Bolsa Família e custo de vida",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "V",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Congresso em Foco – Lula anuncia primeiro reajuste do Bolsa Família desde março de 2023",
+        "url": "https://www.congressoemfoco.com.br/noticia/122353/lula-anuncia-primeiro-reajuste-no-bolsa-familia-desde-marco-de-2023"
+      },
+      {
+        "titulo": "Portal de Prefeitura – Bolsa Família passa de R$ 600 para R$ 691",
+        "url": "https://portaldeprefeitura.com.br/cotidiano/bolsa-familia-recebe-aumento-de-15-e-valor-passa-de-r-600-para-r/632298/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "data_relativa"
+  },
+  "B073": {
+    "original_id": 39,
+    "original_publication": "“Eu até no debate perguntei se você tinha tomado emprestado o motosserra do Milei […] e você disse que quer um modelo igual ao do Milei.”",
+    "original_speaker": "Lula",
+    "original_context": "No debate da Band (18/10), ao ser perguntado se pegaria “a motosserra emprestada do Milei”, Flávio respondeu: “O que eu vou fazer, Lula, é tesourada na corrupção do seu governo”.",
+    "original_theme": "Argentina e pandemia",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Money Times – Flávio Bolsonaro evita dizer se adotará modelo Milei (18/10/2026)",
+        "url": "https://www.moneytimes.com.br/flavio-bolsonaro-evita-dizer-se-adotara-modelo-milei-no-brasil/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "juizo_de_valor"
+  },
+  "B074": {
+    "original_id": 89,
+    "original_publication": "“Foi o Bolsonaro que deu no mínimo 600 reais.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "O valor de R$ 600 foi pago no segundo semestre de 2022, mas era temporário, válido até dezembro daquele ano, e não estava no Orçamento de 2023. Foi mantido pela PEC de Transição. Mesmo veredito dado nas checagens do JN e da Band.",
+    "original_theme": "Impostos, Bolsa Família e custo de vida",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "nucleo",
+      "D3": "nucleo",
+      "D4": "V"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Tribuna do Sertão – Valor mínimo do Bolsa Família estava em R$ 600 desde ago/2022 (17/09/2026)",
+        "url": "https://tribunadosertao.com.br/financas/2026/09/17/980659-antes-do-reajuste-valor-minimo-do-bolsa-familia-estava-em-r-600-desde-agosto-de-2022"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "vigencia_beneficio"
+  },
+  "B075": {
+    "original_id": 28,
+    "original_publication": "“Como nós fizemos ontem, sabe, um perdão de quase 15 bilhões de 4 milhões de pessoas.”",
+    "original_speaker": "Lula",
+    "original_context": "A lei foi sancionada em 21/10/2026 e perdoa R$ 12,6 bilhões em dívidas de cerca de 3,6 milhões de MEIs. O número de beneficiários é um arredondamento aceitável, mas o valor está superestimado em mais de R$ 2 bilhões.",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "V",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Itatiaia – Lula sanciona perdão de dívidas para MEIs e eleva teto a R$ 140 mil (21/10/2026)",
+        "url": "https://www.itatiaia.com.br/politica/lula-sanciona-perdao-de-dividas-para-meis-e-eleva-teto-de-faturamento-a-r-140-mil/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "composto"
+  },
+  "B076": {
+    "original_id": 98,
+    "original_publication": "“O atual governo está deixando uma dívida aí de 11 trilhões de reais.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A dívida bruta do governo geral chegou a R$ 11,1 trilhões (82,9% do PIB) em agosto de 2026. Mesmo veredito dado no JN.",
+    "original_theme": "Dívida e juros",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Poder360/BC – Dívida bruta atinge 82,9% do PIB em agosto (2026)",
+        "url": "https://www.poder360.com.br/poder-economia/divida-bruta-atinge-829-do-pib-em-agosto-diz-banco-central/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "divida_publica"
+  },
+  "B077": {
+    "original_id": 48,
+    "original_publication": "“Nosso superávit comercial foi quase 85 bilhões de reais.”",
+    "original_speaker": "Lula",
+    "original_context": "O valor é próximo do superávit em dólares: o MDIC projeta US$ 84,4 bilhões para 2026 (US$ 61,8 bilhões até setembro). Em reais, o saldo é cerca de cinco vezes maior. Em 2025, o superávit foi de US$ 68,3 bilhões.",
+    "original_theme": "Agro, exportações e fome",
+    "document_roles": {
+      "D1": "V",
+      "D2": "X",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Mercado & Consumo/MDIC – Superávit de setembro e projeção de 2026 (07/10/2026)",
+        "url": "https://mercadoeconsumo.com.br/07/10/2026/economia/balanca-comercial-tem-superavit-de-us-774-bilhoes-em-setembro/"
+      },
+      {
+        "titulo": "Agrolink/MDIC – Superávit de US$ 61,77 bi até setembro de 2026",
+        "url": "https://www.agrolink.com.br/fertilizantes/noticia/brasil-acumula-superavit-de-us--61-77-bilhoes-em-setembro_519381.html"
+      },
+      {
+        "titulo": "Poder360 – Superávit de US$ 68,3 bi em 2025",
+        "url": "https://www.poder360.com.br/poder-economia/balanca-comercial-atinge-superavit-de-us-683-bi-em-2025/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "unidade_monetaria"
+  },
+  "B078": {
+    "original_id": 65,
+    "original_publication": "“Esse atual governo que fala que o ladrão de celular não tem que ser preso porque é só para roubar uma cervejinha.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Em 2017, Lula disse que o jovem rouba celular “para vender, para ganhar um dinheirinho”. A menção à “cervejinha” veio de outro trecho da mesma entrevista, sobre torcidas de futebol, e foi unida à primeira em vídeo editado. Lula não defendeu que ladrões de celular não sejam presos; em 2022, o TSE suspendeu propaganda que associava Lula a ladrões.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "I",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "O Antagonista – Uma cervejinha para Lewandowski (sobre a montagem da fala de 2017)",
+        "url": "https://oantagonista.com.br/analise/uma-cervejinha-para-lewandowski/"
+      },
+      {
+        "titulo": "Poder360 – TSE suspende propaganda de Bolsonaro que associa Lula a ladrões (2022)",
+        "url": "https://www.poder360.com.br/eleicoes/tse-suspende-propaganda-de-bolsonaro-que-associa-lula-a-ladroes/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "edicao_de_fala"
+  },
+  "B079": {
+    "original_id": 96,
+    "original_publication": "“São mais de 80 milhões de pessoas como você que estão pagando contas além da data de vencimento.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A Serasa registrou 81,7 milhões de inadimplentes em fevereiro de 2026, o maior nível da série.",
+    "original_theme": "Impostos, Bolsa Família e custo de vida",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Times Brasil/Serasa – 81,7 milhões de inadimplentes, maior nível da série (fev/2026)",
+        "url": "https://timesbrasil.com.br/brasil/economia-brasileira/brasil-atinge-817-milhoes-de-inadimplentes-em-fevereiro-de-2026-maior-nivel-da-serie-diz-serasa/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "retificacao_contagem"
+  },
+  "B080": {
+    "original_id": 74,
+    "original_publication": "“A quantidade de mulheres espancadas só aumenta.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Segundo o Fórum Brasileiro de Segurança Pública, enquanto a violência em espaços públicos recua, a violência dentro dos lares segue crescendo; 62% dos feminicídios de 2025 ocorreram na casa da vítima.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "CNN Brasil/FBSP – Violência dentro das casas segue crescendo",
+        "url": "https://www.cnnbrasil.com.br/nacional/casos-de-violencia-dentro-das-casas-segue-crescendo-diz-especialista/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "tendencia_incompleta"
+  },
+  "B081": {
+    "original_id": 54,
+    "original_publication": "“Por que um senador da República evita que um policial assassino […] não fosse julgado.”",
+    "original_speaker": "Lula",
+    "original_context": "Flávio assinou, como advogado, recurso ao STJ contra a ida do PM a júri popular, mas o recurso foi negado. O policial é acusado, não condenado. Mesmo veredito dado na Band.",
+    "original_theme": "Ataques a Flávio Bolsonaro",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "X",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Piauí Hoje – Flávio Bolsonaro defendeu PM acusado de assassinar criança de 5 anos",
+        "url": "https://piauihoje.com/noticias/politica/flavio-bolsonaro-defendeu-pm-acusado-de-assassinar-crianca-de-5-anos-no-rio-de-janeiro-466494.html"
+      },
+      {
+        "titulo": "Vermelho – Flávio Bolsonaro e o caso da menina de 5 anos (01/10/2026)",
+        "url": "https://vermelho.org.br/2026/10/01/flavio-bolsonaro-livrou-da-cadeia-assassino-de-menina-de-5-anos/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "estado_processual"
+  },
+  "B082": {
+    "original_id": 60,
+    "original_publication": "“Por que você chamou o Bolsa Família de Bolsa Farelo?”",
+    "original_speaker": "Lula",
+    "original_context": "Flávio usou a expressão em publicações antigas nas redes sociais, que apagou em outubro de 2026.",
+    "original_theme": "Ataques a Flávio Bolsonaro",
+    "document_roles": {
+      "D1": "I",
+      "D2": "nucleo",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "JB – Flávio apaga posts em que chamava o Bolsa Família de “bolsa farelo” (out/2026)",
+        "url": "https://www.jb.com.br/brasil/politica/2026/10/1061287-flavio-bolsonaro-apaga-das-redes-sociais-postagens-nas-quais-chamava-o-bolsa-familia-de-bolsa-farelo.html"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "atribuicao"
+  },
+  "B083": {
+    "original_id": 53,
+    "original_publication": "“O juro que esses bancos [cobram] na agricultura não é a taxa Selic. Esse juro é subsidiado.”",
+    "original_speaker": "Lula",
+    "original_context": "As linhas do Plano Safra são equalizadas pelo Tesouro, com taxas de 0,5% a 12,5% ao ano, abaixo da Selic.",
+    "original_theme": "Agro, exportações e fome",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "X"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Agrolink – Plano Safra 2026/27: R$ 525,1 bi e taxas",
+        "url": "https://www.agrolink.com.br/noticias/plano-safra-reduz-juros-e-libera-r--525-1-bilhoes-para-o-agro_516179.html"
+      },
+      {
+        "titulo": "Poder360 – Plano Safra da Agricultura Familiar de R$ 97,3 bi (30/06/2026)",
+        "url": "https://www.poder360.com.br/poder-agro/lula-lanca-plano-safra-com-r-973-bi-para-agricultura-familiar/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "taxa_subsidiada"
+  },
+  "B084": {
+    "original_id": 97,
+    "original_publication": "“Assim que passou do primeiro para o segundo turno, com Flávio Bolsonaro na frente, a taxa de juros [futuro] já caiu 2%.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A queda ocorreu, mas foi menor: o DI para janeiro de 2028 recuou de 13,51% para 12,6%, e os contratos longos caíram cerca de 1,5 ponto. Mesmo veredito dado na Band. Fontes: Valor Econômico / B3, dados de DI citados na checagem da Band.",
+    "original_theme": "Dívida e juros",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "nucleo",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "mercado_financeiro"
+  },
+  "B085": {
+    "original_id": 95,
+    "original_publication": "“Nós temos uma das maiores taxas de juros do mundo.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "No ranking de juros reais de abril de 2026, o Brasil aparece em 2º lugar (9,33% ao ano), atrás apenas da Rússia.",
+    "original_theme": "Impostos, Bolsa Família e custo de vida",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Poder360/MoneYou – Ranking de juros reais (28/04/2026)",
+        "url": "https://static.poder360.com.br/2026/04/ranking-juros-reais-abril-de-2026.pdf"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "ranking"
+  },
+  "B086": {
+    "original_id": 8,
+    "original_publication": "“Nós estamos fazendo a Transnordestina. Não é que vamos fazer, estamos fazendo.”",
+    "original_speaker": "Lula",
+    "original_context": "As obras da Transnordestina seguem em execução com recursos federais; o trecho cearense tem entrega prevista para dezembro de 2026.",
+    "original_theme": "Obras e infraestrutura",
+    "document_roles": {
+      "D1": "I",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Agência Gov – Transnordestina, entrega em dez/2026",
+        "url": "https://agenciagov.ebc.com.br/noticias/202411/rui-costa-antecipacao-entrega-transnordestina-dezembro-2026"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "estado_da_obra"
+  },
+  "B087": {
+    "original_id": 30,
+    "original_publication": "“Nós fizemos, por isso, 17 milhões e meio de MEI.”",
+    "original_speaker": "Lula",
+    "original_context": "O país tinha 17,16 milhões de MEIs em junho de 2026; o MEI foi criado no segundo mandato de Lula. Mesmo veredito dado na Band.",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "I",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Bem Paraná – Paraná é o 4º estado com mais MEIs do país",
+        "url": "https://www.bemparana.com.br/noticias/economia/parana-e-o-quarto-estado-com-mais-meis-no-pais-pedreiros-e-cabelereiros-lideram/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "ambiguo",
+    "family": "juizo_de_valor"
+  },
+  "B088": {
+    "original_id": 72,
+    "original_publication": "“O Brasil tinha 199 mil moradores de rua recebendo o Cadastro Único e agora quase dobrou isso aí.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A população em situação de rua inscrita no CadÚnico passou de 198,7 mil em dezembro de 2022 para 392,4 mil em junho de 2026, alta de 97,4%. Parte do aumento pode refletir a ampliação de cadastros.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "X",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Portal de Prefeitura/CadÚnico – População de rua chega a 392,4 mil (07/07/2026)",
+        "url": "https://portaldeprefeitura.com.br/brasil/populacao-em-situacao-de-rua-inscrita-no-cadunico-chega-3924-mil-no/626258/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "cadastro_populacao"
+  },
+  "B089": {
+    "original_id": 23,
+    "original_publication": "“No segundo, atendemos 46 milhões de pessoas.”",
+    "original_speaker": "Lula",
+    "original_context": "O Desenrola 2.0 renegociou cerca de 1,4 milhão de dívidas (R$ 20 bilhões), segundo o balanço divulgado. Não há registro de 46 milhões de pessoas atendidas; o número supera até o total de inadimplentes atendidos pelo primeiro Desenrola (15 milhões).",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "A",
+      "D2": "X",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "SBT News – Desenrola 2.0 renegociou R$ 20 bilhões em dívidas",
+        "url": "https://sbtnews.sbt.com.br/noticia/economia/desenrola-2-0-renegociou-r-20-bilhoes-em-dividas"
+      },
+      {
+        "titulo": "Itatiaia/Fazenda – Desenrola Brasil beneficiou 15 milhões de pessoas (mai/2024)",
+        "url": "https://www.itatiaia.com.br/economia/desenrola-brasil-beneficiou-15-milhoes-de-pessoas-informa-fazenda/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "pessoas_dividas"
+  },
+  "B090": {
+    "original_id": 62,
+    "original_publication": "“Eu sei que você, por exemplo, é contra acabar com a[s bets].”",
+    "original_speaker": "Lula",
+    "original_context": "Flávio classificou a MP que proíbe as bets de “estelionato eleitoral” e defende manter as apostas esportivas regulamentadas. Ele promete, porém, acabar com os cassinos online.",
+    "original_theme": "Ataques a Flávio Bolsonaro",
+    "document_roles": {
+      "D1": "I",
+      "D2": "A",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Times Brasil – Flávio critica proibição de bets e fala em objetivo eleitoral (26/09/2026)",
+        "url": "https://timesbrasil.com.br/brasil/flavio-bolsonaro-critica-proibicao-de-bets-e-diz-que-medida-tem-objetivo-eleitoral/"
+      },
+      {
+        "titulo": "A Gazeta – Flávio critica regulamentação atual, mas defende aposta esportiva",
+        "url": "https://www.agazeta.com.br/mundo/lula-endurece-discurso-sobre-bets-flavio-critica-regulamentacao-atual-mas-defende-aposta-esportiva-0926"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "dados_faltantes",
+    "family": "posicionamento"
+  },
+  "B091": {
+    "original_id": 86,
+    "original_publication": "“[No] governo do presidente Bolsonaro […] [demos desconto de] 99% das dívidas dos estudantes.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A lei de renegociação do Fies, sancionada por Bolsonaro em junho de 2022, permitiu descontos de até 99% para devedores inscritos no CadÚnico; para os demais, a partir de 77%.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "nucleo",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Congresso em Foco – Sancionada lei que permite renegociação de dívidas do Fies (jun/2022)",
+        "url": "https://www.congressoemfoco.com.br/area/congresso-nacional/sancionada-lei-que-permite-renegociacao-de-dividas-do-fies/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "desconto_estudantil"
+  },
+  "B092": {
+    "original_id": 29,
+    "original_publication": "“No primeiro, atendemos 15 milhões de pessoas.”",
+    "original_speaker": "Lula",
+    "original_context": "O Ministério da Fazenda informou 15,06 milhões de pessoas beneficiadas e R$ 53 bilhões em dívidas renegociadas pelo Desenrola Brasil.",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "A",
+      "D2": "I",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Itatiaia/Fazenda – Desenrola Brasil beneficiou 15 milhões de pessoas (mai/2024)",
+        "url": "https://www.itatiaia.com.br/economia/desenrola-brasil-beneficiou-15-milhoes-de-pessoas-informa-fazenda/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "contagem"
+  },
+  "B093": {
+    "original_id": 35,
+    "original_publication": "“Inclusive com o pé de meia fazendo com que 60% das crianças não desistissem mais da escola.”",
+    "original_speaker": "Lula",
+    "original_context": "Segundo o MEC, a taxa de abandono no ensino médio caiu 43%, de 6,4% em 2024 para 3,6% em 2025, após o Pé-de-Meia. O percentual citado não corresponde ao dado oficial.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "V",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Jornal de Brasília/MEC – Pé-de-Meia reduz abandono no ensino médio em 43% (abr/2026)",
+        "url": "https://jornaldebrasilia.com.br/noticias/brasil/pe-de-meia-reduz-abandono-escolar-no-ensino-medio-em-43-em-dois-anos/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "percentual"
+  },
+  "B094": {
+    "original_id": 59,
+    "original_publication": "“Por que ele foi o único deputado estadual do Rio de Janeiro a votar contra o aumento da licença-maternidade.”",
+    "original_speaker": "Lula",
+    "original_context": "Em 2009, a Alerj ampliou a licença de 120 para 180 dias por 45 a 1; o único voto contra foi de Flávio. Na Band, Lula havia dito “deputado federal” (Impreciso); desta vez a afirmação está correta.",
+    "original_theme": "Ataques a Flávio Bolsonaro",
+    "document_roles": {
+      "D1": "V",
+      "D2": "nucleo",
+      "D3": "I"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "#Colabora – No Brasil de Flávio, quem protegerá as mulheres?",
+        "url": "https://projetocolabora.com.br/artigo/no-brasil-de-flavio-quem-protegera-as-mulheres/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "votacao"
+  },
+  "B095": {
+    "original_id": 64,
+    "original_publication": "“Você é uma pessoa ali que é contra a redução da maioridade penal.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Na entrevista ao Jornal Nacional de 15/10/2026, Lula declarou ser favorável à redução da maioridade penal para 16 anos em casos de crimes hediondos. Historicamente, o PT se opôs à redução.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "A",
+      "D2": "I",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Falso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "NSC Total – Na Globo, Lula diz ser favorável a reduzir maioridade penal para 16 anos (15/10/2026)",
+        "url": "https://www.nsctotal.com.br/politica/na-globo-lula-diz-ser-favoravel-reduzir-maioridade-penal-para-16-anos"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "posicionamento"
+  },
+  "B096": {
+    "original_id": 75,
+    "original_publication": "“Nós sancionamos a lei […] para aumentar as penas para os maus-tratos de animais.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A Lei 14.064/2020 (Lei Sansão), sancionada por Bolsonaro em setembro de 2020, elevou a pena por maus-tratos a cães e gatos para dois a cinco anos de reclusão.",
+    "original_theme": "Segurança pública",
+    "document_roles": {
+      "D1": "I",
+      "D2": "nucleo",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Migalhas – Lei que aumenta punição para maus-tratos a cães e gatos é sancionada (29/09/2020)",
+        "url": "https://www.migalhas.com.br/quentes/334123/lei-que-aumenta-punicao-para-maus-tratos-a-caes-e-gatos-e-sancionada"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "alteracao_legal"
+  },
+  "B097": {
+    "original_id": 90,
+    "original_publication": "“Uma dúzia de ovos com 10 ovos […] sabão em pó de um quilo […] agora é 800 gramas […] a barra de chocolate, que antes tinha 120 gramas, agora tem só 80 […] o rolo de papel higiênico só tinha 40 metros, hoje tem 20.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "A reduflação existe e é documentada. Mas as embalagens de 10 ovos já eram regra em 2022, no governo Bolsonaro, e não foram localizados registros que confirmem as medidas citadas para chocolate (120 g → 80 g) e papel higiênico (40 m → 20 m). As versões de 800 g de sabão em pó são produtos concentrados.",
+    "original_theme": "Impostos, Bolsa Família e custo de vida",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "nucleo",
+      "D3": "nucleo",
+      "D4": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "InfoMoney – “Dúzia de dez”: o que é a reduflação (06/07/2022)",
+        "url": "https://www.infomoney.com.br/?p=1885250"
+      },
+      {
+        "titulo": "Monitor Mercantil – Reduflação corroeu poder de compra em 2023",
+        "url": "https://monitormercantil.com.br/poder-de-compra-do-brasileiro-foi-corroido-pela-reduflacao-em-2023/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "reducao_embalagens"
+  },
+  "B098": {
+    "original_id": 5,
+    "original_publication": "“Nós estamos fazendo […] o Contorno de Florianópolis.”",
+    "original_speaker": "Lula",
+    "original_context": "O Contorno Viário da Grande Florianópolis é obra da concessionária Arteris Litoral Sul e foi inaugurado em 9 de agosto de 2024. Não está em execução.",
+    "original_theme": "Obras e infraestrutura",
+    "document_roles": {
+      "D1": "nucleo",
+      "D2": "A",
+      "D3": "V"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Impreciso",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "CREA-SC – Inauguração do Contorno Viário (09/08/2024)",
+        "url": "https://portal.crea-sc.org.br/crea-sc-presente-na-inauguracao-do-contorno-viario-da-grande-florianopolis/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "estado_da_obra"
+  },
+  "B099": {
+    "original_id": 31,
+    "original_publication": "“Nós fizemos a Lei Geral da Pequena e Média Empresa.”",
+    "original_speaker": "Lula",
+    "original_context": "A Lei Geral da Micro e Pequena Empresa (Lei Complementar 123) foi sancionada em dezembro de 2006, no primeiro governo Lula.",
+    "original_theme": "Desenrola, MEI e bets",
+    "document_roles": {
+      "D1": "X",
+      "D2": "nucleo",
+      "D3": "A"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Planalto – Lei Complementar 123/2006 (Estatuto Nacional da Microempresa)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "claro",
+    "family": "autoria_legal"
+  },
+  "B100": {
+    "original_id": 84,
+    "original_publication": "“Cada vez é menor o percentual que o governo federal coloca para um tratamento à saúde em todo o Brasil.”",
+    "original_speaker": "Flávio Bolsonaro",
+    "original_context": "Estudo do Conass e do Conasems mostra que a participação da União no financiamento da saúde pública caiu de 52% em 2002 para 40% em 2023, enquanto municípios e estados ampliaram a fatia.",
+    "original_theme": "Saúde e educação",
+    "document_roles": {
+      "D1": "A",
+      "D2": "nucleo",
+      "D3": "nucleo"
+    },
+    "original_check": {
+      "publicado_por": "Ranking dos Políticos",
+      "titulo": "Debate Lula e Flávio na Globo: checagem de 137 afirmações",
+      "publicado_em": "2026-10-23"
+    },
+    "original_label": "Verdadeiro",
+    "source_url": "https://ranking.org.br/artigos/checagem-debate-lula-flavio-bolsonaro-globo-2-turno-2026",
+    "original_references": [
+      {
+        "titulo": "Futuro da Saúde/Conass-Conasems – União reduz participação no financiamento do SUS (08/10/2025)",
+        "url": "https://futurodasaude.com.br/financiamento-do-sus-municipios/"
+      }
+    ],
+    "adaptation": "Pessoas, instituições, local, evento, datas e evidências foram recriados no universo de Aurora. A alegação conserva o problema indicado pela família. O gabarito é recalculado pelo dossiê adaptado, sem herdar o rótulo externo.",
+    "intervention": "conflito",
+    "family": "retificacao_percentual"
+  }
+}

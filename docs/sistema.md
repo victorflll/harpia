@@ -4,7 +4,7 @@ Documento técnico do projeto. O uso do painel e da CLI está no [README](../REA
 
 Projeto educacional sobre cooperação entre raciocínio simbólico, probabilístico, linguístico e neuro-simbólico na checagem de alegações. Há duas bases:
 
-- **Sintética:** 100 casos sobre orçamento, obras e serviços do município fictício de Porto Neblina, com textos controlados para facilitar a auditoria.
+- **Sintética:** 100 cenários da República fictícia de Aurora, adaptados de alegações do debate (`src/checagem/data/sintetica_debate/`). A base anterior, do município fictício de Porto Neblina, está arquivada.
 - **Real:** 137 checagens publicadas pelo Ranking dos Políticos sobre o debate entre Lula e Flávio Bolsonaro na TV Globo, no 2º turno de 2026.
 
 ## Arquitetura

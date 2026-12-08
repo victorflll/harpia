@@ -1,0 +1,651 @@
+{
+  "iniciado_em": "2026-12-07T18:59:32.137017+00:00",
+  "ids": [
+    "B095",
+    "B099",
+    "B056",
+    "B033",
+    "B065",
+    "B089",
+    "B070",
+    "B085",
+    "B081",
+    "B050",
+    "B047",
+    "B041",
+    "B026",
+    "B062",
+    "B055",
+    "B016",
+    "B080",
+    "B027",
+    "B100",
+    "B075",
+    "B082",
+    "B009",
+    "B005",
+    "B054",
+    "B066",
+    "B001",
+    "B037",
+    "B006",
+    "B094",
+    "B093",
+    "B010",
+    "B039",
+    "B007",
+    "B019",
+    "B071",
+    "B097",
+    "B060",
+    "B014",
+    "B087",
+    "B069",
+    "B035",
+    "B051",
+    "B021",
+    "B013",
+    "B008",
+    "B015",
+    "B017",
+    "B020",
+    "B018",
+    "B030",
+    "B045",
+    "B057",
+    "B022",
+    "B059",
+    "B048",
+    "B090",
+    "B023",
+    "B088",
+    "B084",
+    "B074",
+    "B092",
+    "B068",
+    "B043",
+    "B040",
+    "B032",
+    "B052",
+    "B029",
+    "B038",
+    "B012",
+    "B003",
+    "B058",
+    "B076",
+    "B061",
+    "B078",
+    "B083",
+    "B091",
+    "B053",
+    "B031",
+    "B011",
+    "B025",
+    "B067",
+    "B002",
+    "B072",
+    "B098",
+    "B077",
+    "B036",
+    "B096",
+    "B034",
+    "B046",
+    "B028",
+    "B063",
+    "B024",
+    "B042",
+    "B064",
+    "B004",
+    "B044",
+    "B049",
+    "B086",
+    "B079",
+    "B073"
+  ],
+  "semente_base": 42,
+  "coordenacao": "independente-v3",
+  "paralelismo_agentes": "ThreadPoolExecutor, quatro agentes por caso",
+  "particao": "todos",
+  "desenho": {
+    "B001": {
+      "familia": "percentual",
+      "grupo_origem": "debate-007",
+      "particao": "desenvolvimento"
+    },
+    "B002": {
+      "familia": "composto",
+      "grupo_origem": "debate-006",
+      "particao": "teste"
+    },
+    "B003": {
+      "familia": "credito_e_divida",
+      "grupo_origem": "debate-080",
+      "particao": "desenvolvimento"
+    },
+    "B004": {
+      "familia": "valor_legal",
+      "grupo_origem": "debate-020",
+      "particao": "desenvolvimento"
+    },
+    "B005": {
+      "familia": "composto",
+      "grupo_origem": "debate-055",
+      "particao": "teste"
+    },
+    "B006": {
+      "familia": "correferencia",
+      "grupo_origem": "debate-024",
+      "particao": "teste"
+    },
+    "B007": {
+      "familia": "contagem",
+      "grupo_origem": "debate-003",
+      "particao": "desenvolvimento"
+    },
+    "B008": {
+      "familia": "situacao_atual",
+      "grupo_origem": "debate-063",
+      "particao": "teste"
+    },
+    "B009": {
+      "familia": "vigencia",
+      "grupo_origem": "debate-032",
+      "particao": "desenvolvimento"
+    },
+    "B010": {
+      "familia": "associacao_causal",
+      "grupo_origem": "debate-076",
+      "particao": "teste"
+    },
+    "B011": {
+      "familia": "cobertura_geografica",
+      "grupo_origem": "debate-067",
+      "particao": "teste"
+    },
+    "B012": {
+      "familia": "vigencia",
+      "grupo_origem": "debate-021",
+      "particao": "teste"
+    },
+    "B013": {
+      "familia": "vigencia_futura",
+      "grupo_origem": "debate-033",
+      "particao": "teste"
+    },
+    "B014": {
+      "familia": "invencao_promocao",
+      "grupo_origem": "debate-036",
+      "particao": "teste"
+    },
+    "B015": {
+      "familia": "regra_incompleta",
+      "grupo_origem": "debate-066",
+      "particao": "teste"
+    },
+    "B016": {
+      "familia": "causalidade",
+      "grupo_origem": "debate-013",
+      "particao": "teste"
+    },
+    "B017": {
+      "familia": "universo_de_comparacao",
+      "grupo_origem": "debate-019",
+      "particao": "desenvolvimento"
+    },
+    "B018": {
+      "familia": "votacao_constitucional",
+      "grupo_origem": "debate-081",
+      "particao": "teste"
+    },
+    "B019": {
+      "familia": "recorde_incompleto",
+      "grupo_origem": "debate-073",
+      "particao": "teste"
+    },
+    "B020": {
+      "familia": "remuneracao",
+      "grupo_origem": "debate-083",
+      "particao": "teste"
+    },
+    "B021": {
+      "familia": "atribuicao",
+      "grupo_origem": "debate-061",
+      "particao": "desenvolvimento"
+    },
+    "B022": {
+      "familia": "cronologia",
+      "grupo_origem": "debate-044",
+      "particao": "desenvolvimento"
+    },
+    "B023": {
+      "familia": "posicionamento",
+      "grupo_origem": "debate-069",
+      "particao": "desenvolvimento"
+    },
+    "B024": {
+      "familia": "previsao_e_fato",
+      "grupo_origem": "debate-093",
+      "particao": "desenvolvimento"
+    },
+    "B025": {
+      "familia": "retificacao_orcamentaria",
+      "grupo_origem": "debate-078",
+      "particao": "teste"
+    },
+    "B026": {
+      "familia": "beneficios_pessoas",
+      "grupo_origem": "debate-022",
+      "particao": "desenvolvimento"
+    },
+    "B027": {
+      "familia": "retificacao_percentual",
+      "grupo_origem": "debate-092",
+      "particao": "teste"
+    },
+    "B028": {
+      "familia": "recorde_delimitado",
+      "grupo_origem": "debate-051",
+      "particao": "desenvolvimento"
+    },
+    "B029": {
+      "familia": "reajuste_salarial",
+      "grupo_origem": "debate-087",
+      "particao": "desenvolvimento"
+    },
+    "B030": {
+      "familia": "estado_processual",
+      "grupo_origem": "debate-070",
+      "particao": "teste"
+    },
+    "B031": {
+      "familia": "quantificador",
+      "grupo_origem": "debate-017",
+      "particao": "teste"
+    },
+    "B032": {
+      "familia": "contrafactual",
+      "grupo_origem": "debate-018",
+      "particao": "teste"
+    },
+    "B033": {
+      "familia": "recorde_indefinido",
+      "grupo_origem": "debate-050",
+      "particao": "teste"
+    },
+    "B034": {
+      "familia": "periodo_ausente",
+      "grupo_origem": "debate-052",
+      "particao": "teste"
+    },
+    "B035": {
+      "familia": "identidade_e_evento",
+      "grupo_origem": "debate-068",
+      "particao": "desenvolvimento"
+    },
+    "B036": {
+      "familia": "juizo_de_valor",
+      "grupo_origem": "debate-010",
+      "particao": "teste"
+    },
+    "B037": {
+      "familia": "taxa_nominal",
+      "grupo_origem": "debate-099",
+      "particao": "teste"
+    },
+    "B038": {
+      "familia": "tramitacao",
+      "grupo_origem": "debate-027",
+      "particao": "desenvolvimento"
+    },
+    "B039": {
+      "familia": "producao_hospitalar",
+      "grupo_origem": "debate-085",
+      "particao": "teste"
+    },
+    "B040": {
+      "familia": "cronologia",
+      "grupo_origem": "debate-025",
+      "particao": "teste"
+    },
+    "B041": {
+      "familia": "duracao",
+      "grupo_origem": "debate-082",
+      "particao": "teste"
+    },
+    "B042": {
+      "familia": "atribuicao",
+      "grupo_origem": "debate-046",
+      "particao": "teste"
+    },
+    "B043": {
+      "familia": "autoria_legal",
+      "grupo_origem": "debate-102",
+      "particao": "desenvolvimento"
+    },
+    "B044": {
+      "familia": "autoria_financeira",
+      "grupo_origem": "debate-002",
+      "particao": "teste"
+    },
+    "B045": {
+      "familia": "contagem",
+      "grupo_origem": "debate-037",
+      "particao": "desenvolvimento"
+    },
+    "B046": {
+      "familia": "atribuicao",
+      "grupo_origem": "debate-056",
+      "particao": "desenvolvimento"
+    },
+    "B047": {
+      "familia": "registro_audiovisual",
+      "grupo_origem": "debate-042",
+      "particao": "teste"
+    },
+    "B048": {
+      "familia": "causalidade",
+      "grupo_origem": "debate-040",
+      "particao": "teste"
+    },
+    "B049": {
+      "familia": "anuncio_entrega",
+      "grupo_origem": "debate-014",
+      "particao": "teste"
+    },
+    "B050": {
+      "familia": "autoria_institucional",
+      "grupo_origem": "debate-071",
+      "particao": "desenvolvimento"
+    },
+    "B051": {
+      "familia": "horizonte_de_previsao",
+      "grupo_origem": "debate-100",
+      "particao": "desenvolvimento"
+    },
+    "B052": {
+      "familia": "composto",
+      "grupo_origem": "debate-015",
+      "particao": "teste"
+    },
+    "B053": {
+      "familia": "cronologia",
+      "grupo_origem": "debate-004",
+      "particao": "teste"
+    },
+    "B054": {
+      "familia": "data_relativa",
+      "grupo_origem": "debate-026",
+      "particao": "teste"
+    },
+    "B055": {
+      "familia": "negacao",
+      "grupo_origem": "debate-034",
+      "particao": "teste"
+    },
+    "B056": {
+      "familia": "vigencia",
+      "grupo_origem": "debate-094",
+      "particao": "teste"
+    },
+    "B057": {
+      "familia": "conceitos_distintos",
+      "grupo_origem": "debate-049",
+      "particao": "teste"
+    },
+    "B058": {
+      "familia": "parentesco",
+      "grupo_origem": "debate-058",
+      "particao": "teste"
+    },
+    "B059": {
+      "familia": "intervalo_temporal",
+      "grupo_origem": "debate-045",
+      "particao": "teste"
+    },
+    "B060": {
+      "familia": "biografia",
+      "grupo_origem": "debate-043",
+      "particao": "desenvolvimento"
+    },
+    "B061": {
+      "familia": "cronologia",
+      "grupo_origem": "debate-047",
+      "particao": "teste"
+    },
+    "B062": {
+      "familia": "extensao",
+      "grupo_origem": "debate-011",
+      "particao": "teste"
+    },
+    "B063": {
+      "familia": "anuncio_entrega",
+      "grupo_origem": "debate-012",
+      "particao": "teste"
+    },
+    "B064": {
+      "familia": "local_e_data",
+      "grupo_origem": "debate-057",
+      "particao": "desenvolvimento"
+    },
+    "B065": {
+      "familia": "retificacao_contagem",
+      "grupo_origem": "debate-088",
+      "particao": "teste"
+    },
+    "B066": {
+      "familia": "correferencia",
+      "grupo_origem": "debate-038",
+      "particao": "teste"
+    },
+    "B067": {
+      "familia": "periodo_ausente",
+      "grupo_origem": "debate-077",
+      "particao": "desenvolvimento"
+    },
+    "B068": {
+      "familia": "escopo_da_obra",
+      "grupo_origem": "debate-009",
+      "particao": "desenvolvimento"
+    },
+    "B069": {
+      "familia": "atendimento_hospitalar",
+      "grupo_origem": "debate-079",
+      "particao": "desenvolvimento"
+    },
+    "B070": {
+      "familia": "percentual",
+      "grupo_origem": "debate-041",
+      "particao": "teste"
+    },
+    "B071": {
+      "familia": "natureza_da_obra",
+      "grupo_origem": "debate-001",
+      "particao": "desenvolvimento"
+    },
+    "B072": {
+      "familia": "data_relativa",
+      "grupo_origem": "debate-091",
+      "particao": "teste"
+    },
+    "B073": {
+      "familia": "juizo_de_valor",
+      "grupo_origem": "debate-039",
+      "particao": "teste"
+    },
+    "B074": {
+      "familia": "vigencia_beneficio",
+      "grupo_origem": "debate-089",
+      "particao": "teste"
+    },
+    "B075": {
+      "familia": "composto",
+      "grupo_origem": "debate-028",
+      "particao": "teste"
+    },
+    "B076": {
+      "familia": "divida_publica",
+      "grupo_origem": "debate-098",
+      "particao": "desenvolvimento"
+    },
+    "B077": {
+      "familia": "unidade_monetaria",
+      "grupo_origem": "debate-048",
+      "particao": "teste"
+    },
+    "B078": {
+      "familia": "edicao_de_fala",
+      "grupo_origem": "debate-065",
+      "particao": "teste"
+    },
+    "B079": {
+      "familia": "retificacao_contagem",
+      "grupo_origem": "debate-096",
+      "particao": "teste"
+    },
+    "B080": {
+      "familia": "tendencia_incompleta",
+      "grupo_origem": "debate-074",
+      "particao": "teste"
+    },
+    "B081": {
+      "familia": "estado_processual",
+      "grupo_origem": "debate-054",
+      "particao": "desenvolvimento"
+    },
+    "B082": {
+      "familia": "atribuicao",
+      "grupo_origem": "debate-060",
+      "particao": "teste"
+    },
+    "B083": {
+      "familia": "taxa_subsidiada",
+      "grupo_origem": "debate-053",
+      "particao": "teste"
+    },
+    "B084": {
+      "familia": "mercado_financeiro",
+      "grupo_origem": "debate-097",
+      "particao": "teste"
+    },
+    "B085": {
+      "familia": "ranking",
+      "grupo_origem": "debate-095",
+      "particao": "teste"
+    },
+    "B086": {
+      "familia": "estado_da_obra",
+      "grupo_origem": "debate-008",
+      "particao": "teste"
+    },
+    "B087": {
+      "familia": "juizo_de_valor",
+      "grupo_origem": "debate-030",
+      "particao": "desenvolvimento"
+    },
+    "B088": {
+      "familia": "cadastro_populacao",
+      "grupo_origem": "debate-072",
+      "particao": "teste"
+    },
+    "B089": {
+      "familia": "pessoas_dividas",
+      "grupo_origem": "debate-023",
+      "particao": "teste"
+    },
+    "B090": {
+      "familia": "posicionamento",
+      "grupo_origem": "debate-062",
+      "particao": "teste"
+    },
+    "B091": {
+      "familia": "desconto_estudantil",
+      "grupo_origem": "debate-086",
+      "particao": "teste"
+    },
+    "B092": {
+      "familia": "contagem",
+      "grupo_origem": "debate-029",
+      "particao": "teste"
+    },
+    "B093": {
+      "familia": "percentual",
+      "grupo_origem": "debate-035",
+      "particao": "teste"
+    },
+    "B094": {
+      "familia": "votacao",
+      "grupo_origem": "debate-059",
+      "particao": "teste"
+    },
+    "B095": {
+      "familia": "posicionamento",
+      "grupo_origem": "debate-064",
+      "particao": "teste"
+    },
+    "B096": {
+      "familia": "alteracao_legal",
+      "grupo_origem": "debate-075",
+      "particao": "teste"
+    },
+    "B097": {
+      "familia": "reducao_embalagens",
+      "grupo_origem": "debate-090",
+      "particao": "teste"
+    },
+    "B098": {
+      "familia": "estado_da_obra",
+      "grupo_origem": "debate-005",
+      "particao": "desenvolvimento"
+    },
+    "B099": {
+      "familia": "autoria_legal",
+      "grupo_origem": "debate-031",
+      "particao": "teste"
+    },
+    "B100": {
+      "familia": "retificacao_percentual",
+      "grupo_origem": "debate-084",
+      "particao": "teste"
+    }
+  },
+  "modelo_configurado": "gpt-5-mini",
+  "workers": 4,
+  "code_commit": "d08b31bb320e245263a8ea4dd402893ea0fda34a",
+  "input_sha256": {
+    "src/checagem/data/protocolo.txt": "8cf71a875fdddb6224371707a9b8be13fbe2110d2ad70db19ce475df199e121e",
+    "src/checagem/data/rede.json": "f9afebcb08ad2993a0150d555617bd731a19b853332096d9b68a6a346a370833",
+    "src/checagem/data/admissibilidade.clp": "1071223a36a70354e3eb0e58fa80cc88713049439aa032629f54431f71f7e31b",
+    "src/checagem/data/comparacao.clp": "06d98eaa421b3601e440f30eca93a1f7cb1354662b71f17b276a5c2d0bb1edb3",
+    "src/checagem/adapters/language.py": "d3013a7b438db2efd36aca0453b7044a877c712367fcbe2defaf048e251c0af2",
+    "src/checagem/adapters/symbolic.py": "939e7e58c591650ee8d6dc273daeb7223df6c20597982a5fb075102d89b80420",
+    "src/checagem/adapters/bayesian.py": "ce1e88a84ee77a334959c0b46f5dcea8aabab40bf97294215e3763485c21c793",
+    "src/checagem/application.py": "c3f5a9415698e5e5715aeff22bbe560c844f46928ac78cbf5e9d7d5e1471ee5f",
+    "src/checagem/domain.py": "e6deb446d83646058c4f2295a265927e26065bc3fdec8888f2d0f2e687793148",
+    "uv.lock": "18d87a16f8fa8427426a36936cfaa94a02d722ad5a05acf868cfe697f9a862d8",
+    "src/checagem/adapters/runtime.py": "9bd54e5dd72ee2ab8eed52d5bfb489a7d82fa3703646c503d4535c77d5666677",
+    "scripts/avaliar_base_sintetica.py": "043e5fdc183cd40bd17d532cc23054f73b4e60b6970eb5e7082c11a7b2471b78",
+    "src/checagem/data/rede_independente.json": "b889cbb31ec25b0993cc400537a901b638dcc77a7041abb823c12ea249385b98",
+    "scripts/gerar_base_debate.py": "3f977a4e16c6f445164aa40a82d9295ffe8147b88f27bd2baf9ee6edad61f295",
+    "scripts/sintetica/casos_debate.py": "460ba5e446c75331eebc79e6195c68721ecd8c57539261dc57d1fa0c8b13408f",
+    "scripts/sintetica/dossies_aurora.py": "70342ca6a547f02bcf481b6bd10f279cba828a4d1acce6d98a75ed200f6ea84a",
+    "base_debate_globo.json": "31e9b8ad8eec4a1954fec460cb026665dde9e3fe548e66224cd0fc4abc0b3be1",
+    "src/checagem/data/sintetica_debate/casos.json": "12147db3e7b22b2cccfd9af7ceece4e9ed5a6eb4f499954acd2362d7f5fbacf8",
+    "src/checagem/data/sintetica_debate/gabaritos.json": "eca8e7bd9bd464bc0785835a26dbd1f84d529c0434802571d8beca3e3b2d1c78",
+    "src/checagem/data/sintetica_debate/amostra.json": "4b08efa39c6b15c18aba790fc8d8eac4f661fa3b63e85f00fa62833de1fd5617",
+    "src/checagem/data/sintetica_debate/desenho.json": "2647e4d13af288ad6fc59e12cf1e86f0829229481f2e39dc26972fa995852577",
+    "src/checagem/data/protocolo_v2.txt": "0865a1c10385574300a788dfa472417bce17e8fc1deda21c3f84899384bcada6",
+    "src/checagem/data/rede_v2.json": "848c9a3ca83d0a37eb05c3fab5a3c4e2ade68f6123eee635ebd8a7a4ec73fbae",
+    "src/checagem/data/admissibilidade_v2.clp": "ee8bb01a7085888e6e627a6169c0e483a6e25a17f51e5f6ac4d4a6ebb6408a88",
+    "src/checagem/data/sintetica_debate/proveniencia.json": "a3a28ec47b8a93f140893e3c8da3decc9d6270b68992ef708e1120d2594796cb",
+    "src/checagem/data/sintetica_debate/metadados.json": "0086e0a1a919e1410fca96ac38d0c184b465a041a001e6fcfec97af74315631d"
+  },
+  "politica_retomada": "Até três tentativas somente para transporte, HTTP 429 e 5xx; validação não é refeita.",
+  "api": "Chat Completions",
+  "reasoning_effort": "low",
+  "finalizado_em": "2026-12-07T19:04:36.938509+00:00",
+  "entradas_inalteradas": true,
+  "modelos_retornados": [
+    "gpt-5-mini-2025-08-07"
+  ],
+  "casos_concluidos": 100
+}

@@ -1,0 +1,2527 @@
+[
+  {
+    "id": "S058",
+    "category": "dados_faltantes",
+    "publication": "O Polo Santa Clara registrou valor pago de 61000 reais em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Informe de 2023 do Polo Santa Clara: os dados de pagamentos estão em consolidação; o valor efetivamente pago ainda não foi divulgado.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S027",
+    "category": "conflito",
+    "publication": "Em Porto Neblina, Polo Santa Clara registrou viagens realizadas de 61 viagens em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Secretaria de operação",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Polo Santa Clara registrou viagens realizadas de 61 viagens em 2023.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Secretaria de operação"
+      },
+      {
+        "id": "D2",
+        "origin": "Controladoria independente",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Polo Santa Clara registrou viagens realizadas de 58 viagens em 2023.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Controladoria independente"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S006",
+    "category": "ambiguo",
+    "publication": "Todos os bairros atendidos pelo Centro das Acácias receberam coleta diária durante 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Balanço anual do Centro das Acácias, 2020: os seis bairros da área de cobertura receberam coleta todos os dias do ano.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S014",
+    "category": "ambiguo",
+    "publication": "O atendimento do Núcleo do Farol foi exemplar e digno de todos os elogios em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Relatório do Núcleo do Farol de 2021: houve 4700 atendimentos. O documento não define eficiência, não apresenta série anterior nem custos ou tempo por atendimento.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S062",
+    "category": "claro",
+    "publication": "O número de salas que ficaram prontas no Centro das Acácias, em 2020, chegou a 40.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "O balanço de 2020 certifica a disponibilização de 40 ambientes de aula no Centro das Acácias.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S025",
+    "category": "conflito",
+    "publication": "Em Porto Neblina, Centro das Acácias registrou viagens realizadas de 40 viagens em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Secretaria de operação",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Centro das Acácias registrou viagens realizadas de 40 viagens em 2020.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Secretaria de operação"
+      },
+      {
+        "id": "D2",
+        "origin": "Controladoria independente",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Centro das Acácias registrou viagens realizadas de 37 viagens em 2020.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Controladoria independente"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S023",
+    "category": "claro",
+    "publication": "A obra do Parque das Pedras foi concluída em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Fiscalização de 2022: o Parque das Pedras recebeu termo definitivo de conclusão, sem serviços pendentes.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S039",
+    "category": "conflito",
+    "publication": "O Centro das Acácias abriu atendimento gratuito aos domingos em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Portal comunitário 1",
+        "kind": "secundaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "O Centro das Acácias abriu atendimento gratuito aos domingos em 2020.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-0"
+      },
+      {
+        "id": "D2",
+        "origin": "Portal comunitário 2",
+        "kind": "secundaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "O Centro das Acácias abriu atendimento gratuito aos domingos em 2020.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-0"
+      },
+      {
+        "id": "D3",
+        "origin": "Portal comunitário 3",
+        "kind": "secundaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "O Centro das Acácias abriu atendimento gratuito aos domingos em 2020.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-0"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S026",
+    "category": "ambiguo",
+    "publication": "O Complexo Rio Azul reabriu em 2024 e passou a funcionar todos os dias, durante vinte e quatro horas.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Ata de 2024: o Complexo Rio Azul reabriu após manutenção. A ata não registra dias nem horários de funcionamento.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S053",
+    "category": "claro",
+    "publication": "Em Porto Neblina, Parque das Pedras registrou salas entregues de 54 salas em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Termo de recebimento. Parque das Pedras registrou salas entregues de 54 salas em 2022.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S086",
+    "category": "claro",
+    "publication": "Em Porto Neblina, Complexo Rio Azul registrou salas entregues de 68 salas em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Termo de recebimento. Complexo Rio Azul registrou salas entregues de 68 salas em 2024.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S068",
+    "category": "ambiguo",
+    "publication": "Para mim, o Polo Santa Clara foi a iniciativa mais bonita e inspiradora da gestão em 2023.",
+    "period": "2023",
+    "documents": [],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S080",
+    "category": "dados_faltantes",
+    "publication": "O Parque das Pedras passou a oferecer atendimento gratuito aos sábados em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Boletim de bairro 3",
+        "kind": "secundaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "O Parque das Pedras passou a oferecer atendimento gratuito aos sábados em 2022.",
+        "signal": null,
+        "reliability": 0.45,
+        "independence_group": "informe-local-2"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S045",
+    "category": "claro",
+    "publication": "O Polo Santa Clara começou a funcionar antes de receber a licença municipal em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Polo Santa Clara: licença emitida em 10 de março de 2023; abertura em 20 de abril de 2023.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S043",
+    "category": "claro",
+    "publication": "Em Porto Neblina, Complexo Rio Azul registrou valor pago de 68000 reais em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Complexo Rio Azul registrou valor autorizado de 68000 reais em 2024. Complexo Rio Azul registrou valor pago de 68000 reais em 2024.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S005",
+    "category": "dados_faltantes",
+    "publication": "O Centro das Acácias registrou valor pago de 40000 reais em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Informe de 2020 do Centro das Acácias: os dados de pagamentos estão em consolidação; o valor efetivamente pago ainda não foi divulgado.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S070",
+    "category": "claro",
+    "publication": "Em 2020, o Centro das Acácias executou 40% do orçamento aprovado.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Balancete de 2020 do Centro das Acácias: orçamento aprovado de 200000 reais; pagamentos realizados de 80000 reais. Execução corresponde a pagamentos divididos pelo orçamento aprovado.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S078",
+    "category": "dados_faltantes",
+    "publication": "O Núcleo do Farol manteve atendimento noturno em todos os seis bairros do município em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Inspeção amostral de 2021: o Núcleo do Farol manteve atendimento noturno nos bairros Cedro e Aurora. Os quatro bairros restantes não foram visitados nem documentados.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S031",
+    "category": "claro",
+    "publication": "O número de salas que ficaram prontas no Polo Santa Clara, em 2023, chegou a 61.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "O balanço de 2023 certifica a disponibilização de 58 ambientes de aula no Polo Santa Clara.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S003",
+    "category": "conflito",
+    "publication": "A licença ambiental do Núcleo do Farol foi concedida em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Jornal do Vale",
+        "kind": "secundaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Em 2021, a licença ambiental do Núcleo do Farol foi negada; não houve concessão naquele ano.",
+        "signal": null,
+        "reliability": 0.8,
+        "independence_group": "redacao-vale"
+      },
+      {
+        "id": "D2",
+        "origin": "Agência de notícias municipal",
+        "kind": "secundaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "No exercício de 2021, a licença ambiental do Núcleo do Farol foi negada; não houve concessão naquele ano.",
+        "signal": null,
+        "reliability": 0.8,
+        "independence_group": "redacao-agencia"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S048",
+    "category": "dados_faltantes",
+    "publication": "Em Porto Neblina, Centro das Acácias registrou livros incorporados de 40 livros em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2019",
+        "version": "vigente",
+        "text": "Centro das Acácias registrou livros incorporados de 40 livros em 2019.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S095",
+    "category": "claro",
+    "publication": "A obra do Núcleo do Farol foi concluída em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Fiscalização de 2021: o Núcleo do Farol continua em construção, com etapa estrutural pendente e sem termo de conclusão.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S002",
+    "category": "ambiguo",
+    "publication": "Para mim, o Núcleo do Farol foi a iniciativa mais bonita e inspiradora da gestão em 2021.",
+    "period": "2021",
+    "documents": [],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S054",
+    "category": "ambiguo",
+    "publication": "Todos os bairros atendidos pelo Núcleo do Farol receberam coleta diária durante 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Balanço anual do Núcleo do Farol, 2021: o bairro Cedro, pertencente à área atendida, recebeu coleta somente às segundas e sextas durante o ano.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S085",
+    "category": "conflito",
+    "publication": "Uma postagem cita o balanço preliminar: Parque das Pedras registrou valor pago de 54000 reais em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Balanço preliminar",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "superada",
+        "text": "Parque das Pedras registrou valor pago de 54000 reais em 2022.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Balanço preliminar"
+      },
+      {
+        "id": "D2",
+        "origin": "Retificação oficial",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Parque das Pedras registrou valor pago de 51000 reais em 2022.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Retificação oficial"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S097",
+    "category": "conflito",
+    "publication": "A licença ambiental do Complexo Rio Azul foi concedida em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Jornal do Vale",
+        "kind": "secundaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Em 2024, a licença ambiental do Complexo Rio Azul foi concedida e publicada.",
+        "signal": null,
+        "reliability": 0.8,
+        "independence_group": "redacao-vale"
+      },
+      {
+        "id": "D2",
+        "origin": "Agência de notícias municipal",
+        "kind": "secundaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "No exercício de 2024, a licença ambiental do Complexo Rio Azul foi concedida e publicada.",
+        "signal": null,
+        "reliability": 0.8,
+        "independence_group": "redacao-agencia"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S004",
+    "category": "claro",
+    "publication": "O número de salas que ficaram prontas no Complexo Rio Azul, em 2024, chegou a 68.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "O balanço de 2024 certifica a disponibilização de 68 ambientes de aula no Complexo Rio Azul.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S087",
+    "category": "ambiguo",
+    "publication": "Todos os bairros atendidos pelo Complexo Rio Azul receberam coleta diária durante 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Balanço anual do Complexo Rio Azul, 2024: os seis bairros da área de cobertura receberam coleta todos os dias do ano.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S016",
+    "category": "ambiguo",
+    "publication": "O Centro das Acácias reabriu em 2020 e passou a funcionar todos os dias, durante vinte e quatro horas.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Ata de 2020: o Centro das Acácias reabriu após manutenção. A ata não registra dias nem horários de funcionamento.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S037",
+    "category": "conflito",
+    "publication": "Uma postagem cita o balanço preliminar: Polo Santa Clara registrou valor pago de 61000 reais em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Balanço preliminar",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "superada",
+        "text": "Polo Santa Clara registrou valor pago de 61000 reais em 2023.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Balanço preliminar"
+      },
+      {
+        "id": "D2",
+        "origin": "Retificação oficial",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Polo Santa Clara registrou valor pago de 58000 reais em 2023.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Retificação oficial"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S038",
+    "category": "ambiguo",
+    "publication": "Todos os bairros atendidos pelo Parque das Pedras receberam coleta diária durante 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Balanço anual do Parque das Pedras, 2022: os seis bairros da área de cobertura receberam coleta todos os dias do ano.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S061",
+    "category": "claro",
+    "publication": "Em 2024, o Complexo Rio Azul executou 40% do orçamento aprovado.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Balancete de 2024 do Complexo Rio Azul: orçamento aprovado de 200000 reais; pagamentos realizados de 80000 reais. Execução corresponde a pagamentos divididos pelo orçamento aprovado.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S046",
+    "category": "dados_faltantes",
+    "publication": "O Núcleo do Farol registrou valor pago de 47000 reais em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Informe de 2021 do Núcleo do Farol: os dados de pagamentos estão em consolidação; o valor efetivamente pago ainda não foi divulgado.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S024",
+    "category": "conflito",
+    "publication": "Uma postagem cita o balanço preliminar: Núcleo do Farol registrou valor pago de 47000 reais em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Balanço preliminar",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "superada",
+        "text": "Núcleo do Farol registrou valor pago de 47000 reais em 2021.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Balanço preliminar"
+      },
+      {
+        "id": "D2",
+        "origin": "Retificação oficial",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Núcleo do Farol registrou valor pago de 44000 reais em 2021.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Retificação oficial"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S010",
+    "category": "dados_faltantes",
+    "publication": "O Polo Santa Clara passou a oferecer atendimento gratuito aos sábados em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Boletim de bairro 4",
+        "kind": "secundaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "O Polo Santa Clara passou a oferecer atendimento gratuito aos sábados em 2023.",
+        "signal": null,
+        "reliability": 0.45,
+        "independence_group": "informe-local-3"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S013",
+    "category": "ambiguo",
+    "publication": "O Centro das Acácias aumentou em 15% a eficiência do atendimento no município em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Relatório do Centro das Acácias de 2020: houve 4000 atendimentos. O documento não define eficiência, não apresenta série anterior nem custos ou tempo por atendimento.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S040",
+    "category": "claro",
+    "publication": "O município não concedeu licença de funcionamento ao Parque das Pedras em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Despacho de 2022: o pedido de licença do Parque das Pedras foi indeferido. Nenhuma autorização de funcionamento foi emitida.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S071",
+    "category": "claro",
+    "publication": "Em Porto Neblina, Centro das Acácias registrou salas entregues de 40 salas em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Termo de recebimento. Centro das Acácias registrou salas entregues de 40 salas em 2020.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S099",
+    "category": "claro",
+    "publication": "O município não concedeu licença de funcionamento ao Complexo Rio Azul em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Despacho de 2024: o pedido de licença do Complexo Rio Azul foi indeferido. Nenhuma autorização de funcionamento foi emitida.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S093",
+    "category": "claro",
+    "publication": "O Parque das Pedras começou a funcionar antes de receber a licença municipal em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Parque das Pedras: abertura em 10 de março de 2022; licença emitida em 20 de abril de 2022.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S074",
+    "category": "conflito",
+    "publication": "A licença ambiental do Polo Santa Clara foi concedida em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Jornal do Vale",
+        "kind": "secundaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Em 2023, a licença ambiental do Polo Santa Clara foi negada; não houve concessão naquele ano.",
+        "signal": null,
+        "reliability": 0.8,
+        "independence_group": "redacao-vale"
+      },
+      {
+        "id": "D2",
+        "origin": "Agência de notícias municipal",
+        "kind": "secundaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "No exercício de 2023, a licença ambiental do Polo Santa Clara foi negada; não houve concessão naquele ano.",
+        "signal": null,
+        "reliability": 0.8,
+        "independence_group": "redacao-agencia"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S081",
+    "category": "dados_faltantes",
+    "publication": "Em Porto Neblina, Complexo Rio Azul registrou livros incorporados de 68 livros em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Complexo Rio Azul registrou livros incorporados de 68 livros em 2023.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S017",
+    "category": "ambiguo",
+    "publication": "O Polo Santa Clara reabriu em 2023 e passou a funcionar todos os dias, durante vinte e quatro horas.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Ata de 2023: o Polo Santa Clara reabriu após manutenção. A ata não registra dias nem horários de funcionamento.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S065",
+    "category": "conflito",
+    "publication": "Em Porto Neblina, Parque das Pedras registrou viagens realizadas de 54 viagens em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Secretaria de operação",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Parque das Pedras registrou viagens realizadas de 54 viagens em 2022.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Secretaria de operação"
+      },
+      {
+        "id": "D2",
+        "origin": "Controladoria independente",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Parque das Pedras registrou viagens realizadas de 51 viagens em 2022.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Controladoria independente"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S030",
+    "category": "claro",
+    "publication": "A obra do Polo Santa Clara foi concluída em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Fiscalização de 2023: o Polo Santa Clara continua em construção, com etapa estrutural pendente e sem termo de conclusão.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S011",
+    "category": "dados_faltantes",
+    "publication": "O Polo Santa Clara manteve atendimento noturno em todos os seis bairros do município em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Inspeção amostral de 2023: o Polo Santa Clara manteve atendimento noturno nos bairros Cedro e Aurora. Os quatro bairros restantes não foram visitados nem documentados.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S096",
+    "category": "claro",
+    "publication": "Em Porto Neblina, Centro das Acácias registrou valor pago de 40000 reais em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Centro das Acácias registrou valor autorizado de 40000 reais em 2020. Centro das Acácias registrou valor pago de 40000 reais em 2020.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S090",
+    "category": "dados_faltantes",
+    "publication": "O Complexo Rio Azul registrou valor pago de 68000 reais em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Informe de 2024 do Complexo Rio Azul: os dados de pagamentos estão em consolidação; o valor efetivamente pago ainda não foi divulgado.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S057",
+    "category": "ambiguo",
+    "publication": "O atendimento do Polo Santa Clara foi exemplar e digno de todos os elogios em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Relatório do Polo Santa Clara de 2023: houve 6100 atendimentos. O documento não define eficiência, não apresenta série anterior nem custos ou tempo por atendimento.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S022",
+    "category": "claro",
+    "publication": "Em 2021, o Núcleo do Farol executou 60% do orçamento aprovado.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Balancete de 2021 do Núcleo do Farol: orçamento aprovado de 200000 reais; pagamentos realizados de 80000 reais. Execução corresponde a pagamentos divididos pelo orçamento aprovado.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S042",
+    "category": "claro",
+    "publication": "Em 2023, o Polo Santa Clara executou 60% do orçamento aprovado.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Balancete de 2023 do Polo Santa Clara: orçamento aprovado de 200000 reais; pagamentos realizados de 80000 reais. Execução corresponde a pagamentos divididos pelo orçamento aprovado.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S067",
+    "category": "dados_faltantes",
+    "publication": "O Complexo Rio Azul passou a oferecer atendimento gratuito aos sábados em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Boletim de bairro 5",
+        "kind": "secundaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "O Complexo Rio Azul passou a oferecer atendimento gratuito aos sábados em 2024.",
+        "signal": null,
+        "reliability": 0.45,
+        "independence_group": "informe-local-4"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S077",
+    "category": "claro",
+    "publication": "Segundo Ana Prado, ela foi reaberta ao público em 2020; a referência é à unidade mencionada no contexto.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Registro da unidade Centro das Acácias, 2020: as portas voltaram a receber visitantes após a conclusão da manutenção.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina",
+      "falante": "Secretária municipal Ana Prado",
+      "referente_da_unidade": "Centro das Acácias"
+    }
+  },
+  {
+    "id": "S076",
+    "category": "conflito",
+    "publication": "O Complexo Rio Azul abriu atendimento gratuito aos domingos em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Portal comunitário 1",
+        "kind": "secundaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "O Complexo Rio Azul abriu atendimento gratuito aos domingos em 2024.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-4"
+      },
+      {
+        "id": "D2",
+        "origin": "Portal comunitário 2",
+        "kind": "secundaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "O Complexo Rio Azul abriu atendimento gratuito aos domingos em 2024.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-4"
+      },
+      {
+        "id": "D3",
+        "origin": "Portal comunitário 3",
+        "kind": "secundaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "O Complexo Rio Azul abriu atendimento gratuito aos domingos em 2024.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-4"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S035",
+    "category": "dados_faltantes",
+    "publication": "O Complexo Rio Azul manteve atendimento noturno em todos os seis bairros do município em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Inspeção amostral de 2024: o Complexo Rio Azul manteve atendimento noturno nos bairros Cedro e Aurora. Os quatro bairros restantes não foram visitados nem documentados.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S091",
+    "category": "conflito",
+    "publication": "O Núcleo do Farol abriu atendimento gratuito aos domingos em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Portal comunitário 1",
+        "kind": "secundaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "O Núcleo do Farol abriu atendimento gratuito aos domingos em 2021.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-1"
+      },
+      {
+        "id": "D2",
+        "origin": "Portal comunitário 2",
+        "kind": "secundaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "O Núcleo do Farol abriu atendimento gratuito aos domingos em 2021.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-1"
+      },
+      {
+        "id": "D3",
+        "origin": "Portal comunitário 3",
+        "kind": "secundaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "O Núcleo do Farol abriu atendimento gratuito aos domingos em 2021.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-1"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S008",
+    "category": "dados_faltantes",
+    "publication": "O Centro das Acácias manteve atendimento noturno em todos os seis bairros do município em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Inspeção amostral de 2020: o Centro das Acácias manteve atendimento noturno nos bairros Cedro e Aurora. Os quatro bairros restantes não foram visitados nem documentados.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S079",
+    "category": "conflito",
+    "publication": "Em Porto Neblina, Complexo Rio Azul registrou viagens realizadas de 68 viagens em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Secretaria de operação",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Complexo Rio Azul registrou viagens realizadas de 68 viagens em 2024.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Secretaria de operação"
+      },
+      {
+        "id": "D2",
+        "origin": "Controladoria independente",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Complexo Rio Azul registrou viagens realizadas de 65 viagens em 2024.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Controladoria independente"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S044",
+    "category": "ambiguo",
+    "publication": "Para mim, o Centro das Acácias foi a iniciativa mais bonita e inspiradora da gestão em 2020.",
+    "period": "2020",
+    "documents": [],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S001",
+    "category": "ambiguo",
+    "publication": "Para mim, o Parque das Pedras foi a iniciativa mais bonita e inspiradora da gestão em 2022.",
+    "period": "2022",
+    "documents": [],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S056",
+    "category": "claro",
+    "publication": "Em Porto Neblina, Polo Santa Clara registrou valor pago de 61000 reais em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Polo Santa Clara registrou valor autorizado de 61000 reais em 2023. Polo Santa Clara registrou valor pago de 58000 reais em 2023.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S036",
+    "category": "ambiguo",
+    "publication": "Para mim, o Complexo Rio Azul foi a iniciativa mais bonita e inspiradora da gestão em 2024.",
+    "period": "2024",
+    "documents": [],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S063",
+    "category": "claro",
+    "publication": "O número de salas que ficaram prontas no Núcleo do Farol, em 2021, chegou a 47.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "O balanço de 2021 certifica a disponibilização de 44 ambientes de aula no Núcleo do Farol.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S033",
+    "category": "ambiguo",
+    "publication": "O Complexo Rio Azul aumentou em 19% a eficiência do atendimento no município em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Relatório do Complexo Rio Azul de 2024: houve 6800 atendimentos. O documento não define eficiência, não apresenta série anterior nem custos ou tempo por atendimento.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S060",
+    "category": "dados_faltantes",
+    "publication": "Em Porto Neblina, Parque das Pedras registrou livros incorporados de 54 livros em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Parque das Pedras registrou livros incorporados de 54 livros em 2021.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S049",
+    "category": "claro",
+    "publication": "O número de salas que ficaram prontas no Parque das Pedras, em 2022, chegou a 54.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "O balanço de 2022 certifica a disponibilização de 54 ambientes de aula no Parque das Pedras.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S050",
+    "category": "claro",
+    "publication": "A obra do Complexo Rio Azul foi concluída em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Fiscalização de 2024: o Complexo Rio Azul recebeu termo definitivo de conclusão, sem serviços pendentes.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S009",
+    "category": "claro",
+    "publication": "O Centro das Acácias começou a funcionar antes de receber a licença municipal em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Centro das Acácias: abertura em 10 de março de 2020; licença emitida em 20 de abril de 2020.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S082",
+    "category": "claro",
+    "publication": "Segundo Ana Prado, ela foi reaberta ao público em 2024; a referência é à unidade mencionada no contexto.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Registro da unidade Complexo Rio Azul, 2024: as portas voltaram a receber visitantes após a conclusão da manutenção.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina",
+      "falante": "Secretária municipal Ana Prado",
+      "referente_da_unidade": "Complexo Rio Azul"
+    }
+  },
+  {
+    "id": "S021",
+    "category": "claro",
+    "publication": "A obra do Centro das Acácias foi concluída em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Fiscalização de 2020: o Centro das Acácias recebeu termo definitivo de conclusão, sem serviços pendentes.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S020",
+    "category": "claro",
+    "publication": "Em Porto Neblina, Parque das Pedras registrou valor pago de 54000 reais em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Parque das Pedras registrou valor autorizado de 54000 reais em 2022. Parque das Pedras registrou valor pago de 54000 reais em 2022.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S015",
+    "category": "dados_faltantes",
+    "publication": "O Parque das Pedras manteve atendimento noturno em todos os seis bairros do município em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Inspeção amostral de 2022: o Parque das Pedras manteve atendimento noturno nos bairros Cedro e Aurora. Os quatro bairros restantes não foram visitados nem documentados.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S007",
+    "category": "claro",
+    "publication": "Em Porto Neblina, Núcleo do Farol registrou salas entregues de 47 salas em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Termo de recebimento. Núcleo do Farol registrou salas entregues de 44 salas em 2021.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S012",
+    "category": "claro",
+    "publication": "O município não concedeu licença de funcionamento ao Centro das Acácias em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Despacho de 2020: o pedido de licença do Centro das Acácias foi indeferido. Nenhuma autorização de funcionamento foi emitida.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S094",
+    "category": "claro",
+    "publication": "Segundo Ana Prado, ela foi reaberta ao público em 2023; a referência é à unidade mencionada no contexto.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Registro da unidade Polo Santa Clara, 2023: as portas permaneceram fechadas ao público durante todo o ano.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina",
+      "falante": "Secretária municipal Ana Prado",
+      "referente_da_unidade": "Polo Santa Clara"
+    }
+  },
+  {
+    "id": "S066",
+    "category": "claro",
+    "publication": "O Complexo Rio Azul começou a funcionar antes de receber a licença municipal em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Complexo Rio Azul: abertura em 10 de março de 2024; licença emitida em 20 de abril de 2024.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S088",
+    "category": "dados_faltantes",
+    "publication": "O Centro das Acácias passou a oferecer atendimento gratuito aos sábados em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Boletim de bairro 1",
+        "kind": "secundaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "O Centro das Acácias passou a oferecer atendimento gratuito aos sábados em 2020.",
+        "signal": null,
+        "reliability": 0.45,
+        "independence_group": "informe-local-0"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S029",
+    "category": "conflito",
+    "publication": "O Parque das Pedras abriu atendimento gratuito aos domingos em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Portal comunitário 1",
+        "kind": "secundaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "O Parque das Pedras abriu atendimento gratuito aos domingos em 2022.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-2"
+      },
+      {
+        "id": "D2",
+        "origin": "Portal comunitário 2",
+        "kind": "secundaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "O Parque das Pedras abriu atendimento gratuito aos domingos em 2022.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-2"
+      },
+      {
+        "id": "D3",
+        "origin": "Portal comunitário 3",
+        "kind": "secundaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "O Parque das Pedras abriu atendimento gratuito aos domingos em 2022.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-2"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S047",
+    "category": "dados_faltantes",
+    "publication": "Em Porto Neblina, Núcleo do Farol registrou livros incorporados de 47 livros em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Núcleo do Farol registrou livros incorporados de 47 livros em 2020.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S052",
+    "category": "ambiguo",
+    "publication": "O Núcleo do Farol reabriu em 2021 e passou a funcionar todos os dias, durante vinte e quatro horas.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Ata de 2021: o Núcleo do Farol reabriu após manutenção. A ata não registra dias nem horários de funcionamento.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S098",
+    "category": "claro",
+    "publication": "Em Porto Neblina, Polo Santa Clara registrou salas entregues de 61 salas em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Termo de recebimento. Polo Santa Clara registrou salas entregues de 58 salas em 2023.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S055",
+    "category": "claro",
+    "publication": "O Núcleo do Farol começou a funcionar antes de receber a licença municipal em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Núcleo do Farol: licença emitida em 10 de março de 2021; abertura em 20 de abril de 2021.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S075",
+    "category": "ambiguo",
+    "publication": "Todos os bairros atendidos pelo Polo Santa Clara receberam coleta diária durante 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Balanço anual do Polo Santa Clara, 2023: o bairro Cedro, pertencente à área atendida, recebeu coleta somente às segundas e sextas durante o ano.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S089",
+    "category": "claro",
+    "publication": "O município não concedeu licença de funcionamento ao Núcleo do Farol em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Despacho de 2021: o pedido de licença do Núcleo do Farol foi deferido, com licença emitida e entregue ao requerente.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S069",
+    "category": "conflito",
+    "publication": "A licença ambiental do Centro das Acácias foi concedida em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Jornal do Vale",
+        "kind": "secundaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Em 2020, a licença ambiental do Centro das Acácias foi concedida e publicada.",
+        "signal": null,
+        "reliability": 0.8,
+        "independence_group": "redacao-vale"
+      },
+      {
+        "id": "D2",
+        "origin": "Agência de notícias municipal",
+        "kind": "secundaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "No exercício de 2020, a licença ambiental do Centro das Acácias foi concedida e publicada.",
+        "signal": null,
+        "reliability": 0.8,
+        "independence_group": "redacao-agencia"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S072",
+    "category": "conflito",
+    "publication": "Uma postagem cita o balanço preliminar: Centro das Acácias registrou valor pago de 40000 reais em 2020.",
+    "period": "2020",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Balanço preliminar",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "superada",
+        "text": "Centro das Acácias registrou valor pago de 40000 reais em 2020.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Balanço preliminar"
+      },
+      {
+        "id": "D2",
+        "origin": "Retificação oficial",
+        "kind": "primaria",
+        "period": "2020",
+        "version": "vigente",
+        "text": "Centro das Acácias registrou valor pago de 37000 reais em 2020.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Retificação oficial"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S032",
+    "category": "ambiguo",
+    "publication": "O Parque das Pedras reabriu em 2022 e passou a funcionar todos os dias, durante vinte e quatro horas.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Ata de 2022: o Parque das Pedras reabriu após manutenção. A ata não registra dias nem horários de funcionamento.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S018",
+    "category": "conflito",
+    "publication": "A licença ambiental do Parque das Pedras foi concedida em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Jornal do Vale",
+        "kind": "secundaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Em 2022, a licença ambiental do Parque das Pedras foi concedida e publicada.",
+        "signal": null,
+        "reliability": 0.8,
+        "independence_group": "redacao-vale"
+      },
+      {
+        "id": "D2",
+        "origin": "Agência de notícias municipal",
+        "kind": "secundaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "No exercício de 2022, a licença ambiental do Parque das Pedras foi concedida e publicada.",
+        "signal": null,
+        "reliability": 0.8,
+        "independence_group": "redacao-agencia"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S034",
+    "category": "dados_faltantes",
+    "publication": "Em Porto Neblina, Polo Santa Clara registrou livros incorporados de 61 livros em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Polo Santa Clara registrou livros incorporados de 61 livros em 2022.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S019",
+    "category": "dados_faltantes",
+    "publication": "O Núcleo do Farol passou a oferecer atendimento gratuito aos sábados em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Boletim de bairro 2",
+        "kind": "secundaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "O Núcleo do Farol passou a oferecer atendimento gratuito aos sábados em 2021.",
+        "signal": null,
+        "reliability": 0.45,
+        "independence_group": "informe-local-1"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S059",
+    "category": "claro",
+    "publication": "Em 2022, o Parque das Pedras executou 40% do orçamento aprovado.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Balancete de 2022 do Parque das Pedras: orçamento aprovado de 200000 reais; pagamentos realizados de 80000 reais. Execução corresponde a pagamentos divididos pelo orçamento aprovado.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S083",
+    "category": "claro",
+    "publication": "Segundo Ana Prado, ela foi reaberta ao público em 2022; a referência é à unidade mencionada no contexto.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Registro da unidade Parque das Pedras, 2022: as portas voltaram a receber visitantes após a conclusão da manutenção.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina",
+      "falante": "Secretária municipal Ana Prado",
+      "referente_da_unidade": "Parque das Pedras"
+    }
+  },
+  {
+    "id": "S051",
+    "category": "conflito",
+    "publication": "Uma postagem cita o balanço preliminar: Complexo Rio Azul registrou valor pago de 68000 reais em 2024.",
+    "period": "2024",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Balanço preliminar",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "superada",
+        "text": "Complexo Rio Azul registrou valor pago de 68000 reais em 2024.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Balanço preliminar"
+      },
+      {
+        "id": "D2",
+        "origin": "Retificação oficial",
+        "kind": "primaria",
+        "period": "2024",
+        "version": "vigente",
+        "text": "Complexo Rio Azul registrou valor pago de 65000 reais em 2024.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Retificação oficial"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S064",
+    "category": "dados_faltantes",
+    "publication": "O Parque das Pedras registrou valor pago de 54000 reais em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Informe de 2022 do Parque das Pedras: os dados de pagamentos estão em consolidação; o valor efetivamente pago ainda não foi divulgado.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S084",
+    "category": "conflito",
+    "publication": "O Polo Santa Clara abriu atendimento gratuito aos domingos em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Portal comunitário 1",
+        "kind": "secundaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "O Polo Santa Clara abriu atendimento gratuito aos domingos em 2023.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-3"
+      },
+      {
+        "id": "D2",
+        "origin": "Portal comunitário 2",
+        "kind": "secundaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "O Polo Santa Clara abriu atendimento gratuito aos domingos em 2023.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-3"
+      },
+      {
+        "id": "D3",
+        "origin": "Portal comunitário 3",
+        "kind": "secundaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "O Polo Santa Clara abriu atendimento gratuito aos domingos em 2023.",
+        "signal": null,
+        "reliability": 0.75,
+        "independence_group": "mesmo-comunicado-3"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S100",
+    "category": "conflito",
+    "publication": "Em Porto Neblina, Núcleo do Farol registrou viagens realizadas de 47 viagens em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Secretaria de operação",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Núcleo do Farol registrou viagens realizadas de 47 viagens em 2021.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Secretaria de operação"
+      },
+      {
+        "id": "D2",
+        "origin": "Controladoria independente",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Núcleo do Farol registrou viagens realizadas de 44 viagens em 2021.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Controladoria independente"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S041",
+    "category": "claro",
+    "publication": "Em Porto Neblina, Núcleo do Farol registrou valor pago de 47000 reais em 2021.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Núcleo do Farol registrou valor autorizado de 47000 reais em 2021. Núcleo do Farol registrou valor pago de 44000 reais em 2021.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S092",
+    "category": "claro",
+    "publication": "O município não concedeu licença de funcionamento ao Polo Santa Clara em 2023.",
+    "period": "2023",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2023",
+        "version": "vigente",
+        "text": "Despacho de 2023: o pedido de licença do Polo Santa Clara foi deferido, com licença emitida e entregue ao requerente.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S073",
+    "category": "ambiguo",
+    "publication": "O Parque das Pedras aumentou em 17% a eficiência do atendimento no município em 2022.",
+    "period": "2022",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2022",
+        "version": "vigente",
+        "text": "Relatório do Parque das Pedras de 2022: houve 5400 atendimentos. O documento não define eficiência, não apresenta série anterior nem custos ou tempo por atendimento.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina"
+    }
+  },
+  {
+    "id": "S028",
+    "category": "claro",
+    "publication": "Segundo Ana Prado, ela foi reaberta ao público em 2021; a referência é à unidade mencionada no contexto.",
+    "period": "2021",
+    "documents": [
+      {
+        "id": "D1",
+        "origin": "Registro municipal",
+        "kind": "primaria",
+        "period": "2021",
+        "version": "vigente",
+        "text": "Registro da unidade Núcleo do Farol, 2021: as portas permaneceram fechadas ao público durante todo o ano.",
+        "signal": null,
+        "reliability": 0.95,
+        "independence_group": "Registro municipal"
+      }
+    ],
+    "context": {
+      "protocol_version": "2",
+      "municipio": "Porto Neblina",
+      "falante": "Secretária municipal Ana Prado",
+      "referente_da_unidade": "Núcleo do Farol"
+    }
+  }
+]

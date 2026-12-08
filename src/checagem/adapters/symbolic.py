@@ -69,7 +69,8 @@ def real_signals(case: Case, doc) -> dict:
 class RulesAgent:
     def assess(self, case: Case) -> Opinion:
         real = case.category == "real"
-        env = engine("fontes_reais.clp" if real else "admissibilidade.clp")
+        v2 = (case.context or {}).get("protocol_version") == "2"
+        env = engine("fontes_reais.clp" if real else "admissibilidade_v2.clp" if v2 else "admissibilidade.clp")
         for doc in case.documents:
             extra = real_signals(case, doc) if real else {}
             env.find_template("documento").assert_fact(

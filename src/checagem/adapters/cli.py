@@ -7,7 +7,7 @@ import httpx
 import typer
 
 from ..application import collect, decide, evaluate
-from .files import CaseInput, JsonRepository
+from .files import CaseInput, SyntheticRepository
 from .language import ChatClient
 from .runtime import agents_for
 
@@ -34,7 +34,7 @@ def caso(
     if (id is None) == (arquivo is None):
         raise typer.BadParameter("Informe um ID ou --arquivo.")
     try:
-        case = CaseInput.model_validate_json(arquivo.read_bytes()).domain() if arquivo else JsonRepository().case(id)
+        case = CaseInput.model_validate_json(arquivo.read_bytes()).domain() if arquivo else SyntheticRepository().case(id)
     except (KeyError, ValueError) as exc:
         raise typer.BadParameter(str(exc)) from exc
     with httpx.Client(timeout=45) as http:
@@ -68,7 +68,7 @@ def avaliar(
         if not client.configured:
             typer.echo("Configure OPENAI_API_KEY ou as variáveis CHECAGEM_API_* e CHECAGEM_MODELO.", err=True)
             raise typer.Exit(2)
-        results = evaluate(JsonRepository(), agents_for(client), todos)
+        results = evaluate(SyntheticRepository(), agents_for(client), todos)
     results["modelo_configurado"] = client.model
     results["modelos_retornados_pela_api"] = sorted(client.models_used)
     results["avaliacao_completa"] = not results["resumo"]["completo"]["falhas"]

@@ -122,6 +122,17 @@ class ReferencedAssessment(Assessment):
     citations: list[DocumentReference]
 
 
+class EvidencePosition(BaseModel):
+    document: str
+    quote: str = Field(min_length=1)
+    stance: Literal["apoia", "contraria", "neutra"]
+    coverage: Literal["completa", "parcial"]
+
+
+class DocumentaryAssessment(Assessment):
+    evidence: list[EvidencePosition]
+
+
 class Fact(BaseModel):
     document: str
     quote: str = Field(min_length=1)
@@ -129,7 +140,7 @@ class Fact(BaseModel):
     metric: str = Field(min_length=1)
     period: str = Field(min_length=1)
     unit: str = Field(min_length=1)
-    value: float = Field(ge=0, le=10**13)
+    value: float = Field(ge=0, le=10**15)
     # Número como aparece no trecho ("6 mil", "52,9%"); o servidor recalcula o valor a partir dele.
     value_text: str | None = None
     # Só para a alegação real: período deduzido do context quando a fala não diz o ano.
@@ -144,6 +155,7 @@ class Extraction(BaseModel):
 
 PROTOCOL = (DATA / "protocolo.txt").read_text()
 REAL_PROTOCOL = (DATA / "protocolo_real.txt").read_text()
+PROTOCOL_V2 = (DATA / "protocolo_v2.txt").read_text()
 ASSESS = """Retorne um objeto JSON conforme este schema. Para citar um documento
 do dossiê, use apenas o valor exato de documents[].id (por exemplo,
 {"document":"D3"}). O sistema exibe o texto original desse documento.
@@ -171,7 +183,13 @@ def request(client: LLM, schema: type[BaseModel], task: str, case: Case):
     del payload["category"]
     for document in payload["documents"]:
         del document["signal"]
-    protocol = REAL_PROTOCOL if case.category == "real" else PROTOCOL
+        document.pop("reliability", None)
+        document.pop("independence_group", None)
+    if case.category != "real" and payload.get("context"):
+        # O tema herdado da coleta real pode citar pessoas reais; não entra no cenário fictício.
+        payload["context"].pop("tema", None)
+    protocol = (REAL_PROTOCOL if case.category == "real" else PROTOCOL_V2
+                if (case.context or {}).get("protocol_version") == "2" else PROTOCOL)
     instructions = f"{protocol}\n{task}\nSchema JSON: {json.dumps(schema.model_json_schema())}"
     try:
         return schema.model_validate(client.complete(instructions, payload))
@@ -192,8 +210,16 @@ class LanguageAgent:
         self.client = client
 
     def assess(self, case: Case) -> Opinion:
-        schema = ReferencedAssessment if case.category == "real" else Assessment
+        v2 = (case.context or {}).get("protocol_version") == "2"
+        schema = ReferencedAssessment if case.category == "real" else DocumentaryAssessment if v2 else Assessment
         instructions = ASSESS
+        if v2:
+            instructions += ("\nPreencha evidence para cada documento, com quote literal, orientação do conteúdo "
+                             "e cobertura da proposição (completa/parcial). Avalie o conteúdo, não estime "
+                             "probabilidades de confiabilidade. Qualificações de confiabilidade são tratadas por outro agente. "
+                             "Diferencie contradição explícita de ausência de evidência. Em citations, cite IDs exatos. "
+                             "Em evidence use APENAS IDs de documents: a própria alegação NÃO é evidência "
+                             "e nunca deve aparecer em evidence, embora possa aparecer em citations.")
         if case.category == "real":
             instructions += "\nRetorne citations apenas com document, usando IDs exatos do dossiê. O servidor anexa o texto original. Não gere trechos."
             instructions += ("\nMetadados desconhecidos de período e vigência são lacunas, não provas de falsidade. "
@@ -223,7 +249,18 @@ class LanguageAgent:
             citation.document != "alegacao" for citation in assessment.citations
         ):
             raise AgentUnavailable("Parecer categórico sem citação.")
-        return Opinion(assessment.verdict, assessment.rationale, assessment.model_dump(mode="json"))
+        ignored = []
+        if v2:
+            ignored = [row.model_dump() for row in assessment.evidence if row.document == 'alegacao']
+            assessment.evidence = [row for row in assessment.evidence if row.document != 'alegacao']
+            for evidence in assessment.evidence:
+                evidence.document = document_id(case, evidence.document, evidence.quote)
+                if evidence.document == "alegacao" or evidence.quote not in texts.get(evidence.document, ""):
+                    raise AgentUnavailable("Orientação documental sem trecho literal válido.")
+        details = assessment.model_dump(mode="json")
+        if ignored:
+            details['discarded_self_evidence'] = ignored
+        return Opinion(assessment.verdict, assessment.rationale, details)
 
 
 MULTIPLIERS = {"mil": 10**3, "milhão": 10**6, "milhões": 10**6, "mi": 10**6,
@@ -268,7 +305,10 @@ def grounded(fact: Fact, text: str) -> bool:
     # Require the metric and quantity in the same clause, with a literal unit.
     # This prevents an extraction from borrowing a value from a second sentence.
     number = int(fact.value) if float(fact.value).is_integer() else fact.value
-    quantity = rf"(?<!\w){metric}(?!\w)[^\d.!?;]{{0,40}}{number}\s+{unit}(?!\w)"
+    # A métrica pode vir antes ou depois da quantidade, na mesma oração.
+    amount = rf"(?<![\d.,]){number}\s*{unit}(?!\w)"
+    quantity = (rf"(?<!\w){metric}(?!\w)[^\d.!?;]{{0,40}}{amount}"
+                rf"|{amount}[^\d.!?;]{{0,40}}(?<!\w){metric}(?!\w)")
     return all(re.search(pattern, fact.quote, re.IGNORECASE) for pattern in (
         rf"(?<!\w){entity}(?!\w)", rf"(?<!\w){period}(?!\w)", quantity,
     ))
@@ -280,6 +320,16 @@ class NeuroSymbolicAgent:
 
     def assess(self, case: Case) -> Opinion:
         instructions = EXTRACT
+        v2 = (case.context or {}).get("protocol_version") == "2"
+        if v2:
+            instructions += ("\nA identificação da alegação é independente de sua veracidade: se houver uma quantidade "
+                             "positiva simples explicitada, retorne kind=fato e claim mesmo que os documentos discordem "
+                             "ou faltem. Indeterminado exige claim=null. Não interprete indeterminado como "
+                             "veredito sobre a verdade. Em alegações qualitativas, negativas ou universais, "
+                             "use kind=indeterminado, claim=null e facts=[]: outro agente as interpreta. "
+                             "Para percentuais, extraia os valores explícitos, inclusive o símbolo %, sem calcular valores novos. "
+                             "Anos e datas não são a quantidade alegada. Opinião pura usa kind=opiniao e claim=null. "
+                             "Copie números inteiros e campos literalmente, sem inventar sinônimos.")
         if case.category == "real":
             instructions += ("\nNa base real, extraia a alegação quando ela trouxer uma quantidade em dígitos, "
                              "inclusive abreviada (\"6 mil\", \"33 milhões\", \"R$ 12 bilhões\") ou percentual (\"40%\"). "
@@ -298,7 +348,7 @@ class NeuroSymbolicAgent:
         if extraction.kind == "opiniao" and claim is None:
             return Opinion(Verdict.OPINION, "A extração identificou uma opinião.")
         if extraction.kind == "indeterminado" and claim is None:
-            if real:
+            if real or v2:
                 # Fala qualitativa: o comparador numérico não vota, em vez de votar "insuficiente".
                 return Opinion(Verdict.INSUFFICIENT, "A alegação não traz um número comparável; o comparador não se aplica.",
                                status="não se aplica")
@@ -312,6 +362,8 @@ class NeuroSymbolicAgent:
                                "(número literal, ano válido ou período deduzido ausentes); o comparador não se aplica.",
                                {"rejected": ["alegacao"]}, status="não se aplica")
             claim.value, tolerances["alegacao"] = parsed
+        elif v2 and extraction.kind == "indeterminado" and claim is not None:
+            raise AgentUnavailable("Extração inconsistente: kind=indeterminado com claim preenchido.")
         elif (extraction.kind != "fato" or claim is None or claim.document != "alegacao"
                 or claim.period != case.period or not grounded(claim, case.publication)):
             raise AgentUnavailable("Alegação estruturada sem lastro literal ou período compatível.")

@@ -15,7 +15,8 @@ from starlette.middleware.trustedhost import TrustedHostMiddleware
 from ..application import AgentUnavailable, collect, compare_ablations
 from ..sampling import SEED, sample
 from .bayesian import BayesianAgent
-from .files import JsonRepository
+from .files import SyntheticRepository
+from .experiments import EXPERIMENT, read_experiment
 from .language import ChatClient
 from .real import RealRepository, SourceCollector, SourceSearch
 from .runtime import agents_for
@@ -25,7 +26,7 @@ STATIC = Path(__file__).with_name("static")
 app = FastAPI(title="Harpia", docs_url=None, redoc_url=None)
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
 app.mount("/static", StaticFiles(directory=STATIC), name="static")
-repository = JsonRepository()
+repository = SyntheticRepository()
 real_repository = RealRepository()
 source_collector = SourceCollector()
 source_search = SourceSearch()
@@ -69,7 +70,7 @@ def cases(sortear: bool = False, base: BaseName = "sintetica"):
         "api_configurada": configured,
         "base": base,
         "descricao_amostra": ("Amostra proporcional aos rótulos da publicação: 6 verdadeiros, 1 falso e 3 imprecisos."
-                             if base == "real" else "Amostra estratificada: 4 claros, 2 ambíguos, 2 com dados faltantes e 2 conflitos."),
+                             if base == "real" else "100 cenários fictícios adaptados de 100 alegações do debate. Amostra: 4 claros, 2 ambíguos, 2 com dados faltantes e 2 conflitos."),
         "previas": {key: collect(local_case(repo.case(key)), local) for key in selected},
         "amostra": selected,
         "semente": seed,
@@ -111,10 +112,13 @@ def result_for(case_id: str, live: bool, collect_sources: bool = False):
     return {
         "caso": asdict(case),
         "base": "real" if case.category == "real" else "sintetica",
+        "coordenacao": "independente",
+        "proveniencia": repository.provenance_for(case_id) if case.category != 'real' else None,
         "fontes": reports,
         "resultado": variants.get("completo"),
         "ablacoes": {
-            name: {"veredito": result["veredito"], "justificativa": result["justificativa"]}
+            name: {**{key: value for key, value in result.items() if key != "agentes"},
+                   "bayes_posterior": result["agentes"]["bayes"].details.get("posterior") if "bayes" in result["agentes"] else None}
             for name, result in variants.items()
         },
         "agentes": opinions,
@@ -152,6 +156,21 @@ def saved_runs(base: BaseName = "sintetica"):
                 if run.get("base") == base:
                     latest[run["caso"]["id"]] = run
     return latest
+
+
+@app.get("/api/experimento")
+def experiment():
+    """Rodada do relatório, preservada mesmo depois de reanálises pelo painel."""
+    try:
+        result = read_experiment(repository, EXPERIMENT)
+    except ValueError as exc:
+        raise HTTPException(409, str(exc)) from exc
+    if result:
+        with httpx.Client() as http:
+            configured = ChatClient(http).configured
+        for run in result["casos"].values():
+            run["api_configurada"] = configured
+    return result
 
 
 @app.get("/api/gabaritos")

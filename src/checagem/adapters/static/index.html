@@ -10,23 +10,32 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
   <title>Harpia · Checagem multiagente</title>
   <link rel="icon" type="image/svg+xml" href="/static/harpia.svg">
-  <link rel="stylesheet" href="/static/style.css?v=20">
-  <script src="/static/panel.js?v=20" defer></script>
+  <link rel="stylesheet" href="/static/style.css?v=22">
+  <script src="/static/panel.js?v=22" defer></script>
 </head>
 <body>
   <header class="masthead">
-    <div class="masthead-meta"><span>Laboratório multiagente</span><span><span class="environment" id="base-label">Porto Neblina · base sintética</span><button type="button" class="theme-toggle" id="theme-toggle">Tema escuro</button></span></div>
+    <div class="masthead-meta"><span>Laboratório multiagente</span><span><span class="environment" id="base-label">Aurora · cenários adaptados do debate</span><button type="button" class="theme-toggle" id="theme-toggle">Tema escuro</button></span></div>
     <div class="brand"><img class="harpia" src="/static/harpia.svg" alt="">Harpia<span class="mark" aria-hidden="true">✓</span></div>
     <p class="tagline">Olhos de gavião-real sobre o que se diz em público.</p>
   </header>
   <div class="base-selector">
     <label for="dataset">Base de análise</label>
     <select id="dataset">
-      <option value="sintetica">Sintética · 100 casos</option>
+      <option value="sintetica">Adaptada do debate · 100 casos</option>
       <option value="real">Real · 137 checagens</option>
     </select>
     <span id="sample-description"></span>
   </div>
+  <section class="experiment-strip" id="experiment-strip" aria-label="Resultados carregados" hidden>
+    <div><strong id="experiment-title"></strong><p id="experiment-description"></p></div>
+    <label>Resultados
+      <select id="result-source">
+        <option value="experimento">Rodada do relatório</option>
+        <option value="recentes">Análises mais recentes</option>
+      </select>
+    </label>
+  </section>
   <nav class="views" aria-label="Visões do painel">
     <button type="button" data-view="matrix" aria-pressed="true">01 <strong>Matriz de casos</strong></button>
     <button type="button" data-view="detail" aria-pressed="false">02 <strong>Dossiê e decisão</strong></button>
@@ -51,7 +60,7 @@
       <button type="button" id="resample" class="secondary">Sortear amostra</button>
       <span id="sample-seed" class="cell-note"></span>
       <input id="matrix-search" type="search" aria-label="Buscar na matriz" placeholder="Buscar caso ou categoria">
-      <button type="button" class="secondary answer-toggle" id="toggle-answers" aria-pressed="false" aria-controls="matrix-table">
+      <button type="button" class="secondary answer-toggle" id="toggle-answers" data-toggle-answers aria-pressed="false" aria-controls="matrix-table">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z M15 12a3 3 0 1 0-6 0 3 3 0 1 0 6 0Z"/></svg>
         <span>Mostrar gabarito</span>
       </button>
@@ -72,13 +81,26 @@
         <tbody id="matrix-rows"></tbody>
       </table>
     </div>
-    <p class="footnote">A prévia da amostra executa regras e Bayes localmente. "Analisar pendentes" roda só os casos sem análise completa salva; "Reanalisar todos" refaz o recorte inteiro e guarda versões novas. Cada caso usa duas ou três chamadas à API.</p>
+    <p class="footnote">Resultados salvos podem ser consultados sem API. "Analisar pendentes" executa apenas casos sem resultado salvo. "Reanalisar todos" cria novas versões, mantendo a rodada do relatório preservada. Cada caso sintético usa duas chamadas à API.</p>
   </main>
   <main id="ablation" class="overview" hidden>
     <div class="overview-head"><div>
       <div class="eyebrow">03 / EXPERIMENTO DE ABLAÇÃO</div><h2>O que muda ao retirar um agente?</h2>
-      <p>Compare cada veredito com o sistema completo. Os pareceres dos agentes mantidos são reaproveitados.</p>
+      <p>Compare cada remoção com o sistema completo. Todos os pareceres mantidos permanecem idênticos, incluindo Bayes. Apenas o coordenador decide novamente.</p>
     </div></div>
+    <div class="ablation-tools">
+      <label for="ablation-scope">Casos na comparação</label>
+      <select id="ablation-scope">
+        <option value="all">Todos · 100 casos</option>
+        <option value="teste">Recorte de teste · 70 casos</option>
+        <option value="desenvolvimento">Desenvolvimento · 30 casos</option>
+        <option value="sample">Amostra atual · 10 casos</option>
+      </select>
+      <button type="button" class="secondary answer-toggle" data-toggle-answers aria-pressed="false" aria-controls="ablation-content">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z M15 12a3 3 0 1 0-6 0 3 3 0 1 0 6 0Z"/></svg>
+        <span>Mostrar gabarito</span>
+      </button>
+    </div>
     <div id="ablation-content"></div>
   </main>
   <div class="workspace" id="detail" hidden>
@@ -101,6 +123,7 @@
           <span class="eyebrow">A alegação</span>
           <h2 id="claim">Carregando o acervo…</h2>
           <dl id="claim-context" class="claim-context" hidden></dl>
+          <details id="case-provenance" class="case-provenance" hidden></details>
           <div class="hero-actions">
             <button type="button" id="run" disabled>Analisar com API <span aria-hidden="true">↗</span></button>
             <button type="button" class="secondary" id="collect-sources" hidden>Coletar ou atualizar fontes citadas</button>
@@ -119,11 +142,11 @@
         </section>
       </div>
       <section class="jury-section" aria-labelledby="jury-title">
-        <div class="section-heading"><h3 id="jury-title">Como cada agente votou</h3><span id="jury-agreement"></span></div>
+        <div class="section-heading"><h3 id="jury-title">Contribuições dos agentes</h3><span id="jury-agreement"></span></div>
         <ol id="jury" class="jury"></ol>
       </section>
       <section id="claim-temporal" class="claim-temporal" hidden></section>
-      <ol class="decision-flow" id="decision-flow" aria-label="Como a decisão é formada"></ol>
+      <ol class="decision-flow" id="decision-flow" aria-label="Quatro análises independentes e resolução pelo coordenador"></ol>
       <div class="analysis-grid">
         <section aria-labelledby="agents-title">
           <div class="section-heading"><h3 id="agents-title">Pareceres dos agentes</h3><span>04</span></div>

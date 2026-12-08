@@ -1,0 +1,402 @@
+{
+  "S001": {
+    "familia": "opiniao_pura",
+    "particao": "desenvolvimento"
+  },
+  "S002": {
+    "familia": "opiniao_pura",
+    "particao": "desenvolvimento"
+  },
+  "S003": {
+    "familia": "convergencia_independente",
+    "particao": "teste"
+  },
+  "S004": {
+    "familia": "parafrase_entrega",
+    "particao": "teste"
+  },
+  "S005": {
+    "familia": "metrica_sem_valor",
+    "particao": "teste"
+  },
+  "S006": {
+    "familia": "quantificador_universal",
+    "particao": "teste"
+  },
+  "S007": {
+    "familia": "registro_numerico",
+    "particao": "desenvolvimento"
+  },
+  "S008": {
+    "familia": "amostra_incompleta",
+    "particao": "teste"
+  },
+  "S009": {
+    "familia": "cronologia_atos",
+    "particao": "teste"
+  },
+  "S010": {
+    "familia": "fonte_unica_incerta",
+    "particao": "teste"
+  },
+  "S011": {
+    "familia": "amostra_incompleta",
+    "particao": "teste"
+  },
+  "S012": {
+    "familia": "negacao_institucional",
+    "particao": "desenvolvimento"
+  },
+  "S013": {
+    "familia": "conceito_indefinido",
+    "particao": "teste"
+  },
+  "S014": {
+    "familia": "conceito_indefinido",
+    "particao": "teste"
+  },
+  "S015": {
+    "familia": "amostra_incompleta",
+    "particao": "teste"
+  },
+  "S016": {
+    "familia": "composto_parcial",
+    "particao": "teste"
+  },
+  "S017": {
+    "familia": "composto_parcial",
+    "particao": "teste"
+  },
+  "S018": {
+    "familia": "convergencia_independente",
+    "particao": "teste"
+  },
+  "S019": {
+    "familia": "fonte_unica_incerta",
+    "particao": "teste"
+  },
+  "S020": {
+    "familia": "troca_de_metrica",
+    "particao": "teste"
+  },
+  "S021": {
+    "familia": "estado_da_obra",
+    "particao": "teste"
+  },
+  "S022": {
+    "familia": "fracao_percentual",
+    "particao": "desenvolvimento"
+  },
+  "S023": {
+    "familia": "estado_da_obra",
+    "particao": "teste"
+  },
+  "S024": {
+    "familia": "fonte_superada",
+    "particao": "teste"
+  },
+  "S025": {
+    "familia": "primarios_inconciliaveis",
+    "particao": "desenvolvimento"
+  },
+  "S026": {
+    "familia": "composto_parcial",
+    "particao": "teste"
+  },
+  "S027": {
+    "familia": "primarios_inconciliaveis",
+    "particao": "desenvolvimento"
+  },
+  "S028": {
+    "familia": "correferencia",
+    "particao": "teste"
+  },
+  "S029": {
+    "familia": "replicas_circulares",
+    "particao": "teste"
+  },
+  "S030": {
+    "familia": "estado_da_obra",
+    "particao": "teste"
+  },
+  "S031": {
+    "familia": "parafrase_entrega",
+    "particao": "teste"
+  },
+  "S032": {
+    "familia": "composto_parcial",
+    "particao": "teste"
+  },
+  "S033": {
+    "familia": "conceito_indefinido",
+    "particao": "teste"
+  },
+  "S034": {
+    "familia": "periodo_ausente",
+    "particao": "desenvolvimento"
+  },
+  "S035": {
+    "familia": "amostra_incompleta",
+    "particao": "teste"
+  },
+  "S036": {
+    "familia": "opiniao_pura",
+    "particao": "desenvolvimento"
+  },
+  "S037": {
+    "familia": "fonte_superada",
+    "particao": "teste"
+  },
+  "S038": {
+    "familia": "quantificador_universal",
+    "particao": "teste"
+  },
+  "S039": {
+    "familia": "replicas_circulares",
+    "particao": "teste"
+  },
+  "S040": {
+    "familia": "negacao_institucional",
+    "particao": "desenvolvimento"
+  },
+  "S041": {
+    "familia": "troca_de_metrica",
+    "particao": "teste"
+  },
+  "S042": {
+    "familia": "fracao_percentual",
+    "particao": "desenvolvimento"
+  },
+  "S043": {
+    "familia": "troca_de_metrica",
+    "particao": "teste"
+  },
+  "S044": {
+    "familia": "opiniao_pura",
+    "particao": "desenvolvimento"
+  },
+  "S045": {
+    "familia": "cronologia_atos",
+    "particao": "teste"
+  },
+  "S046": {
+    "familia": "metrica_sem_valor",
+    "particao": "teste"
+  },
+  "S047": {
+    "familia": "periodo_ausente",
+    "particao": "desenvolvimento"
+  },
+  "S048": {
+    "familia": "periodo_ausente",
+    "particao": "desenvolvimento"
+  },
+  "S049": {
+    "familia": "parafrase_entrega",
+    "particao": "teste"
+  },
+  "S050": {
+    "familia": "estado_da_obra",
+    "particao": "teste"
+  },
+  "S051": {
+    "familia": "fonte_superada",
+    "particao": "teste"
+  },
+  "S052": {
+    "familia": "composto_parcial",
+    "particao": "teste"
+  },
+  "S053": {
+    "familia": "registro_numerico",
+    "particao": "desenvolvimento"
+  },
+  "S054": {
+    "familia": "quantificador_universal",
+    "particao": "teste"
+  },
+  "S055": {
+    "familia": "cronologia_atos",
+    "particao": "teste"
+  },
+  "S056": {
+    "familia": "troca_de_metrica",
+    "particao": "teste"
+  },
+  "S057": {
+    "familia": "conceito_indefinido",
+    "particao": "teste"
+  },
+  "S058": {
+    "familia": "metrica_sem_valor",
+    "particao": "teste"
+  },
+  "S059": {
+    "familia": "fracao_percentual",
+    "particao": "desenvolvimento"
+  },
+  "S060": {
+    "familia": "periodo_ausente",
+    "particao": "desenvolvimento"
+  },
+  "S061": {
+    "familia": "fracao_percentual",
+    "particao": "desenvolvimento"
+  },
+  "S062": {
+    "familia": "parafrase_entrega",
+    "particao": "teste"
+  },
+  "S063": {
+    "familia": "parafrase_entrega",
+    "particao": "teste"
+  },
+  "S064": {
+    "familia": "metrica_sem_valor",
+    "particao": "teste"
+  },
+  "S065": {
+    "familia": "primarios_inconciliaveis",
+    "particao": "desenvolvimento"
+  },
+  "S066": {
+    "familia": "cronologia_atos",
+    "particao": "teste"
+  },
+  "S067": {
+    "familia": "fonte_unica_incerta",
+    "particao": "teste"
+  },
+  "S068": {
+    "familia": "opiniao_pura",
+    "particao": "desenvolvimento"
+  },
+  "S069": {
+    "familia": "convergencia_independente",
+    "particao": "teste"
+  },
+  "S070": {
+    "familia": "fracao_percentual",
+    "particao": "desenvolvimento"
+  },
+  "S071": {
+    "familia": "registro_numerico",
+    "particao": "desenvolvimento"
+  },
+  "S072": {
+    "familia": "fonte_superada",
+    "particao": "teste"
+  },
+  "S073": {
+    "familia": "conceito_indefinido",
+    "particao": "teste"
+  },
+  "S074": {
+    "familia": "convergencia_independente",
+    "particao": "teste"
+  },
+  "S075": {
+    "familia": "quantificador_universal",
+    "particao": "teste"
+  },
+  "S076": {
+    "familia": "replicas_circulares",
+    "particao": "teste"
+  },
+  "S077": {
+    "familia": "correferencia",
+    "particao": "teste"
+  },
+  "S078": {
+    "familia": "amostra_incompleta",
+    "particao": "teste"
+  },
+  "S079": {
+    "familia": "primarios_inconciliaveis",
+    "particao": "desenvolvimento"
+  },
+  "S080": {
+    "familia": "fonte_unica_incerta",
+    "particao": "teste"
+  },
+  "S081": {
+    "familia": "periodo_ausente",
+    "particao": "desenvolvimento"
+  },
+  "S082": {
+    "familia": "correferencia",
+    "particao": "teste"
+  },
+  "S083": {
+    "familia": "correferencia",
+    "particao": "teste"
+  },
+  "S084": {
+    "familia": "replicas_circulares",
+    "particao": "teste"
+  },
+  "S085": {
+    "familia": "fonte_superada",
+    "particao": "teste"
+  },
+  "S086": {
+    "familia": "registro_numerico",
+    "particao": "desenvolvimento"
+  },
+  "S087": {
+    "familia": "quantificador_universal",
+    "particao": "teste"
+  },
+  "S088": {
+    "familia": "fonte_unica_incerta",
+    "particao": "teste"
+  },
+  "S089": {
+    "familia": "negacao_institucional",
+    "particao": "desenvolvimento"
+  },
+  "S090": {
+    "familia": "metrica_sem_valor",
+    "particao": "teste"
+  },
+  "S091": {
+    "familia": "replicas_circulares",
+    "particao": "teste"
+  },
+  "S092": {
+    "familia": "negacao_institucional",
+    "particao": "desenvolvimento"
+  },
+  "S093": {
+    "familia": "cronologia_atos",
+    "particao": "teste"
+  },
+  "S094": {
+    "familia": "correferencia",
+    "particao": "teste"
+  },
+  "S095": {
+    "familia": "estado_da_obra",
+    "particao": "teste"
+  },
+  "S096": {
+    "familia": "troca_de_metrica",
+    "particao": "teste"
+  },
+  "S097": {
+    "familia": "convergencia_independente",
+    "particao": "teste"
+  },
+  "S098": {
+    "familia": "registro_numerico",
+    "particao": "desenvolvimento"
+  },
+  "S099": {
+    "familia": "negacao_institucional",
+    "particao": "desenvolvimento"
+  },
+  "S100": {
+    "familia": "primarios_inconciliaveis",
+    "particao": "desenvolvimento"
+  }
+}

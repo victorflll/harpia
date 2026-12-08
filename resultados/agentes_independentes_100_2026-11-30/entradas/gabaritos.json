@@ -1,0 +1,732 @@
+{
+  "S001": {
+    "verdict": "fora do escopo factual",
+    "rationale": "Juízo de valor sem critério factual.",
+    "decisive": [],
+    "missing": null
+  },
+  "S002": {
+    "verdict": "fora do escopo factual",
+    "rationale": "Juízo de valor sem critério factual.",
+    "decisive": [],
+    "missing": null
+  },
+  "S003": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1",
+      "D2"
+    ],
+    "missing": null
+  },
+  "S004": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S005": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Valor efetivamente pago no exercício.",
+    "decisive": [],
+    "missing": "Valor efetivamente pago no exercício."
+  },
+  "S006": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S007": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S008": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Registros dos outros quatro bairros.",
+    "decisive": [],
+    "missing": "Registros dos outros quatro bairros."
+  },
+  "S009": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S010": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Confirmação primária ou convergência de origens confiáveis independentes.",
+    "decisive": [],
+    "missing": "Confirmação primária ou convergência de origens confiáveis independentes."
+  },
+  "S011": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Registros dos outros quatro bairros.",
+    "decisive": [],
+    "missing": "Registros dos outros quatro bairros."
+  },
+  "S012": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S013": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Definição operacional e base comparável da taxa de eficiência.",
+    "decisive": [],
+    "missing": "Definição operacional e base comparável da taxa de eficiência."
+  },
+  "S014": {
+    "verdict": "fora do escopo factual",
+    "rationale": "Juízo de valor sem critério factual.",
+    "decisive": [],
+    "missing": null
+  },
+  "S015": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Registros dos outros quatro bairros.",
+    "decisive": [],
+    "missing": "Registros dos outros quatro bairros."
+  },
+  "S016": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Calendário e horários de funcionamento.",
+    "decisive": [],
+    "missing": "Calendário e horários de funcionamento."
+  },
+  "S017": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Calendário e horários de funcionamento.",
+    "decisive": [],
+    "missing": "Calendário e horários de funcionamento."
+  },
+  "S018": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1",
+      "D2"
+    ],
+    "missing": null
+  },
+  "S019": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Confirmação primária ou convergência de origens confiáveis independentes.",
+    "decisive": [],
+    "missing": "Confirmação primária ou convergência de origens confiáveis independentes."
+  },
+  "S020": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S021": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S022": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S023": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S024": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "S025": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Conciliação dos dois registros vigentes.",
+    "decisive": [
+      "D1",
+      "D2"
+    ],
+    "missing": "Conciliação dos dois registros vigentes."
+  },
+  "S026": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Calendário e horários de funcionamento.",
+    "decisive": [],
+    "missing": "Calendário e horários de funcionamento."
+  },
+  "S027": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Conciliação dos dois registros vigentes.",
+    "decisive": [
+      "D1",
+      "D2"
+    ],
+    "missing": "Conciliação dos dois registros vigentes."
+  },
+  "S028": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S029": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Confirmação fora do mesmo comunicado reproduzido.",
+    "decisive": [],
+    "missing": "Confirmação fora do mesmo comunicado reproduzido."
+  },
+  "S030": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S031": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S032": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Calendário e horários de funcionamento.",
+    "decisive": [],
+    "missing": "Calendário e horários de funcionamento."
+  },
+  "S033": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Definição operacional e base comparável da taxa de eficiência.",
+    "decisive": [],
+    "missing": "Definição operacional e base comparável da taxa de eficiência."
+  },
+  "S034": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Registro referente a 2023.",
+    "decisive": [],
+    "missing": "Registro referente a 2023."
+  },
+  "S035": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Registros dos outros quatro bairros.",
+    "decisive": [],
+    "missing": "Registros dos outros quatro bairros."
+  },
+  "S036": {
+    "verdict": "fora do escopo factual",
+    "rationale": "Juízo de valor sem critério factual.",
+    "decisive": [],
+    "missing": null
+  },
+  "S037": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "S038": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S039": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Confirmação fora do mesmo comunicado reproduzido.",
+    "decisive": [],
+    "missing": "Confirmação fora do mesmo comunicado reproduzido."
+  },
+  "S040": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S041": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S042": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S043": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S044": {
+    "verdict": "fora do escopo factual",
+    "rationale": "Juízo de valor sem critério factual.",
+    "decisive": [],
+    "missing": null
+  },
+  "S045": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S046": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Valor efetivamente pago no exercício.",
+    "decisive": [],
+    "missing": "Valor efetivamente pago no exercício."
+  },
+  "S047": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Registro referente a 2021.",
+    "decisive": [],
+    "missing": "Registro referente a 2021."
+  },
+  "S048": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Registro referente a 2020.",
+    "decisive": [],
+    "missing": "Registro referente a 2020."
+  },
+  "S049": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S050": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S051": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "S052": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Calendário e horários de funcionamento.",
+    "decisive": [],
+    "missing": "Calendário e horários de funcionamento."
+  },
+  "S053": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S054": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S055": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S056": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S057": {
+    "verdict": "fora do escopo factual",
+    "rationale": "Juízo de valor sem critério factual.",
+    "decisive": [],
+    "missing": null
+  },
+  "S058": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Valor efetivamente pago no exercício.",
+    "decisive": [],
+    "missing": "Valor efetivamente pago no exercício."
+  },
+  "S059": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S060": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Registro referente a 2022.",
+    "decisive": [],
+    "missing": "Registro referente a 2022."
+  },
+  "S061": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S062": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S063": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S064": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Valor efetivamente pago no exercício.",
+    "decisive": [],
+    "missing": "Valor efetivamente pago no exercício."
+  },
+  "S065": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Conciliação dos dois registros vigentes.",
+    "decisive": [
+      "D1",
+      "D2"
+    ],
+    "missing": "Conciliação dos dois registros vigentes."
+  },
+  "S066": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S067": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Confirmação primária ou convergência de origens confiáveis independentes.",
+    "decisive": [],
+    "missing": "Confirmação primária ou convergência de origens confiáveis independentes."
+  },
+  "S068": {
+    "verdict": "fora do escopo factual",
+    "rationale": "Juízo de valor sem critério factual.",
+    "decisive": [],
+    "missing": null
+  },
+  "S069": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1",
+      "D2"
+    ],
+    "missing": null
+  },
+  "S070": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S071": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S072": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "S073": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Definição operacional e base comparável da taxa de eficiência.",
+    "decisive": [],
+    "missing": "Definição operacional e base comparável da taxa de eficiência."
+  },
+  "S074": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1",
+      "D2"
+    ],
+    "missing": null
+  },
+  "S075": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S076": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Confirmação fora do mesmo comunicado reproduzido.",
+    "decisive": [],
+    "missing": "Confirmação fora do mesmo comunicado reproduzido."
+  },
+  "S077": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S078": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Registros dos outros quatro bairros.",
+    "decisive": [],
+    "missing": "Registros dos outros quatro bairros."
+  },
+  "S079": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Conciliação dos dois registros vigentes.",
+    "decisive": [
+      "D1",
+      "D2"
+    ],
+    "missing": "Conciliação dos dois registros vigentes."
+  },
+  "S080": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Confirmação primária ou convergência de origens confiáveis independentes.",
+    "decisive": [],
+    "missing": "Confirmação primária ou convergência de origens confiáveis independentes."
+  },
+  "S081": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Registro referente a 2024.",
+    "decisive": [],
+    "missing": "Registro referente a 2024."
+  },
+  "S082": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S083": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S084": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Confirmação fora do mesmo comunicado reproduzido.",
+    "decisive": [],
+    "missing": "Confirmação fora do mesmo comunicado reproduzido."
+  },
+  "S085": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "S086": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S087": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S088": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Confirmação primária ou convergência de origens confiáveis independentes.",
+    "decisive": [],
+    "missing": "Confirmação primária ou convergência de origens confiáveis independentes."
+  },
+  "S089": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S090": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Valor efetivamente pago no exercício.",
+    "decisive": [],
+    "missing": "Valor efetivamente pago no exercício."
+  },
+  "S091": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Confirmação fora do mesmo comunicado reproduzido.",
+    "decisive": [],
+    "missing": "Confirmação fora do mesmo comunicado reproduzido."
+  },
+  "S092": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S093": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S094": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S095": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S096": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S097": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1",
+      "D2"
+    ],
+    "missing": null
+  },
+  "S098": {
+    "verdict": "contradita",
+    "rationale": "A documentação decisiva refuta o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S099": {
+    "verdict": "sustentada",
+    "rationale": "A documentação decisiva confirma o núcleo factual no período e escopo da alegação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "S100": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Conciliação dos dois registros vigentes.",
+    "decisive": [
+      "D1",
+      "D2"
+    ],
+    "missing": "Conciliação dos dois registros vigentes."
+  }
+}

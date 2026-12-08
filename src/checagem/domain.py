@@ -33,6 +33,8 @@ class Document:
     temporal: tuple[TemporalReference, ...] = ()
     # "checagem": link citado pela publicação; "busca": encontrado pela busca web.
     found_by: str = "checagem"
+    reliability: float | None = None
+    independence_group: str | None = None
 
 
 @dataclass(frozen=True)

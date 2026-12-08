@@ -1,0 +1,725 @@
+{
+  "B001": {
+    "verdict": "sustentada",
+    "rationale": "A divisão 200/500 corresponde a 40%, no mesmo universo.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B002": {
+    "verdict": "contradita",
+    "rationale": "Uma das duas fontes de financiamento foi atribuída ao banco errado.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B003": {
+    "verdict": "evidência insuficiente",
+    "rationale": "As três publicações reproduzem a mesma origem, sem confirmação adicional.",
+    "decisive": [],
+    "missing": "Confirmação primária ou apuração de origem independente."
+  },
+  "B004": {
+    "verdict": "sustentada",
+    "rationale": "O valor e a vigência coincidem com a alegação.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B005": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Registro completo dos documentos da campanha adversária.",
+    "decisive": [],
+    "missing": "Registro completo dos documentos da campanha adversária."
+  },
+  "B006": {
+    "verdict": "contradita",
+    "rationale": "O contexto identifica Augusto como pai de Caio, e a lei atribui a autorização a Helena.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B007": {
+    "verdict": "contradita",
+    "rationale": "A mesma contagem, no mesmo período e universo, registra 8100, não 6200 obras.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B008": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Situação de custódia atualizada para outubro.",
+    "decisive": [],
+    "missing": "Situação de custódia atualizada para outubro."
+  },
+  "B009": {
+    "verdict": "sustentada",
+    "rationale": "A vigência cobre a data da publicação.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B010": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Desenho e resultados capazes de sustentar inferência causal.",
+    "decisive": [],
+    "missing": "Desenho e resultados capazes de sustentar inferência causal."
+  },
+  "B011": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Levantamento das demais áreas e critério de encerramento dos pontos.",
+    "decisive": [],
+    "missing": "Levantamento das demais áreas e critério de encerramento dos pontos."
+  },
+  "B012": {
+    "verdict": "sustentada",
+    "rationale": "A promulgação ocorreu antes do debate de 20 de outubro.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B013": {
+    "verdict": "contradita",
+    "rationale": "A fala antecipa a vigência de uma faixa futura.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B014": {
+    "verdict": "contradita",
+    "rationale": "O registro de 1990, em nome do Laboratório Austral, refuta a autoria da invenção, componente factual da fala.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B015": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Normas gerais sobre limite efetivo e progressão.",
+    "decisive": [],
+    "missing": "Normas gerais sobre limite efetivo e progressão."
+  },
+  "B016": {
+    "verdict": "evidência insuficiente",
+    "rationale": "A ocorrência do fechamento não estabelece a causalidade atribuída.",
+    "decisive": [],
+    "missing": "Registro que permita atribuir a decisão à ordem mencionada."
+  },
+  "B017": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Os recortes disponíveis não fixam um denominador comum.",
+    "decisive": [],
+    "missing": "Recorte institucional, período e tratamento da inflação."
+  },
+  "B018": {
+    "verdict": "evidência insuficiente",
+    "rationale": "As três publicações reproduzem a mesma origem, sem confirmação adicional.",
+    "decisive": [],
+    "missing": "Confirmação primária ou apuração de origem independente."
+  },
+  "B019": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Série histórica abrangente e definição do universo de mortes.",
+    "decisive": [],
+    "missing": "Série histórica abrangente e definição do universo de mortes."
+  },
+  "B020": {
+    "verdict": "sustentada",
+    "rationale": "Procedimento, valor e período correspondem.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B021": {
+    "verdict": "sustentada",
+    "rationale": "A sequência de fala e retratação está registrada.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B022": {
+    "verdict": "contradita",
+    "rationale": "As duas iniciativas ocorreram em anos distintos.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B023": {
+    "verdict": "sustentada",
+    "rationale": "A nota cobre ambos os grupos mencionados.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B024": {
+    "verdict": "contradita",
+    "rationale": "A estimativa não equivale a uma alíquota definitiva.",
+    "decisive": [
+      "D2",
+      "D3"
+    ],
+    "missing": null
+  },
+  "B025": {
+    "verdict": "contradita",
+    "rationale": "O documento vigente retifica o zero do boletim superado.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B026": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Benefícios não permitem inferir diretamente a quantidade de aposentados.",
+    "decisive": [],
+    "missing": "Número de pessoas distintas alcançadas."
+  },
+  "B027": {
+    "verdict": "contradita",
+    "rationale": "A medida retificada para o mesmo período é 32%.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B028": {
+    "verdict": "sustentada",
+    "rationale": "O recorde está corretamente limitado à série e à medida informadas.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B029": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Os dois registros primários vigentes divergem para a mesma medida e período.",
+    "decisive": [],
+    "missing": "Conciliação dos registros ou identificação documental da versão correta."
+  },
+  "B030": {
+    "verdict": "sustentada",
+    "rationale": "A certidão distingue acusação de julgamento.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B031": {
+    "verdict": "contradita",
+    "rationale": "O ano de 2024 é um contraexemplo à proposição universal.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B032": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O contrafactual depende de premissas não especificadas.",
+    "decisive": [],
+    "missing": "Regra de cálculo e ano-base do cenário alternativo."
+  },
+  "B033": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Não há definição operacional do superlativo.",
+    "decisive": [],
+    "missing": "Indicador de apoio, preços comparáveis e série de referência."
+  },
+  "B034": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Balanço dos mercados abertos em 2030.",
+    "decisive": [],
+    "missing": "Balanço dos mercados abertos em 2030."
+  },
+  "B035": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Situação penal e autorização de saída do suspeito identificado.",
+    "decisive": [],
+    "missing": "Situação penal e autorização de saída do suspeito identificado."
+  },
+  "B036": {
+    "verdict": "fora do escopo factual",
+    "rationale": "Admirável expressa preferência sem medida verificável.",
+    "decisive": [],
+    "missing": null
+  },
+  "B037": {
+    "verdict": "sustentada",
+    "rationale": "As duas apurações concordam sobre a decisão vigente.",
+    "decisive": [
+      "D1",
+      "D3"
+    ],
+    "missing": null
+  },
+  "B038": {
+    "verdict": "contradita",
+    "rationale": "Tramitação não equivale à entrega do benefício, negada pelo registro operacional.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B039": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Os dois registros primários vigentes divergem para a mesma medida e período.",
+    "decisive": [],
+    "missing": "Conciliação dos registros ou identificação documental da versão correta."
+  },
+  "B040": {
+    "verdict": "contradita",
+    "rationale": "A operação começou no sétimo mês, não no primeiro.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B041": {
+    "verdict": "contradita",
+    "rationale": "O valor exato alegado difere da média documentada.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B042": {
+    "verdict": "sustentada",
+    "rationale": "A transcrição atribui a proposta ao ministro indicado.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B043": {
+    "verdict": "sustentada",
+    "rationale": "Atribuição parlamentar e sanção estão comprovadas.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B044": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O recorde agregado não resolve a atribuição do gasto ao governo.",
+    "decisive": [],
+    "missing": "Definição do universo de investimento atribuído ao governo."
+  },
+  "B045": {
+    "verdict": "sustentada",
+    "rationale": "Inventário e alegação apresentam o mesmo total.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B046": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Indicação do diretor e relação causal com a concessão.",
+    "decisive": [],
+    "missing": "Indicação do diretor e relação causal com a concessão."
+  },
+  "B047": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Registro audiovisual que esclareça risos, representação e meio de transmissão.",
+    "decisive": [],
+    "missing": "Registro audiovisual que esclareça risos, representação e meio de transmissão."
+  },
+  "B048": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Evidência da mudança alimentar e de sua causa econômica.",
+    "decisive": [],
+    "missing": "Evidência da mudança alimentar e de sua causa econômica."
+  },
+  "B049": {
+    "verdict": "contradita",
+    "rationale": "A documentação contradiz a entrega de todas as unidades.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B050": {
+    "verdict": "sustentada",
+    "rationale": "Órgão, ato e presidência coincidem.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B051": {
+    "verdict": "contradita",
+    "rationale": "O horizonte da previsão foi deslocado pela fala.",
+    "decisive": [
+      "D2",
+      "D3"
+    ],
+    "missing": null
+  },
+  "B052": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Duas ocorrências confirmadas não demonstram a relação causal.",
+    "decisive": [],
+    "missing": "Motivação documentada da escolha do campus."
+  },
+  "B053": {
+    "verdict": "contradita",
+    "rationale": "Restauração de uma ligação existente não constitui sua primeira construção.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B054": {
+    "verdict": "contradita",
+    "rationale": "Neste mês corresponde a outubro, anterior ao leilão previsto.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B055": {
+    "verdict": "contradita",
+    "rationale": "Funcionamento anterior refuta a negação, mesmo com encerramento posterior.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B056": {
+    "verdict": "sustentada",
+    "rationale": "O cronograma confirma as duas fases.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B057": {
+    "verdict": "contradita",
+    "rationale": "O documento rejeita a equivalência metodológica afirmada.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B058": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Identificação dos vínculos familiares das servidoras.",
+    "decisive": [],
+    "missing": "Identificação dos vínculos familiares das servidoras."
+  },
+  "B059": {
+    "verdict": "sustentada",
+    "rationale": "A diferença entre 2010 e 1710 é 300 anos.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B060": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Idade e turno do acidente.",
+    "decisive": [],
+    "missing": "Idade e turno do acidente."
+  },
+  "B061": {
+    "verdict": "sustentada",
+    "rationale": "A retomada ocorreu dentro do mandato atual.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B062": {
+    "verdict": "contradita",
+    "rationale": "O inventário cobre o mesmo conjunto e registra 720 quilômetros.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B063": {
+    "verdict": "contradita",
+    "rationale": "Aquisição e montagem não comprovam operação.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B064": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Data e local da reunião.",
+    "decisive": [],
+    "missing": "Data e local da reunião."
+  },
+  "B065": {
+    "verdict": "contradita",
+    "rationale": "A auditoria vigente substitui a contagem preliminar.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B066": {
+    "verdict": "sustentada",
+    "rationale": "O contexto identifica o pai de Caio como Augusto, autor da fala transcrita.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B067": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Resultado da edição de 2030.",
+    "decisive": [],
+    "missing": "Resultado da edição de 2030."
+  },
+  "B068": {
+    "verdict": "evidência insuficiente",
+    "rationale": "A conclusão depende da delimitação do conjunto de obras.",
+    "decisive": [],
+    "missing": "Escopo da expressão transferência de água."
+  },
+  "B069": {
+    "verdict": "evidência insuficiente",
+    "rationale": "As três publicações reproduzem a mesma origem, sem confirmação adicional.",
+    "decisive": [],
+    "missing": "Confirmação primária ou apuração de origem independente."
+  },
+  "B070": {
+    "verdict": "contradita",
+    "rationale": "O indicador comparável é 31%.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B071": {
+    "verdict": "contradita",
+    "rationale": "O contrato descreve rodovia financiada pela concessionária, contrariando natureza e financiamento alegados.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B072": {
+    "verdict": "sustentada",
+    "rationale": "A diferença entre as datas é de 17 dias.",
+    "decisive": [
+      "D1",
+      "D3"
+    ],
+    "missing": null
+  },
+  "B073": {
+    "verdict": "fora do escopo factual",
+    "rationale": "A comparação é retórica e avaliativa.",
+    "decisive": [],
+    "missing": null
+  },
+  "B074": {
+    "verdict": "evidência insuficiente",
+    "rationale": "As três publicações reproduzem a mesma origem, sem confirmação adicional.",
+    "decisive": [],
+    "missing": "Confirmação primária ou apuração de origem independente."
+  },
+  "B075": {
+    "verdict": "contradita",
+    "rationale": "A quantidade de beneficiários é correta, mas o valor da conjunção é incorreto.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B076": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Os dois registros primários vigentes divergem para a mesma medida e período.",
+    "decisive": [],
+    "missing": "Conciliação dos registros ou identificação documental da versão correta."
+  },
+  "B077": {
+    "verdict": "contradita",
+    "rationale": "O valor em créditos foi confundido com o valor em dólares.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B078": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Entrevista integral e ligação entre os trechos.",
+    "decisive": [],
+    "missing": "Entrevista integral e ligação entre os trechos."
+  },
+  "B079": {
+    "verdict": "contradita",
+    "rationale": "A contagem vigente de pessoas únicas refuta a preliminar.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B080": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Observações de todos os anos do mandato.",
+    "decisive": [],
+    "missing": "Observações de todos os anos do mandato."
+  },
+  "B081": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Decisão judicial e andamento após o requerimento.",
+    "decisive": [],
+    "missing": "Decisão judicial e andamento após o requerimento."
+  },
+  "B082": {
+    "verdict": "sustentada",
+    "rationale": "Autoria e referente da expressão estão documentados.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B083": {
+    "verdict": "sustentada",
+    "rationale": "O subsídio e a comparação de taxas são explícitos.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B084": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Os dois registros primários vigentes divergem para a mesma medida e período.",
+    "decisive": [],
+    "missing": "Conciliação dos registros ou identificação documental da versão correta."
+  },
+  "B085": {
+    "verdict": "sustentada",
+    "rationale": "A segunda posição sustenta a expressão entre os maiores no universo delimitado.",
+    "decisive": [
+      "D2",
+      "D3"
+    ],
+    "missing": null
+  },
+  "B086": {
+    "verdict": "sustentada",
+    "rationale": "Execução presente e entrega futura estão documentadas.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B087": {
+    "verdict": "fora do escopo factual",
+    "rationale": "Coragem é um julgamento avaliativo nesta formulação.",
+    "decisive": [],
+    "missing": null
+  },
+  "B088": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Estimativa populacional comparável e efeito da ampliação cadastral.",
+    "decisive": [],
+    "missing": "Estimativa populacional comparável e efeito da ampliação cadastral."
+  },
+  "B089": {
+    "verdict": "contradita",
+    "rationale": "O número da fala se refere a contratos, não a pessoas.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B090": {
+    "verdict": "evidência insuficiente",
+    "rationale": "O dossiê não resolve a proposição completa. Posição sobre as demais modalidades e sobre a proibição geral.",
+    "decisive": [],
+    "missing": "Posição sobre as demais modalidades e sobre a proibição geral."
+  },
+  "B091": {
+    "verdict": "evidência insuficiente",
+    "rationale": "Os dois registros primários vigentes divergem para a mesma medida e período.",
+    "decisive": [],
+    "missing": "Conciliação dos registros ou identificação documental da versão correta."
+  },
+  "B092": {
+    "verdict": "sustentada",
+    "rationale": "O registro confirma a mesma métrica e a mesma população.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B093": {
+    "verdict": "contradita",
+    "rationale": "A variação relativa é 40%, e não 60%.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B094": {
+    "verdict": "sustentada",
+    "rationale": "A ata comprova a exclusividade do voto contrário.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B095": {
+    "verdict": "contradita",
+    "rationale": "A exceção explicitamente defendida refuta a oposição absoluta.",
+    "decisive": [
+      "D3"
+    ],
+    "missing": null
+  },
+  "B096": {
+    "verdict": "sustentada",
+    "rationale": "O texto comparado e a sanção confirmam a afirmação.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B097": {
+    "verdict": "evidência insuficiente",
+    "rationale": "As três publicações reproduzem a mesma origem, sem confirmação adicional.",
+    "decisive": [],
+    "missing": "Confirmação primária ou apuração de origem independente."
+  },
+  "B098": {
+    "verdict": "contradita",
+    "rationale": "O termo e a atualização de outubro registram conclusão anterior à fala.",
+    "decisive": [
+      "D1"
+    ],
+    "missing": null
+  },
+  "B099": {
+    "verdict": "sustentada",
+    "rationale": "A data da sanção está dentro do mandato informado.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  },
+  "B100": {
+    "verdict": "contradita",
+    "rationale": "O percentual vigente é 41%, no mesmo denominador.",
+    "decisive": [
+      "D2"
+    ],
+    "missing": null
+  }
+}
