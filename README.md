@@ -2,7 +2,7 @@
 
 Quatro agentes de IA (regras, rede bayesiana, LLM e neuro-simbólico) analisam a mesma alegação, e um coordenador dá o veredito: **sustentada**, **contradita**, **evidência insuficiente** ou **fora do escopo factual**.
 
-A coordenação atual, o desenho da base e a avaliação estão em [docs/coordenacao.md](docs/coordenacao.md). A fonte metodológica e os critérios autorais estão em [docs/protocolo.md](docs/protocolo.md). A conferência com o enunciado e os registros está em [docs/revisao_relatorio.md](docs/revisao_relatorio.md). A arquitetura hexagonal e o mapa de pastas estão em [docs/sistema.md](docs/sistema.md).
+A coordenação atual, o desenho da base e a avaliação estão em [docs/coordenacao.md](docs/coordenacao.md). A fonte metodológica e os critérios autorais estão em [docs/protocolo.md](docs/protocolo.md). A arquitetura hexagonal e o mapa de pastas estão em [docs/sistema.md](docs/sistema.md).
 
 ## Atalhos
 

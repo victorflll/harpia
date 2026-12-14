@@ -120,6 +120,10 @@ function renderAgent(name, opinion, analyzed) {
   return panel;
 }
 
+const versionLabels = {
+  vigente: "Versão válida", superada: "Substituída por correção", nao_verificada: "Versão documental não verificada"
+};
+
 const temporalKinds = {
   publicacao: "Publicação da fonte", atualizacao: "Atualização da fonte",
   publicacao_mencionada: "Publicação citada no texto", atualizacao_mencionada: "Atualização citada no texto",
@@ -276,8 +280,8 @@ function renderCase(data) {
     const body = element("details");
     body.append(element("summary", "Ler texto coletado"), element("p", doc.text));
     block.append(element("small", [doc.id, doc.kind === "primaria" ? "Primária" : "Secundária",
-      doc.period === "não informado" ? "Sem período único anotado" : "Período anotado " + doc.period,
-      doc.version === "nao_verificada" ? "Versão documental não verificada" : doc.version].join(" · ")) ,
+      doc.period === "não informado" ? "Sem período único anotado" : "Dados de " + doc.period,
+      versionLabels[doc.version] || doc.version].join(" · ")) ,
       element("strong", doc.origin));
     if (viaSearch) block.append(element("span", "Encontrada na busca web", "search-tag"));
     if (doc.url) {
