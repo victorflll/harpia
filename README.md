@@ -143,10 +143,6 @@ Dos 11 erros, oito são insuficiências que o LLM refutou (ausência de registro
 
 Duas rodadas anteriores, sobre a base antiga, deram 89/100 (02/12) e 90/100 (07/12). Como a base mudou, elas não são reproduzidas pelos scripts atuais. Esse histórico fica só na cópia local e não é versionado.
 
-<!-- RESULTADOS_DEBATE_FIM -->
-
-O relatório e o script de reprodução ficam em `report/`, que não é versionado. Na cópia local, a reprodução confere as 500 decisões sem API. A auditoria reapresenta as respostas neurais salvas e reconstrói os 400 pareceres. O CSV está em `report/Tabelas/resultados_100.csv`. As interpretações textuais ficam vinculadas ao hash da rodada em `report/Tabelas/interpretacoes.json` e aparecem no relatório dentro de `\codex{...}`, em azul. Falhas de validação e conflitos que não se concretizam são preservados, sem seleção de uma nova resposta.
-
 ## Atualizar a base real
 
 ```sh
